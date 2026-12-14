@@ -1,4 +1,4 @@
-[gd_scene load_steps=6 format=3 uid="uid://cuiq2x1sh5s2q"]
+[gd_scene format=3 uid="uid://cuiq2x1sh5s2q"]
 
 [ext_resource type="Shader" uid="uid://cac7re2oe0rws" path="res://Shaders/TurnOrderPawnShader.tres" id="1_cieve"]
 [ext_resource type="Texture2D" uid="uid://dsthg2hdprrio" path="res://Textures/CaptainHoers/Horse cards/Zambuko.png" id="2_6ome5"]
@@ -14,13 +14,13 @@ shader_parameter/Flip = false
 font = ExtResource("3_u17sc")
 font_size = 13
 
-[node name="Zambuko" type="Control"]
-clip_contents = true
+[node name="Zambuko" type="Control" unique_id=1428020364]
 custom_minimum_size = Vector2(0, 30)
+clip_contents = true
 layout_mode = 3
 anchors_preset = 0
 
-[node name="BG3" type="ColorRect" parent="."]
+[node name="BG3" type="ColorRect" parent="." unique_id=1194752240]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -29,7 +29,7 @@ grow_horizontal = 2
 grow_vertical = 2
 color = Color(0, 0, 0, 0.196078)
 
-[node name="Portrait3" type="TextureRect" parent="."]
+[node name="Portrait3" type="TextureRect" parent="." unique_id=389689510]
 material = SubResource("ShaderMaterial_usb5r")
 layout_mode = 1
 anchors_preset = 15
@@ -40,7 +40,7 @@ grow_vertical = 2
 texture = ExtResource("2_6ome5")
 expand_mode = 4
 
-[node name="Label" type="Label" parent="."]
+[node name="Label" type="Label" parent="." unique_id=1278544310]
 layout_mode = 1
 anchors_preset = 6
 anchor_left = 1.0

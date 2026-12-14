@@ -1,4 +1,4 @@
-[gd_scene load_steps=6 format=3 uid="uid://dx8mfntvtl0nu"]
+[gd_scene format=3 uid="uid://dx8mfntvtl0nu"]
 
 [ext_resource type="Shader" uid="uid://cac7re2oe0rws" path="res://Shaders/TurnOrderPawnShader.tres" id="1_abnkp"]
 [ext_resource type="Texture2D" uid="uid://cf2xy8cu14wbe" path="res://Textures/CaptainHoers/Horse cards/Concorde.png" id="2_kmrac"]
@@ -14,13 +14,13 @@ shader_parameter/Flip = false
 font = ExtResource("3_nipdt")
 font_size = 13
 
-[node name="Concorde" type="Control"]
-clip_contents = true
+[node name="Concorde" type="Control" unique_id=906088661]
 custom_minimum_size = Vector2(0, 30)
+clip_contents = true
 layout_mode = 3
 anchors_preset = 0
 
-[node name="BG" type="ColorRect" parent="."]
+[node name="BG" type="ColorRect" parent="." unique_id=687496652]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -29,7 +29,7 @@ grow_horizontal = 2
 grow_vertical = 2
 color = Color(0, 0, 0, 0.196078)
 
-[node name="Portrait" type="TextureRect" parent="."]
+[node name="Portrait" type="TextureRect" parent="." unique_id=409783063]
 material = SubResource("ShaderMaterial_inwdh")
 layout_mode = 1
 anchors_preset = 15
@@ -40,7 +40,7 @@ grow_vertical = 2
 texture = ExtResource("2_kmrac")
 expand_mode = 4
 
-[node name="Label" type="Label" parent="."]
+[node name="Label" type="Label" parent="." unique_id=132193780]
 layout_mode = 1
 anchors_preset = 6
 anchor_left = 1.0

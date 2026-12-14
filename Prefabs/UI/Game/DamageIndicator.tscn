@@ -1,8 +1,7 @@
-[gd_scene load_steps=7 format=3 uid="uid://nmik5oau663j"]
+[gd_scene format=3 uid="uid://nmik5oau663j"]
 
-[ext_resource type="Script" path="res://Scripts/UI/Game/DamageIndicator.cs" id="1_4c8l1"]
+[ext_resource type="Script" uid="uid://g7lw1jirhsvg" path="res://Scripts/UI/Game/DamageIndicator.cs" id="1_4c8l1"]
 [ext_resource type="Texture2D" uid="uid://b1c5cgoaxl1q4" path="res://Textures/Other/Rounded Ramp.png" id="1_t2b85"]
-[ext_resource type="Script" path="res://Scripts/UI/CenterPivot.cs" id="2_8ljw0"]
 [ext_resource type="FontFile" uid="uid://jb1ewcqnawpf" path="res://Fonts/planetncompact.ttf" id="3_0wblr"]
 [ext_resource type="Texture2D" uid="uid://cffkjgqp7h34o" path="res://Textures/Other/Rounded Ramp Full.png" id="5_s7dn4"]
 
@@ -12,7 +11,7 @@ font_size = 21
 font_color = Color(0.215686, 0.27451, 0.4, 1)
 outline_color = Color(0, 0, 0, 1)
 
-[node name="DamageIndicator" type="Control" node_paths=PackedStringArray("tickParent")]
+[node name="DamageIndicator" type="Control" unique_id=866573186 node_paths=PackedStringArray("tickParent")]
 layout_mode = 3
 anchors_preset = 5
 anchor_left = 0.5
@@ -26,7 +25,7 @@ healthyColor = Color(0.494118, 0.494118, 0.494118, 1)
 damagedColor = Color(0.819608, 0.239216, 0.258824, 1)
 tickParent = NodePath("DamageTicks/BG/Ticks")
 
-[node name="BG" type="HBoxContainer" parent="."]
+[node name="BG" type="HBoxContainer" parent="." unique_id=1452424231]
 modulate = Color(0.215686, 0.27451, 0.4, 1)
 layout_mode = 1
 anchors_preset = 15
@@ -34,25 +33,25 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
-theme_override_constants/separation = 0
+theme_override_constants/separation = -1
 
-[node name="TextureRect" type="TextureRect" parent="BG"]
+[node name="TextureRect" type="TextureRect" parent="BG" unique_id=1136636989]
 layout_mode = 2
 texture = ExtResource("1_t2b85")
 expand_mode = 3
 stretch_mode = 4
 
-[node name="ColorRect" type="ColorRect" parent="BG"]
+[node name="ColorRect" type="ColorRect" parent="BG" unique_id=451120807]
 layout_mode = 2
 size_flags_horizontal = 3
 
-[node name="TextureRect2" type="TextureRect" parent="BG"]
+[node name="TextureRect2" type="TextureRect" parent="BG" unique_id=1552644521]
 layout_mode = 2
 texture = ExtResource("1_t2b85")
 expand_mode = 3
 flip_h = true
 
-[node name="FG" type="HBoxContainer" parent="."]
+[node name="FG" type="HBoxContainer" parent="." unique_id=25904740]
 modulate = Color(0.894118, 0.890196, 0.921569, 1)
 layout_mode = 1
 anchors_preset = 15
@@ -64,29 +63,26 @@ offset_right = -8.0
 offset_bottom = -4.0
 grow_horizontal = 2
 grow_vertical = 2
-pivot_offset = Vector2(108.5, 21)
-theme_override_constants/separation = 0
+pivot_offset_ratio = Vector2(0.5, 0.5)
+theme_override_constants/separation = -1
 
-[node name="TextureRect" type="TextureRect" parent="FG"]
+[node name="TextureRect" type="TextureRect" parent="FG" unique_id=886710975]
 layout_mode = 2
 texture = ExtResource("1_t2b85")
 expand_mode = 3
 stretch_mode = 4
 
-[node name="ColorRect" type="ColorRect" parent="FG"]
+[node name="ColorRect" type="ColorRect" parent="FG" unique_id=1223266890]
 layout_mode = 2
 size_flags_horizontal = 3
 
-[node name="TextureRect2" type="TextureRect" parent="FG"]
+[node name="TextureRect2" type="TextureRect" parent="FG" unique_id=391826155]
 layout_mode = 2
 texture = ExtResource("1_t2b85")
 expand_mode = 3
 flip_h = true
 
-[node name="CenterPivot" type="Node" parent="FG"]
-script = ExtResource("2_8ljw0")
-
-[node name="Label" type="Label" parent="."]
+[node name="Label" type="Label" parent="." unique_id=260098061]
 layout_mode = 1
 anchors_preset = 10
 anchor_right = 1.0
@@ -97,7 +93,7 @@ text = "Total Damage"
 label_settings = SubResource("LabelSettings_5icek")
 horizontal_alignment = 1
 
-[node name="DamageTicks" type="Control" parent="."]
+[node name="DamageTicks" type="Control" parent="." unique_id=183234294]
 clip_contents = true
 layout_mode = 1
 anchor_top = 0.5
@@ -111,7 +107,7 @@ grow_horizontal = 2
 grow_vertical = 2
 mouse_filter = 2
 
-[node name="BG" type="NinePatchRect" parent="DamageTicks"]
+[node name="BG" type="NinePatchRect" parent="DamageTicks" unique_id=929126362]
 self_modulate = Color(0.216, 0.274267, 0.4, 1)
 clip_children = 2
 clip_contents = true
@@ -126,13 +122,13 @@ offset_bottom = 0.5
 grow_horizontal = 2
 grow_vertical = 2
 scale = Vector2(0.99, 1)
-pivot_offset = Vector2(109, 20.75)
+pivot_offset_ratio = Vector2(0.5, 0.5)
 texture = ExtResource("5_s7dn4")
 patch_margin_left = 109
 patch_margin_right = 109
 axis_stretch_vertical = 1
 
-[node name="Ticks" type="HBoxContainer" parent="DamageTicks/BG"]
+[node name="Ticks" type="HBoxContainer" parent="DamageTicks/BG" unique_id=1412092392]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -145,95 +141,92 @@ grow_vertical = 2
 mouse_filter = 2
 alignment = 1
 
-[node name="DamageTick" type="ColorRect" parent="DamageTicks/BG/Ticks"]
+[node name="DamageTick" type="ColorRect" parent="DamageTicks/BG/Ticks" unique_id=1752417052]
 layout_mode = 2
 size_flags_horizontal = 3
 mouse_filter = 2
 color = Color(0.615686, 0.611765, 0.65098, 1)
 
-[node name="DamageTick2" type="ColorRect" parent="DamageTicks/BG/Ticks"]
+[node name="DamageTick2" type="ColorRect" parent="DamageTicks/BG/Ticks" unique_id=335849383]
 layout_mode = 2
 size_flags_horizontal = 3
 mouse_filter = 2
 color = Color(0.615686, 0.611765, 0.65098, 1)
 
-[node name="DamageTick3" type="ColorRect" parent="DamageTicks/BG/Ticks"]
+[node name="DamageTick3" type="ColorRect" parent="DamageTicks/BG/Ticks" unique_id=1328598525]
 layout_mode = 2
 size_flags_horizontal = 3
 mouse_filter = 2
 color = Color(0.615686, 0.611765, 0.65098, 1)
 
-[node name="DamageTick4" type="ColorRect" parent="DamageTicks/BG/Ticks"]
+[node name="DamageTick4" type="ColorRect" parent="DamageTicks/BG/Ticks" unique_id=22130220]
 layout_mode = 2
 size_flags_horizontal = 3
 mouse_filter = 2
 color = Color(0.615686, 0.611765, 0.65098, 1)
 
-[node name="DamageTick5" type="ColorRect" parent="DamageTicks/BG/Ticks"]
+[node name="DamageTick5" type="ColorRect" parent="DamageTicks/BG/Ticks" unique_id=2099010945]
 layout_mode = 2
 size_flags_horizontal = 3
 mouse_filter = 2
 color = Color(0.615686, 0.611765, 0.65098, 1)
 
-[node name="DamageTick6" type="ColorRect" parent="DamageTicks/BG/Ticks"]
+[node name="DamageTick6" type="ColorRect" parent="DamageTicks/BG/Ticks" unique_id=1796230481]
 layout_mode = 2
 size_flags_horizontal = 3
 mouse_filter = 2
 color = Color(0.615686, 0.611765, 0.65098, 1)
 
-[node name="DamageTick7" type="ColorRect" parent="DamageTicks/BG/Ticks"]
+[node name="DamageTick7" type="ColorRect" parent="DamageTicks/BG/Ticks" unique_id=1753893032]
 layout_mode = 2
 size_flags_horizontal = 3
 mouse_filter = 2
 color = Color(0.615686, 0.611765, 0.65098, 1)
 
-[node name="DamageTick8" type="ColorRect" parent="DamageTicks/BG/Ticks"]
+[node name="DamageTick8" type="ColorRect" parent="DamageTicks/BG/Ticks" unique_id=392844998]
 layout_mode = 2
 size_flags_horizontal = 3
 mouse_filter = 2
 color = Color(0.615686, 0.611765, 0.65098, 1)
 
-[node name="DamageTick9" type="ColorRect" parent="DamageTicks/BG/Ticks"]
+[node name="DamageTick9" type="ColorRect" parent="DamageTicks/BG/Ticks" unique_id=1198067322]
 layout_mode = 2
 size_flags_horizontal = 3
 mouse_filter = 2
 color = Color(0.615686, 0.611765, 0.65098, 1)
 
-[node name="DamageTick10" type="ColorRect" parent="DamageTicks/BG/Ticks"]
+[node name="DamageTick10" type="ColorRect" parent="DamageTicks/BG/Ticks" unique_id=1304173760]
 layout_mode = 2
 size_flags_horizontal = 3
 mouse_filter = 2
 color = Color(0.615686, 0.611765, 0.65098, 1)
 
-[node name="DamageTick11" type="ColorRect" parent="DamageTicks/BG/Ticks"]
+[node name="DamageTick11" type="ColorRect" parent="DamageTicks/BG/Ticks" unique_id=135679930]
 layout_mode = 2
 size_flags_horizontal = 3
 mouse_filter = 2
 color = Color(0.615686, 0.611765, 0.65098, 1)
 
-[node name="DamageTick12" type="ColorRect" parent="DamageTicks/BG/Ticks"]
+[node name="DamageTick12" type="ColorRect" parent="DamageTicks/BG/Ticks" unique_id=969234950]
 layout_mode = 2
 size_flags_horizontal = 3
 mouse_filter = 2
 color = Color(0.615686, 0.611765, 0.65098, 1)
 
-[node name="DamageTick13" type="ColorRect" parent="DamageTicks/BG/Ticks"]
+[node name="DamageTick13" type="ColorRect" parent="DamageTicks/BG/Ticks" unique_id=386552946]
 layout_mode = 2
 size_flags_horizontal = 3
 mouse_filter = 2
 color = Color(0.615686, 0.611765, 0.65098, 1)
 
-[node name="DamageTick14" type="ColorRect" parent="DamageTicks/BG/Ticks"]
+[node name="DamageTick14" type="ColorRect" parent="DamageTicks/BG/Ticks" unique_id=639237715]
 layout_mode = 2
 size_flags_horizontal = 3
 mouse_filter = 2
 color = Color(0.615686, 0.611765, 0.65098, 1)
 
-[node name="DamageTick15" type="ColorRect" parent="DamageTicks/BG/Ticks"]
+[node name="DamageTick15" type="ColorRect" parent="DamageTicks/BG/Ticks" unique_id=386835099]
 layout_mode = 2
 size_flags_horizontal = 3
 mouse_filter = 2
 color = Color(0.615686, 0.611765, 0.65098, 1)
-
-[node name="CenterPivot" type="Node" parent="DamageTicks/BG"]
-script = ExtResource("2_8ljw0")

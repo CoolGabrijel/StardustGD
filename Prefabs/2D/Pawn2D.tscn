@@ -1,6 +1,6 @@
-[gd_scene load_steps=22 format=3 uid="uid://dd12b25ehcgfr"]
+[gd_scene format=3 uid="uid://dd12b25ehcgfr"]
 
-[ext_resource type="Script" path="res://Scripts/2D/Pawn2D.cs" id="1_2s7n1"]
+[ext_resource type="Script" uid="uid://dyx3p2750gm7u" path="res://Scripts/2D/Pawn2D.cs" id="1_2s7n1"]
 [ext_resource type="Texture2D" uid="uid://bn8evfrs86315" path="res://Textures/Other/HD Circle.png" id="1_400ln"]
 [ext_resource type="Texture2D" uid="uid://cf2xy8cu14wbe" path="res://Textures/CaptainHoers/Horse cards/Concorde.png" id="1_qgbsi"]
 [ext_resource type="Material" uid="uid://b2atvok2hwcoa" path="res://Materials/2D/Circular Portraits/RosettaCircle.tres" id="3_3v1r2"]
@@ -32,7 +32,7 @@ gradient = SubResource("Gradient_nobyt")
 fill = 1
 fill_from = Vector2(0.5, 0.5)
 
-[node name="Pawn2D" type="Node2D" node_paths=PackedStringArray("area", "charSprite", "energyCardContainer", "auroraFlash", "auroraSfx", "wolframAbilityNode")]
+[node name="Pawn2D" type="Node2D" unique_id=299336331 node_paths=PackedStringArray("area", "charSprite", "energyCardContainer", "auroraFlash", "auroraSfx", "wolframAbilityNode")]
 script = ExtResource("1_2s7n1")
 area = NodePath("Area2D")
 charSprite = NodePath("CharSprite")
@@ -44,22 +44,22 @@ shaders = Array[ShaderMaterial]([ExtResource("3_xvb6n"), ExtResource("3_61e12"),
 textures = Array[Texture2D]([ExtResource("1_qgbsi"), ExtResource("4_hta4c"), ExtResource("4_y410x"), ExtResource("4_bxnp0"), ExtResource("4_355nh")])
 pickupPrefab = ExtResource("12_m4vaj")
 
-[node name="Area2D" type="Area2D" parent="."]
+[node name="Area2D" type="Area2D" parent="." unique_id=1109680193]
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D"]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=1478083989]
 shape = SubResource("CircleShape2D_hkkdo")
 
-[node name="EnergyCards" type="Node2D" parent="."]
+[node name="EnergyCards" type="Node2D" parent="." unique_id=1741914048]
 
-[node name="Card" type="Node2D" parent="EnergyCards"]
+[node name="Card" type="Node2D" parent="EnergyCards" unique_id=1047325610]
 scale = Vector2(0.75, 0.75)
 
-[node name="Sprite2D" type="Sprite2D" parent="EnergyCards/Card"]
+[node name="Sprite2D" type="Sprite2D" parent="EnergyCards/Card" unique_id=1935688163]
 position = Vector2(0, -225)
 rotation = -1.5708
 texture = ExtResource("14_4summ")
 
-[node name="Label" type="Label" parent="EnergyCards/Card"]
+[node name="Label" type="Label" parent="EnergyCards/Card" unique_id=756807337]
 self_modulate = Color(0.215686, 0.27451, 0.4, 1)
 anchors_preset = 15
 anchor_right = 1.0
@@ -76,16 +76,16 @@ text = "5"
 horizontal_alignment = 1
 vertical_alignment = 1
 
-[node name="Card2" type="Node2D" parent="EnergyCards"]
+[node name="Card2" type="Node2D" parent="EnergyCards" unique_id=1018171615]
 rotation = 0.523599
 scale = Vector2(0.75, 0.75)
 
-[node name="Sprite2D" type="Sprite2D" parent="EnergyCards/Card2"]
+[node name="Sprite2D" type="Sprite2D" parent="EnergyCards/Card2" unique_id=1642660134]
 position = Vector2(0, -225)
 rotation = -1.5708
 texture = ExtResource("14_4summ")
 
-[node name="Label" type="Label" parent="EnergyCards/Card2"]
+[node name="Label" type="Label" parent="EnergyCards/Card2" unique_id=1647872305]
 self_modulate = Color(0, 0, 0, 1)
 anchors_preset = 15
 anchor_right = 1.0
@@ -102,16 +102,16 @@ text = "5"
 horizontal_alignment = 1
 vertical_alignment = 1
 
-[node name="Card3" type="Node2D" parent="EnergyCards"]
+[node name="Card3" type="Node2D" parent="EnergyCards" unique_id=403700460]
 rotation = 1.0472
 scale = Vector2(0.75, 0.75)
 
-[node name="Sprite2D" type="Sprite2D" parent="EnergyCards/Card3"]
+[node name="Sprite2D" type="Sprite2D" parent="EnergyCards/Card3" unique_id=209217687]
 position = Vector2(0, -225)
 rotation = -1.5708
 texture = ExtResource("14_4summ")
 
-[node name="Label" type="Label" parent="EnergyCards/Card3"]
+[node name="Label" type="Label" parent="EnergyCards/Card3" unique_id=348245028]
 self_modulate = Color(0, 0, 0, 1)
 anchors_preset = 15
 anchor_right = 1.0
@@ -128,16 +128,16 @@ text = "5"
 horizontal_alignment = 1
 vertical_alignment = 1
 
-[node name="Card4" type="Node2D" parent="EnergyCards"]
+[node name="Card4" type="Node2D" parent="EnergyCards" unique_id=1701499027]
 rotation = -0.523599
 scale = Vector2(0.75, 0.75)
 
-[node name="Sprite2D" type="Sprite2D" parent="EnergyCards/Card4"]
+[node name="Sprite2D" type="Sprite2D" parent="EnergyCards/Card4" unique_id=918054931]
 position = Vector2(0, -225)
 rotation = -1.5708
 texture = ExtResource("14_4summ")
 
-[node name="Label" type="Label" parent="EnergyCards/Card4"]
+[node name="Label" type="Label" parent="EnergyCards/Card4" unique_id=1102858926]
 self_modulate = Color(0, 0, 0, 1)
 anchors_preset = 15
 anchor_right = 1.0
@@ -154,16 +154,16 @@ text = "5"
 horizontal_alignment = 1
 vertical_alignment = 1
 
-[node name="Card5" type="Node2D" parent="EnergyCards"]
+[node name="Card5" type="Node2D" parent="EnergyCards" unique_id=2120219326]
 rotation = -1.0472
 scale = Vector2(0.75, 0.75)
 
-[node name="Sprite2D" type="Sprite2D" parent="EnergyCards/Card5"]
+[node name="Sprite2D" type="Sprite2D" parent="EnergyCards/Card5" unique_id=525734316]
 position = Vector2(0, -225)
 rotation = -1.5708
 texture = ExtResource("14_4summ")
 
-[node name="Label" type="Label" parent="EnergyCards/Card5"]
+[node name="Label" type="Label" parent="EnergyCards/Card5" unique_id=1539445673]
 self_modulate = Color(0, 0, 0, 1)
 anchors_preset = 15
 anchor_right = 1.0
@@ -180,34 +180,34 @@ text = "5"
 horizontal_alignment = 1
 vertical_alignment = 1
 
-[node name="WolframAddCard" type="Sprite2D" parent="."]
+[node name="WolframAddCard" type="Sprite2D" parent="." unique_id=687707096]
 position = Vector2(189, 145)
 texture = ExtResource("14_4summ")
 
-[node name="Plus" type="Sprite2D" parent="WolframAddCard"]
+[node name="Plus" type="Sprite2D" parent="WolframAddCard" unique_id=297507915]
 position = Vector2(50, 42)
 scale = Vector2(0.145, 0.145)
 texture = ExtResource("15_rbygt")
 
-[node name="Bolt" type="Sprite2D" parent="WolframAddCard"]
+[node name="Bolt" type="Sprite2D" parent="WolframAddCard" unique_id=1039902957]
 self_modulate = Color(0.215686, 0.27451, 0.4, 1)
 position = Vector2(-16, 1)
 texture = ExtResource("16_e2e0q")
 
-[node name="BGSprite" type="Sprite2D" parent="."]
+[node name="BGSprite" type="Sprite2D" parent="." unique_id=1594064060]
 self_modulate = Color(0, 0, 0, 1)
 scale = Vector2(0.644, 0.644)
 texture = ExtResource("1_400ln")
 
-[node name="CharSprite" type="Sprite2D" parent="."]
+[node name="CharSprite" type="Sprite2D" parent="." unique_id=60911106]
 material = ExtResource("3_xvb6n")
 scale = Vector2(0.115, 0.115)
 texture = ExtResource("1_qgbsi")
 
-[node name="AuroraFlash" type="Sprite2D" parent="."]
+[node name="AuroraFlash" type="Sprite2D" parent="." unique_id=1452943531]
 show_behind_parent = true
 texture = SubResource("GradientTexture2D_yi17e")
 
-[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="."]
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=1586652326]
 stream = ExtResource("18_g7mng")
 bus = &"Sfx"

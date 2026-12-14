@@ -1,12 +1,12 @@
-[gd_scene load_steps=10 format=3 uid="uid://drnsv3rfbym4u"]
+[gd_scene format=3 uid="uid://drnsv3rfbym4u"]
 
 [ext_resource type="Texture2D" uid="uid://dnx5b7ntdwov8" path="res://Textures/CaptainHoers/Video icons/Winnar.png" id="1_1l75m"]
-[ext_resource type="Script" path="res://Scripts/UI/Game/VictoryScreen.cs" id="1_2hnj5"]
+[ext_resource type="Script" uid="uid://bskidasvk7ya3" path="res://Scripts/UI/Game/VictoryScreen.cs" id="1_2hnj5"]
 [ext_resource type="FontFile" uid="uid://jb1ewcqnawpf" path="res://Fonts/planetncompact.ttf" id="2_ptf3e"]
 [ext_resource type="Texture2D" uid="uid://coj87xj33rl2r" path="res://Textures/CaptainHoers/Video icons/Ico_X.png" id="3_p0h67"]
 [ext_resource type="Texture2D" uid="uid://cf2xy8cu14wbe" path="res://Textures/CaptainHoers/Horse cards/Concorde.png" id="5_0wb5v"]
 [ext_resource type="Shader" uid="uid://cac7re2oe0rws" path="res://Shaders/TurnOrderPawnShader.tres" id="5_y6b2l"]
-[ext_resource type="Script" path="res://Scripts/UI/Game/StatTracker.cs" id="7_uuvmt"]
+[ext_resource type="Script" uid="uid://cuf4igqxjauf2" path="res://Scripts/UI/Game/StatTracker.cs" id="7_uuvmt"]
 
 [sub_resource type="LabelSettings" id="LabelSettings_2h3ti"]
 font = ExtResource("2_ptf3e")
@@ -17,7 +17,7 @@ shader_parameter/Panning = Vector2(0, 0)
 shader_parameter/Scale = 1.0
 shader_parameter/Flip = true
 
-[node name="VictoryScreen" type="Control" node_paths=PackedStringArray("popup", "screen", "title", "tracker")]
+[node name="VictoryScreen" type="Control" unique_id=718813962 node_paths=PackedStringArray("popup", "screen", "title", "tracker")]
 layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
@@ -30,7 +30,7 @@ screen = NodePath("Window")
 title = NodePath("Window/VBoxContainer/WindowHeader/HBoxContainer/Label")
 tracker = NodePath("Window/VBoxContainer/WindowContent/Stats")
 
-[node name="Window" type="ColorRect" parent="."]
+[node name="Window" type="ColorRect" parent="." unique_id=1838901972]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -43,7 +43,7 @@ grow_horizontal = 2
 grow_vertical = 2
 color = Color(0.843137, 0.843137, 0.843137, 1)
 
-[node name="VBoxContainer" type="VBoxContainer" parent="Window"]
+[node name="VBoxContainer" type="VBoxContainer" parent="Window" unique_id=2038820903]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -52,30 +52,30 @@ grow_horizontal = 2
 grow_vertical = 2
 theme_override_constants/separation = 0
 
-[node name="WindowHeader" type="ColorRect" parent="Window/VBoxContainer"]
+[node name="WindowHeader" type="ColorRect" parent="Window/VBoxContainer" unique_id=700272043]
 custom_minimum_size = Vector2(0, 20)
 layout_mode = 2
 color = Color(0.215686, 0.27451, 0.4, 1)
 
-[node name="HBoxContainer" type="HBoxContainer" parent="Window/VBoxContainer/WindowHeader"]
+[node name="HBoxContainer" type="HBoxContainer" parent="Window/VBoxContainer/WindowHeader" unique_id=261676934]
 layout_mode = 1
 anchors_preset = 9
 anchor_bottom = 1.0
 offset_right = 40.0
 grow_vertical = 2
 
-[node name="WindowIcon" type="TextureRect" parent="Window/VBoxContainer/WindowHeader/HBoxContainer"]
+[node name="WindowIcon" type="TextureRect" parent="Window/VBoxContainer/WindowHeader/HBoxContainer" unique_id=489838468]
 layout_mode = 2
 texture = ExtResource("1_1l75m")
 expand_mode = 3
 
-[node name="Label" type="Label" parent="Window/VBoxContainer/WindowHeader/HBoxContainer"]
+[node name="Label" type="Label" parent="Window/VBoxContainer/WindowHeader/HBoxContainer" unique_id=1685381266]
 layout_mode = 2
 text = "Victory.log"
 label_settings = SubResource("LabelSettings_2h3ti")
 vertical_alignment = 1
 
-[node name="Button" type="Button" parent="Window/VBoxContainer/WindowHeader"]
+[node name="Button" type="Button" parent="Window/VBoxContainer/WindowHeader" unique_id=445581924]
 layout_mode = 1
 anchors_preset = -1
 anchor_left = 1.0
@@ -88,11 +88,11 @@ icon = ExtResource("3_p0h67")
 icon_alignment = 1
 expand_icon = true
 
-[node name="WindowContent" type="Control" parent="Window/VBoxContainer"]
+[node name="WindowContent" type="Control" parent="Window/VBoxContainer" unique_id=722113954]
 layout_mode = 2
 size_flags_vertical = 3
 
-[node name="Button" type="Button" parent="Window/VBoxContainer/WindowContent"]
+[node name="Button" type="Button" parent="Window/VBoxContainer/WindowContent" unique_id=316230342]
 layout_mode = 1
 anchors_preset = 7
 anchor_left = 0.5
@@ -149,7 +149,7 @@ offset_right = 234.0
 grow_vertical = 2
 mouse_filter = 2
 
-[node name="TextureRect" type="TextureRect" parent="Window/VBoxContainer/WindowContent/PortraitContainer"]
+[node name="TextureRect" type="TextureRect" parent="Window/VBoxContainer/WindowContent/PortraitContainer" unique_id=818269889]
 material = SubResource("ShaderMaterial_3squ7")
 layout_mode = 1
 anchors_preset = 9
@@ -161,7 +161,7 @@ texture = ExtResource("5_0wb5v")
 expand_mode = 2
 stretch_mode = 4
 
-[node name="Stats" type="Control" parent="Window/VBoxContainer/WindowContent" node_paths=PackedStringArray("dmgLabel")]
+[node name="Stats" type="Control" parent="Window/VBoxContainer/WindowContent" unique_id=333363366 node_paths=PackedStringArray("dmgLabel")]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -175,14 +175,14 @@ grow_vertical = 2
 script = ExtResource("7_uuvmt")
 dmgLabel = NodePath("Label")
 
-[node name="Label" type="Label" parent="Window/VBoxContainer/WindowContent/Stats"]
+[node name="Label" type="Label" parent="Window/VBoxContainer/WindowContent/Stats" unique_id=69640198]
 layout_mode = 0
 offset_right = 40.0
 offset_bottom = 23.0
 theme_override_colors/font_color = Color(0, 0, 0, 1)
 text = "Total Damage: 4"
 
-[node name="Popup" type="ColorRect" parent="."]
+[node name="Popup" type="ColorRect" parent="." unique_id=1663187283]
 layout_mode = 1
 anchors_preset = -1
 anchor_left = 1.0

@@ -1,4 +1,4 @@
-[gd_resource type="AtlasTexture" load_steps=2 format=3 uid="uid://wd1krnh26tmg"]
+[gd_resource type="AtlasTexture" format=3 uid="uid://wd1krnh26tmg"]
 
 [ext_resource type="Texture2D" uid="uid://53kiamwvalcm" path="res://Textures/CaptainHoers/Rooms/RoomCards.png" id="1_ldlyw"]
 

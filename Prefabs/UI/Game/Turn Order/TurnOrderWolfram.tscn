@@ -1,4 +1,4 @@
-[gd_scene load_steps=6 format=3 uid="uid://dxbs0hpj3vpvi"]
+[gd_scene format=3 uid="uid://dxbs0hpj3vpvi"]
 
 [ext_resource type="Shader" uid="uid://cac7re2oe0rws" path="res://Shaders/TurnOrderPawnShader.tres" id="1_13pmv"]
 [ext_resource type="Texture2D" uid="uid://dxw4c53leeyvu" path="res://Textures/CaptainHoers/Horse cards/Wolfram.png" id="2_et0b4"]
@@ -14,13 +14,13 @@ shader_parameter/Flip = false
 font = ExtResource("3_2id3u")
 font_size = 13
 
-[node name="Wolfram" type="Control"]
-clip_contents = true
+[node name="Wolfram" type="Control" unique_id=276891998]
 custom_minimum_size = Vector2(0, 30)
+clip_contents = true
 layout_mode = 3
 anchors_preset = 0
 
-[node name="BG5" type="ColorRect" parent="."]
+[node name="BG5" type="ColorRect" parent="." unique_id=629429254]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -29,7 +29,7 @@ grow_horizontal = 2
 grow_vertical = 2
 color = Color(0, 0, 0, 0.196078)
 
-[node name="Portrait5" type="TextureRect" parent="."]
+[node name="Portrait5" type="TextureRect" parent="." unique_id=419197695]
 material = SubResource("ShaderMaterial_g6ahd")
 layout_mode = 1
 anchors_preset = 15
@@ -40,7 +40,7 @@ grow_vertical = 2
 texture = ExtResource("2_et0b4")
 expand_mode = 4
 
-[node name="Label" type="Label" parent="."]
+[node name="Label" type="Label" parent="." unique_id=1853339203]
 layout_mode = 1
 anchors_preset = 6
 anchor_left = 1.0

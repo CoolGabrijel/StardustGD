@@ -1,7 +1,7 @@
-[gd_scene load_steps=37 format=3 uid="uid://cwnns2jklwavn"]
+[gd_scene format=3 uid="uid://cwnns2jklwavn"]
 
 [ext_resource type="Theme" uid="uid://beri00884ypmy" path="res://Themes/MainTheme.tres" id="1_8pbng"]
-[ext_resource type="Script" path="res://Scripts/UI/Menu/PlayerSlot.cs" id="1_boct3"]
+[ext_resource type="Script" uid="uid://bs70ssbesj0cr" path="res://Scripts/UI/Menu/PlayerSlot.cs" id="1_boct3"]
 [ext_resource type="Texture2D" uid="uid://cpk05b2mm7bje" path="res://Textures/CaptainHoers/Horse cards/Aurora.png" id="1_ndgp0"]
 [ext_resource type="Texture2D" uid="uid://cf2xy8cu14wbe" path="res://Textures/CaptainHoers/Horse cards/Concorde.png" id="2_c4nol"]
 [ext_resource type="Material" uid="uid://d02hdwrqarhyh" path="res://Materials/2D/Greyscale.tres" id="3_8v3ty"]
@@ -11,9 +11,7 @@
 [ext_resource type="Texture2D" uid="uid://kvphavh0hdu" path="res://Textures/CaptainHoers/RandomCard.png" id="6_a5r8y"]
 [ext_resource type="Texture2D" uid="uid://4qydkeog265d" path="res://Textures/Other/Lobby_Frame_New.png" id="9_ibks8"]
 [ext_resource type="Texture2D" uid="uid://llrsidiajdsu" path="res://Textures/Other/RoundedTriangle.png" id="11_3druv"]
-[ext_resource type="Script" path="res://Scripts/UI/AdvancedPivot.cs" id="12_3ogi6"]
 [ext_resource type="Texture2D" uid="uid://cj2uv7qqst7ee" path="res://Textures/Other/SmoothDrawer.png" id="12_gf1qx"]
-[ext_resource type="Script" path="res://Scripts/UI/CenterPivot.cs" id="12_lmt2o"]
 [ext_resource type="PackedScene" uid="uid://7ky63yvh43nu" path="res://Prefabs/UI/Menu/Lobby/LobbySelectableChar.tscn" id="13_oa10e"]
 [ext_resource type="Texture2D" uid="uid://defq6ia742nep" path="res://Textures/Other/Hex.png" id="15_47iat"]
 [ext_resource type="Texture2D" uid="uid://4e7r8fflwlh1" path="res://Textures/CaptainHoers/Video icons/Ring.png" id="15_yl70u"]
@@ -105,13 +103,13 @@ gradient = SubResource("Gradient_62b6i")
 fill_from = Vector2(0.5, 1)
 fill_to = Vector2(0.5, 0)
 
-[node name="PlayerSlot" type="Control" node_paths=PackedStringArray("portrait", "nameplate", "youLabel", "characterSelectDrawer", "fadeRect", "curtainRect", "particles", "audioStreamPlayer", "slotClickAudio", "pdaGraphic", "readyLight")]
+[node name="PlayerSlot" type="Control" unique_id=614463423 node_paths=PackedStringArray("portrait", "nameplate", "youLabel", "characterSelectDrawer", "fadeRect", "curtainRect", "particles", "audioStreamPlayer", "slotClickAudio", "pdaGraphic", "readyLight")]
 custom_minimum_size = Vector2(180, 0)
 layout_mode = 3
 anchors_preset = 0
 offset_right = 180.0
 offset_bottom = 362.0
-pivot_offset = Vector2(90, 413.766)
+pivot_offset_ratio = Vector2(0.5, 1.143)
 theme = ExtResource("1_8pbng")
 script = ExtResource("1_boct3")
 portrait = NodePath("PDA/PortraitWindow/Portrait")
@@ -135,7 +133,7 @@ portraits = {
 "Zambuko": ExtResource("4_yh51v")
 }
 
-[node name="RamSlotBack" type="Control" parent="."]
+[node name="RamSlotBack" type="Control" parent="." unique_id=932324870]
 layout_mode = 1
 anchors_preset = 12
 anchor_top = 1.0
@@ -146,7 +144,7 @@ offset_bottom = 52.0
 grow_horizontal = 2
 grow_vertical = 0
 
-[node name="ColorRect" type="ColorRect" parent="RamSlotBack"]
+[node name="ColorRect" type="ColorRect" parent="RamSlotBack" unique_id=208731658]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -155,7 +153,7 @@ grow_horizontal = 2
 grow_vertical = 2
 color = Color(0.192157, 0.192157, 0.192157, 1)
 
-[node name="ColorRect2" type="ColorRect" parent="RamSlotBack"]
+[node name="ColorRect2" type="ColorRect" parent="RamSlotBack" unique_id=381270473]
 layout_mode = 1
 anchors_preset = -1
 anchor_left = 0.02
@@ -168,7 +166,7 @@ grow_horizontal = 2
 grow_vertical = 2
 color = Color(0.281187, 0.281187, 0.281187, 1)
 
-[node name="Shadow" type="TextureRect" parent="RamSlotBack/ColorRect2"]
+[node name="Shadow" type="TextureRect" parent="RamSlotBack/ColorRect2" unique_id=1273007239]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -178,7 +176,7 @@ grow_vertical = 2
 texture = SubResource("GradientTexture2D_ka4bk")
 expand_mode = 1
 
-[node name="ColorRect3" type="ColorRect" parent="RamSlotBack"]
+[node name="ColorRect3" type="ColorRect" parent="RamSlotBack" unique_id=1689570108]
 layout_mode = 1
 anchors_preset = 13
 anchor_left = 0.5
@@ -190,7 +188,7 @@ grow_horizontal = 2
 grow_vertical = 2
 color = Color(0.192157, 0.192157, 0.192157, 1)
 
-[node name="PDA" type="Control" parent="."]
+[node name="PDA" type="Control" parent="." unique_id=1692879568]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -199,7 +197,7 @@ grow_horizontal = 2
 grow_vertical = 2
 mouse_filter = 2
 
-[node name="CharSelect" type="Control" parent="PDA"]
+[node name="CharSelect" type="Control" parent="PDA" unique_id=1066502904]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -208,7 +206,7 @@ grow_horizontal = 2
 grow_vertical = 2
 mouse_filter = 1
 
-[node name="BG" type="ColorRect" parent="PDA/CharSelect"]
+[node name="BG" type="ColorRect" parent="PDA/CharSelect" unique_id=336798857]
 layout_mode = 1
 anchors_preset = 11
 anchor_left = 1.0
@@ -223,7 +221,7 @@ grow_vertical = 2
 mouse_filter = 1
 color = Color(0.94902, 0.94902, 0.94902, 1)
 
-[node name="BG2" type="ColorRect" parent="PDA/CharSelect"]
+[node name="BG2" type="ColorRect" parent="PDA/CharSelect" unique_id=215031925]
 layout_mode = 1
 anchors_preset = 11
 anchor_left = 1.0
@@ -237,7 +235,7 @@ grow_vertical = 2
 mouse_filter = 1
 color = Color(0.907942, 0.907942, 0.907942, 1)
 
-[node name="Drawer" type="NinePatchRect" parent="PDA/CharSelect"]
+[node name="Drawer" type="NinePatchRect" parent="PDA/CharSelect" unique_id=1918135244]
 self_modulate = Color(0.94902, 0.94902, 0.94902, 1)
 clip_children = 2
 layout_mode = 1
@@ -252,17 +250,13 @@ offset_bottom = -163.0
 grow_horizontal = 0
 grow_vertical = 2
 rotation = 1.5708
-pivot_offset = Vector2(167, 21)
+pivot_offset_ratio = Vector2(0.5, 0.5)
 mouse_filter = 1
 texture = ExtResource("12_gf1qx")
 patch_margin_left = 76
 patch_margin_right = 78
 
-[node name="AdvancedPivot" type="Node" parent="PDA/CharSelect/Drawer"]
-script = ExtResource("12_3ogi6")
-pivot = Vector2(0.5, 0.5)
-
-[node name="Label" type="Label" parent="PDA/CharSelect/Drawer"]
+[node name="Label" type="Label" parent="PDA/CharSelect/Drawer" unique_id=1623957443]
 layout_mode = 1
 anchors_preset = 6
 anchor_left = 1.0
@@ -275,11 +269,11 @@ offset_right = -70.5
 offset_bottom = 16.0004
 grow_horizontal = 0
 grow_vertical = 2
-pivot_offset = Vector2(99, 11.5)
+pivot_offset_ratio = Vector2(0.5, 0.5)
 theme_override_colors/font_color = Color(0, 0, 0, 1)
 text = "CHARACTER SELECT"
 
-[node name="TextureRect" type="TextureRect" parent="PDA/CharSelect/Drawer/Label"]
+[node name="TextureRect" type="TextureRect" parent="PDA/CharSelect/Drawer/Label" unique_id=1086769366]
 modulate = Color(0.190762, 0.190762, 0.190762, 1)
 layout_mode = 0
 offset_left = -23.29
@@ -291,7 +285,7 @@ texture = ExtResource("11_3druv")
 expand_mode = 4
 flip_v = true
 
-[node name="TextureRect2" type="TextureRect" parent="PDA/CharSelect/Drawer/Label"]
+[node name="TextureRect2" type="TextureRect" parent="PDA/CharSelect/Drawer/Label" unique_id=1614471617]
 modulate = Color(0.190762, 0.190762, 0.190762, 1)
 layout_mode = 0
 offset_left = 204.0
@@ -303,10 +297,7 @@ texture = ExtResource("11_3druv")
 expand_mode = 4
 flip_v = true
 
-[node name="CenterPivot" type="Node" parent="PDA/CharSelect/Drawer/Label"]
-script = ExtResource("12_lmt2o")
-
-[node name="CharacterSelection" type="Control" parent="PDA/CharSelect"]
+[node name="CharacterSelection" type="Control" parent="PDA/CharSelect" unique_id=419543755]
 layout_mode = 1
 anchors_preset = 8
 anchor_left = 0.5
@@ -321,7 +312,7 @@ grow_horizontal = 2
 grow_vertical = 2
 mouse_filter = 2
 
-[node name="VBoxContainer" type="VBoxContainer" parent="PDA/CharSelect/CharacterSelection"]
+[node name="VBoxContainer" type="VBoxContainer" parent="PDA/CharSelect/CharacterSelection" unique_id=755224643]
 layout_mode = 1
 anchors_preset = -1
 anchor_right = 0.5
@@ -332,30 +323,30 @@ mouse_filter = 2
 theme_override_constants/separation = -20
 alignment = 1
 
-[node name="Random" parent="PDA/CharSelect/CharacterSelection/VBoxContainer" instance=ExtResource("13_oa10e")]
+[node name="Random" parent="PDA/CharSelect/CharacterSelection/VBoxContainer" unique_id=428089413 instance=ExtResource("13_oa10e")]
 layout_mode = 2
 isRandom = true
 
-[node name="Concorde" parent="PDA/CharSelect/CharacterSelection/VBoxContainer" instance=ExtResource("13_oa10e")]
+[node name="Concorde" parent="PDA/CharSelect/CharacterSelection/VBoxContainer" unique_id=407832161 instance=ExtResource("13_oa10e")]
 layout_mode = 2
 
-[node name="Aurora" parent="PDA/CharSelect/CharacterSelection/VBoxContainer" instance=ExtResource("13_oa10e")]
+[node name="Aurora" parent="PDA/CharSelect/CharacterSelection/VBoxContainer" unique_id=1794119185 instance=ExtResource("13_oa10e")]
 layout_mode = 2
 PawnType = 1
 
-[node name="Zambuko" parent="PDA/CharSelect/CharacterSelection/VBoxContainer" instance=ExtResource("13_oa10e")]
+[node name="Zambuko" parent="PDA/CharSelect/CharacterSelection/VBoxContainer" unique_id=1756246906 instance=ExtResource("13_oa10e")]
 layout_mode = 2
 PawnType = 2
 
-[node name="Rosetta" parent="PDA/CharSelect/CharacterSelection/VBoxContainer" instance=ExtResource("13_oa10e")]
+[node name="Rosetta" parent="PDA/CharSelect/CharacterSelection/VBoxContainer" unique_id=2068838959 instance=ExtResource("13_oa10e")]
 layout_mode = 2
 PawnType = 3
 
-[node name="Wolfram" parent="PDA/CharSelect/CharacterSelection/VBoxContainer" instance=ExtResource("13_oa10e")]
+[node name="Wolfram" parent="PDA/CharSelect/CharacterSelection/VBoxContainer" unique_id=1360845352 instance=ExtResource("13_oa10e")]
 layout_mode = 2
 PawnType = 4
 
-[node name="Shadow" type="TextureRect" parent="PDA"]
+[node name="Shadow" type="TextureRect" parent="PDA" unique_id=1786592597]
 layout_mode = 1
 anchors_preset = 11
 anchor_left = 1.0
@@ -370,7 +361,7 @@ mouse_filter = 2
 texture = SubResource("GradientTexture2D_4velp")
 expand_mode = 1
 
-[node name="NewFrame" type="Control" parent="PDA"]
+[node name="NewFrame" type="Control" parent="PDA" unique_id=1382701366]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -379,7 +370,7 @@ grow_horizontal = 2
 grow_vertical = 2
 mouse_filter = 2
 
-[node name="NinePatchRect" type="NinePatchRect" parent="PDA/NewFrame"]
+[node name="NinePatchRect" type="NinePatchRect" parent="PDA/NewFrame" unique_id=680793925]
 self_modulate = Color(0.92, 0.941333, 1, 1)
 layout_mode = 1
 anchors_preset = 15
@@ -397,7 +388,7 @@ patch_margin_top = 78
 patch_margin_right = 65
 patch_margin_bottom = 61
 
-[node name="RAM" type="Control" parent="PDA/NewFrame/NinePatchRect"]
+[node name="RAM" type="Control" parent="PDA/NewFrame/NinePatchRect" unique_id=1771176800]
 layout_mode = 1
 anchors_preset = 12
 anchor_top = 1.0
@@ -410,7 +401,7 @@ grow_horizontal = 2
 grow_vertical = 0
 mouse_filter = 2
 
-[node name="Bind" type="ColorRect" parent="PDA/NewFrame/NinePatchRect/RAM"]
+[node name="Bind" type="ColorRect" parent="PDA/NewFrame/NinePatchRect/RAM" unique_id=1538658471]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -420,7 +411,7 @@ grow_horizontal = 2
 grow_vertical = 2
 color = Color(0.0313726, 0.0666667, 0.0745098, 1)
 
-[node name="Left" type="Control" parent="PDA/NewFrame/NinePatchRect/RAM"]
+[node name="Left" type="Control" parent="PDA/NewFrame/NinePatchRect/RAM" unique_id=955780021]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -429,7 +420,7 @@ offset_right = -69.0
 grow_horizontal = 2
 grow_vertical = 2
 
-[node name="BG" type="ColorRect" parent="PDA/NewFrame/NinePatchRect/RAM/Left"]
+[node name="BG" type="ColorRect" parent="PDA/NewFrame/NinePatchRect/RAM/Left" unique_id=1045585599]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -438,7 +429,7 @@ grow_horizontal = 2
 grow_vertical = 2
 color = Color(0.1148, 0.241453, 0.28, 1)
 
-[node name="Pins" type="HBoxContainer" parent="PDA/NewFrame/NinePatchRect/RAM/Left"]
+[node name="Pins" type="HBoxContainer" parent="PDA/NewFrame/NinePatchRect/RAM/Left" unique_id=1231494895]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -451,82 +442,82 @@ grow_vertical = 2
 theme_override_constants/separation = 2
 alignment = 1
 
-[node name="Pin" type="ColorRect" parent="PDA/NewFrame/NinePatchRect/RAM/Left/Pins"]
+[node name="Pin" type="ColorRect" parent="PDA/NewFrame/NinePatchRect/RAM/Left/Pins" unique_id=1386003448]
 layout_mode = 2
 size_flags_horizontal = 3
 color = Color(0.768627, 0.788235, 0.14902, 1)
 
-[node name="Pin2" type="ColorRect" parent="PDA/NewFrame/NinePatchRect/RAM/Left/Pins"]
+[node name="Pin2" type="ColorRect" parent="PDA/NewFrame/NinePatchRect/RAM/Left/Pins" unique_id=278135689]
 layout_mode = 2
 size_flags_horizontal = 3
 color = Color(0.768627, 0.788235, 0.14902, 1)
 
-[node name="Pin3" type="ColorRect" parent="PDA/NewFrame/NinePatchRect/RAM/Left/Pins"]
+[node name="Pin3" type="ColorRect" parent="PDA/NewFrame/NinePatchRect/RAM/Left/Pins" unique_id=1898802774]
 layout_mode = 2
 size_flags_horizontal = 3
 color = Color(0.768627, 0.788235, 0.14902, 1)
 
-[node name="Pin4" type="ColorRect" parent="PDA/NewFrame/NinePatchRect/RAM/Left/Pins"]
+[node name="Pin4" type="ColorRect" parent="PDA/NewFrame/NinePatchRect/RAM/Left/Pins" unique_id=15037180]
 layout_mode = 2
 size_flags_horizontal = 3
 color = Color(0.768627, 0.788235, 0.14902, 1)
 
-[node name="Pin5" type="ColorRect" parent="PDA/NewFrame/NinePatchRect/RAM/Left/Pins"]
+[node name="Pin5" type="ColorRect" parent="PDA/NewFrame/NinePatchRect/RAM/Left/Pins" unique_id=1823514120]
 layout_mode = 2
 size_flags_horizontal = 3
 color = Color(0.768627, 0.788235, 0.14902, 1)
 
-[node name="Pin6" type="ColorRect" parent="PDA/NewFrame/NinePatchRect/RAM/Left/Pins"]
+[node name="Pin6" type="ColorRect" parent="PDA/NewFrame/NinePatchRect/RAM/Left/Pins" unique_id=1978508949]
 layout_mode = 2
 size_flags_horizontal = 3
 color = Color(0.768627, 0.788235, 0.14902, 1)
 
-[node name="Pin7" type="ColorRect" parent="PDA/NewFrame/NinePatchRect/RAM/Left/Pins"]
+[node name="Pin7" type="ColorRect" parent="PDA/NewFrame/NinePatchRect/RAM/Left/Pins" unique_id=1177639364]
 layout_mode = 2
 size_flags_horizontal = 3
 color = Color(0.768627, 0.788235, 0.14902, 1)
 
-[node name="Pin8" type="ColorRect" parent="PDA/NewFrame/NinePatchRect/RAM/Left/Pins"]
+[node name="Pin8" type="ColorRect" parent="PDA/NewFrame/NinePatchRect/RAM/Left/Pins" unique_id=120596674]
 layout_mode = 2
 size_flags_horizontal = 3
 color = Color(0.768627, 0.788235, 0.14902, 1)
 
-[node name="Pin9" type="ColorRect" parent="PDA/NewFrame/NinePatchRect/RAM/Left/Pins"]
+[node name="Pin9" type="ColorRect" parent="PDA/NewFrame/NinePatchRect/RAM/Left/Pins" unique_id=86236545]
 layout_mode = 2
 size_flags_horizontal = 3
 color = Color(0.768627, 0.788235, 0.14902, 1)
 
-[node name="Pin10" type="ColorRect" parent="PDA/NewFrame/NinePatchRect/RAM/Left/Pins"]
+[node name="Pin10" type="ColorRect" parent="PDA/NewFrame/NinePatchRect/RAM/Left/Pins" unique_id=1145387187]
 layout_mode = 2
 size_flags_horizontal = 3
 color = Color(0.768627, 0.788235, 0.14902, 1)
 
-[node name="Pin11" type="ColorRect" parent="PDA/NewFrame/NinePatchRect/RAM/Left/Pins"]
+[node name="Pin11" type="ColorRect" parent="PDA/NewFrame/NinePatchRect/RAM/Left/Pins" unique_id=567671947]
 layout_mode = 2
 size_flags_horizontal = 3
 color = Color(0.768627, 0.788235, 0.14902, 1)
 
-[node name="Pin12" type="ColorRect" parent="PDA/NewFrame/NinePatchRect/RAM/Left/Pins"]
+[node name="Pin12" type="ColorRect" parent="PDA/NewFrame/NinePatchRect/RAM/Left/Pins" unique_id=1892070039]
 layout_mode = 2
 size_flags_horizontal = 3
 color = Color(0.768627, 0.788235, 0.14902, 1)
 
-[node name="Pin13" type="ColorRect" parent="PDA/NewFrame/NinePatchRect/RAM/Left/Pins"]
+[node name="Pin13" type="ColorRect" parent="PDA/NewFrame/NinePatchRect/RAM/Left/Pins" unique_id=1452407134]
 layout_mode = 2
 size_flags_horizontal = 3
 color = Color(0.768627, 0.788235, 0.14902, 1)
 
-[node name="Pin14" type="ColorRect" parent="PDA/NewFrame/NinePatchRect/RAM/Left/Pins"]
+[node name="Pin14" type="ColorRect" parent="PDA/NewFrame/NinePatchRect/RAM/Left/Pins" unique_id=547251117]
 layout_mode = 2
 size_flags_horizontal = 3
 color = Color(0.768627, 0.788235, 0.14902, 1)
 
-[node name="Pin15" type="ColorRect" parent="PDA/NewFrame/NinePatchRect/RAM/Left/Pins"]
+[node name="Pin15" type="ColorRect" parent="PDA/NewFrame/NinePatchRect/RAM/Left/Pins" unique_id=1678502715]
 layout_mode = 2
 size_flags_horizontal = 3
 color = Color(0.768627, 0.788235, 0.14902, 1)
 
-[node name="Shadow" type="TextureRect" parent="PDA/NewFrame/NinePatchRect/RAM/Left"]
+[node name="Shadow" type="TextureRect" parent="PDA/NewFrame/NinePatchRect/RAM/Left" unique_id=1666277875]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -536,7 +527,7 @@ grow_vertical = 2
 texture = SubResource("GradientTexture2D_ry8s3")
 expand_mode = 1
 
-[node name="Right" type="Control" parent="PDA/NewFrame/NinePatchRect/RAM"]
+[node name="Right" type="Control" parent="PDA/NewFrame/NinePatchRect/RAM" unique_id=1230787193]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -545,7 +536,7 @@ offset_left = 110.0
 grow_horizontal = 2
 grow_vertical = 2
 
-[node name="BG" type="ColorRect" parent="PDA/NewFrame/NinePatchRect/RAM/Right"]
+[node name="BG" type="ColorRect" parent="PDA/NewFrame/NinePatchRect/RAM/Right" unique_id=1411154049]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -554,7 +545,7 @@ grow_horizontal = 2
 grow_vertical = 2
 color = Color(0.113725, 0.243137, 0.278431, 1)
 
-[node name="Pins" type="HBoxContainer" parent="PDA/NewFrame/NinePatchRect/RAM/Right"]
+[node name="Pins" type="HBoxContainer" parent="PDA/NewFrame/NinePatchRect/RAM/Right" unique_id=808998852]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -567,57 +558,57 @@ grow_vertical = 2
 theme_override_constants/separation = 2
 alignment = 1
 
-[node name="Pin" type="ColorRect" parent="PDA/NewFrame/NinePatchRect/RAM/Right/Pins"]
+[node name="Pin" type="ColorRect" parent="PDA/NewFrame/NinePatchRect/RAM/Right/Pins" unique_id=1030014972]
 layout_mode = 2
 size_flags_horizontal = 3
 color = Color(0.768627, 0.788235, 0.14902, 1)
 
-[node name="Pin2" type="ColorRect" parent="PDA/NewFrame/NinePatchRect/RAM/Right/Pins"]
+[node name="Pin2" type="ColorRect" parent="PDA/NewFrame/NinePatchRect/RAM/Right/Pins" unique_id=950088565]
 layout_mode = 2
 size_flags_horizontal = 3
 color = Color(0.768627, 0.788235, 0.14902, 1)
 
-[node name="Pin3" type="ColorRect" parent="PDA/NewFrame/NinePatchRect/RAM/Right/Pins"]
+[node name="Pin3" type="ColorRect" parent="PDA/NewFrame/NinePatchRect/RAM/Right/Pins" unique_id=1754688375]
 layout_mode = 2
 size_flags_horizontal = 3
 color = Color(0.768627, 0.788235, 0.14902, 1)
 
-[node name="Pin4" type="ColorRect" parent="PDA/NewFrame/NinePatchRect/RAM/Right/Pins"]
+[node name="Pin4" type="ColorRect" parent="PDA/NewFrame/NinePatchRect/RAM/Right/Pins" unique_id=1446520006]
 layout_mode = 2
 size_flags_horizontal = 3
 color = Color(0.768627, 0.788235, 0.14902, 1)
 
-[node name="Pin5" type="ColorRect" parent="PDA/NewFrame/NinePatchRect/RAM/Right/Pins"]
+[node name="Pin5" type="ColorRect" parent="PDA/NewFrame/NinePatchRect/RAM/Right/Pins" unique_id=912023134]
 layout_mode = 2
 size_flags_horizontal = 3
 color = Color(0.768627, 0.788235, 0.14902, 1)
 
-[node name="Pin6" type="ColorRect" parent="PDA/NewFrame/NinePatchRect/RAM/Right/Pins"]
+[node name="Pin6" type="ColorRect" parent="PDA/NewFrame/NinePatchRect/RAM/Right/Pins" unique_id=1111255247]
 layout_mode = 2
 size_flags_horizontal = 3
 color = Color(0.768627, 0.788235, 0.14902, 1)
 
-[node name="Pin7" type="ColorRect" parent="PDA/NewFrame/NinePatchRect/RAM/Right/Pins"]
+[node name="Pin7" type="ColorRect" parent="PDA/NewFrame/NinePatchRect/RAM/Right/Pins" unique_id=1628350052]
 layout_mode = 2
 size_flags_horizontal = 3
 color = Color(0.768627, 0.788235, 0.14902, 1)
 
-[node name="Pin8" type="ColorRect" parent="PDA/NewFrame/NinePatchRect/RAM/Right/Pins"]
+[node name="Pin8" type="ColorRect" parent="PDA/NewFrame/NinePatchRect/RAM/Right/Pins" unique_id=2131767177]
 layout_mode = 2
 size_flags_horizontal = 3
 color = Color(0.768627, 0.788235, 0.14902, 1)
 
-[node name="Pin9" type="ColorRect" parent="PDA/NewFrame/NinePatchRect/RAM/Right/Pins"]
+[node name="Pin9" type="ColorRect" parent="PDA/NewFrame/NinePatchRect/RAM/Right/Pins" unique_id=1136091003]
 layout_mode = 2
 size_flags_horizontal = 3
 color = Color(0.768627, 0.788235, 0.14902, 1)
 
-[node name="Pin10" type="ColorRect" parent="PDA/NewFrame/NinePatchRect/RAM/Right/Pins"]
+[node name="Pin10" type="ColorRect" parent="PDA/NewFrame/NinePatchRect/RAM/Right/Pins" unique_id=1728607447]
 layout_mode = 2
 size_flags_horizontal = 3
 color = Color(0.768627, 0.788235, 0.14902, 1)
 
-[node name="Shadow" type="TextureRect" parent="PDA/NewFrame/NinePatchRect/RAM/Right"]
+[node name="Shadow" type="TextureRect" parent="PDA/NewFrame/NinePatchRect/RAM/Right" unique_id=589165393]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -627,7 +618,7 @@ grow_vertical = 2
 texture = SubResource("GradientTexture2D_ry8s3")
 expand_mode = 1
 
-[node name="ReadyLabel" type="Label" parent="PDA/NewFrame/NinePatchRect"]
+[node name="ReadyLabel" type="Label" parent="PDA/NewFrame/NinePatchRect" unique_id=260814004]
 layout_mode = 1
 anchors_preset = 1
 anchor_left = 1.0
@@ -642,7 +633,7 @@ text = "READY"
 horizontal_alignment = 1
 vertical_alignment = 1
 
-[node name="ReadyLight" type="TextureRect" parent="PDA/NewFrame/NinePatchRect"]
+[node name="ReadyLight" type="TextureRect" parent="PDA/NewFrame/NinePatchRect" unique_id=237910172]
 self_modulate = Color(1, 0, 0, 1)
 layout_mode = 1
 anchors_preset = 1
@@ -658,7 +649,7 @@ texture = SubResource("GradientTexture2D_ttpjg")
 expand_mode = 1
 stretch_mode = 5
 
-[node name="PortraitWindow" type="Control" parent="PDA"]
+[node name="PortraitWindow" type="Control" parent="PDA" unique_id=1618580460]
 clip_contents = true
 layout_mode = 1
 anchors_preset = 15
@@ -668,7 +659,7 @@ grow_horizontal = 2
 grow_vertical = 2
 mouse_filter = 1
 
-[node name="BG" type="ColorRect" parent="PDA/PortraitWindow"]
+[node name="BG" type="ColorRect" parent="PDA/PortraitWindow" unique_id=608232689]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -678,7 +669,7 @@ grow_vertical = 2
 mouse_filter = 2
 color = Color(0.192157, 0.192157, 0.192157, 1)
 
-[node name="Open" type="Control" parent="PDA/PortraitWindow"]
+[node name="Open" type="Control" parent="PDA/PortraitWindow" unique_id=2054263564]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -687,7 +678,7 @@ grow_horizontal = 2
 grow_vertical = 2
 mouse_filter = 2
 
-[node name="Ring" type="TextureRect" parent="PDA/PortraitWindow/Open"]
+[node name="Ring" type="TextureRect" parent="PDA/PortraitWindow/Open" unique_id=1623790484]
 layout_mode = 1
 anchors_preset = 8
 anchor_left = 0.5
@@ -705,7 +696,7 @@ texture = ExtResource("15_yl70u")
 expand_mode = 1
 stretch_mode = 5
 
-[node name="Emission" type="TextureRect" parent="PDA/PortraitWindow/Open/Ring"]
+[node name="Emission" type="TextureRect" parent="PDA/PortraitWindow/Open/Ring" unique_id=223046198]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -716,7 +707,7 @@ mouse_filter = 2
 texture = SubResource("GradientTexture2D_k0g7g")
 expand_mode = 1
 
-[node name="Portrait" type="TextureRect" parent="PDA/PortraitWindow"]
+[node name="Portrait" type="TextureRect" parent="PDA/PortraitWindow" unique_id=698302042]
 visible = false
 layout_mode = 1
 anchors_preset = 15
@@ -730,7 +721,7 @@ texture = ExtResource("1_ndgp0")
 expand_mode = 3
 stretch_mode = 4
 
-[node name="Shadow" type="TextureRect" parent="PDA/PortraitWindow"]
+[node name="Shadow" type="TextureRect" parent="PDA/PortraitWindow" unique_id=1786444303]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -740,7 +731,7 @@ grow_vertical = 2
 mouse_filter = 2
 texture = SubResource("GradientTexture2D_jyntr")
 
-[node name="NamePlate" type="Control" parent="PDA"]
+[node name="NamePlate" type="Control" parent="PDA" unique_id=685372717]
 custom_minimum_size = Vector2(0, 30)
 layout_mode = 1
 anchor_top = 0.055
@@ -752,7 +743,7 @@ grow_horizontal = 2
 grow_vertical = 2
 mouse_filter = 2
 
-[node name="BG" type="ColorRect" parent="PDA/NamePlate"]
+[node name="BG" type="ColorRect" parent="PDA/NamePlate" unique_id=315460850]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -762,7 +753,7 @@ grow_vertical = 2
 mouse_filter = 2
 color = Color(0, 0, 0, 0.392157)
 
-[node name="Label" type="Label" parent="PDA/NamePlate"]
+[node name="Label" type="Label" parent="PDA/NamePlate" unique_id=1878825383]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -773,7 +764,7 @@ text = "AURORA"
 horizontal_alignment = 1
 vertical_alignment = 1
 
-[node name="YouLabel" type="Control" parent="PDA"]
+[node name="YouLabel" type="Control" parent="PDA" unique_id=720356974]
 custom_minimum_size = Vector2(0, 30)
 layout_mode = 1
 anchor_top = 0.055
@@ -785,7 +776,7 @@ grow_horizontal = 2
 grow_vertical = 2
 mouse_filter = 2
 
-[node name="BG" type="ColorRect" parent="PDA/YouLabel"]
+[node name="BG" type="ColorRect" parent="PDA/YouLabel" unique_id=2014393509]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -795,7 +786,7 @@ grow_vertical = 2
 mouse_filter = 2
 color = Color(0, 0, 0, 0.392157)
 
-[node name="Label" type="Label" parent="PDA/YouLabel"]
+[node name="Label" type="Label" parent="PDA/YouLabel" unique_id=1654676570]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -807,7 +798,7 @@ text = "YOU"
 horizontal_alignment = 1
 vertical_alignment = 1
 
-[node name="StatusPlate" type="Control" parent="PDA"]
+[node name="StatusPlate" type="Control" parent="PDA" unique_id=1011840117]
 visible = false
 custom_minimum_size = Vector2(0, 30)
 layout_mode = 1
@@ -821,7 +812,7 @@ grow_horizontal = 2
 grow_vertical = 2
 mouse_filter = 2
 
-[node name="BG" type="ColorRect" parent="PDA/StatusPlate"]
+[node name="BG" type="ColorRect" parent="PDA/StatusPlate" unique_id=857018282]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -831,7 +822,7 @@ grow_vertical = 2
 mouse_filter = 2
 color = Color(0, 0, 0, 0.392157)
 
-[node name="Label" type="Label" parent="PDA/StatusPlate"]
+[node name="Label" type="Label" parent="PDA/StatusPlate" unique_id=1527178484]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -842,7 +833,7 @@ text = "NOT READY"
 horizontal_alignment = 1
 vertical_alignment = 1
 
-[node name="Effects" type="ColorRect" parent="PDA"]
+[node name="Effects" type="ColorRect" parent="PDA" unique_id=102634837]
 clip_children = 1
 layout_mode = 1
 anchors_preset = 15
@@ -852,7 +843,7 @@ grow_horizontal = 2
 grow_vertical = 2
 mouse_filter = 2
 
-[node name="Fade" type="ColorRect" parent="PDA/Effects"]
+[node name="Fade" type="ColorRect" parent="PDA/Effects" unique_id=431641443]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -862,7 +853,7 @@ grow_vertical = 2
 mouse_filter = 2
 color = Color(1, 1, 1, 0)
 
-[node name="Curtain" type="ColorRect" parent="PDA/Effects"]
+[node name="Curtain" type="ColorRect" parent="PDA/Effects" unique_id=443640122]
 visible = false
 layout_mode = 1
 anchors_preset = -1
@@ -872,16 +863,16 @@ grow_horizontal = 2
 grow_vertical = 2
 mouse_filter = 2
 
-[node name="GPUParticles2D" type="GPUParticles2D" parent="PDA/Effects"]
+[node name="GPUParticles2D" type="GPUParticles2D" parent="PDA/Effects" unique_id=175930116]
 position = Vector2(90, 236)
 amount = 32
-process_material = SubResource("ParticleProcessMaterial_lt8if")
 texture = ExtResource("15_47iat")
 preprocess = 1.0
 visibility_rect = Rect2(-90, -200, 180, 200)
 local_coords = true
+process_material = SubResource("ParticleProcessMaterial_lt8if")
 
-[node name="SlotFront" type="Control" parent="."]
+[node name="SlotFront" type="Control" parent="." unique_id=240384841]
 layout_mode = 1
 anchors_preset = 12
 anchor_top = 1.0
@@ -892,7 +883,7 @@ offset_bottom = 52.0
 grow_horizontal = 2
 grow_vertical = 0
 
-[node name="ColorRect4" type="ColorRect" parent="SlotFront"]
+[node name="ColorRect4" type="ColorRect" parent="SlotFront" unique_id=1297300897]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -902,7 +893,7 @@ grow_horizontal = 2
 grow_vertical = 2
 color = Color(0.192157, 0.192157, 0.192157, 1)
 
-[node name="Shadow" type="TextureRect" parent="SlotFront"]
+[node name="Shadow" type="TextureRect" parent="SlotFront" unique_id=1551580103]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -912,15 +903,11 @@ grow_vertical = 2
 texture = SubResource("GradientTexture2D_1efue")
 expand_mode = 1
 
-[node name="AdvancedPivot" type="Node" parent="."]
-script = ExtResource("12_3ogi6")
-pivot = Vector2(0.5, 1.143)
-
-[node name="CharSelAudio" type="AudioStreamPlayer" parent="."]
+[node name="CharSelAudio" type="AudioStreamPlayer" parent="." unique_id=1079819929]
 stream = ExtResource("16_bma3c")
 bus = &"Sfx"
 
-[node name="SlotClick" type="AudioStreamPlayer" parent="."]
+[node name="SlotClick" type="AudioStreamPlayer" parent="." unique_id=851299044]
 stream = ExtResource("17_mnhgu")
 volume_db = -5.0
 bus = &"Sfx"

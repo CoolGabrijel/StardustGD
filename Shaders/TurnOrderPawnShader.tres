@@ -1,4 +1,4 @@
-[gd_resource type="VisualShader" load_steps=16 format=3 uid="uid://cac7re2oe0rws"]
+[gd_resource type="VisualShader" format=3 uid="uid://cac7re2oe0rws"]
 
 [ext_resource type="Texture2D" uid="uid://cf2xy8cu14wbe" path="res://Textures/CaptainHoers/Horse cards/Concorde.png" id="1_0e4u7"]
 
@@ -60,76 +60,6 @@ default_value_enabled = true
 default_value = true
 
 [resource]
-code = "shader_type canvas_item;
-render_mode blend_mix;
-
-uniform vec2 Panning;
-uniform float Scale = 15;
-uniform bool Flip = true;
-uniform sampler2D tex_frg_3;
-
-
-
-void fragment() {
-// Vector2Parameter:8
-	vec2 n_out8p0 = Panning;
-
-
-// UVFunc:6
-	vec2 n_in6p2 = vec2(1.00000, 1.00000);
-	vec2 n_out6p0 = n_in6p2 * n_out8p0 + UV;
-
-
-// FloatParameter:7
-	float n_out7p0 = Scale;
-
-
-// UVFunc:5
-	vec2 n_in5p2 = vec2(0.50000, 0.50000);
-	vec2 n_out5p0 = (n_out6p0 - n_in5p2) * vec2(n_out7p0) + n_in5p2;
-
-
-// BooleanParameter:9
-	bool n_out9p0 = Flip;
-
-
-// IntOp:10
-	int n_in10p1 = 2;
-	int n_out10p0 = (n_out9p0 ? 1 : 0) * n_in10p1;
-
-
-// IntOp:12
-	int n_in12p1 = 1;
-	int n_out12p0 = n_out10p0 - n_in12p1;
-
-
-// VectorCompose:13
-	float n_in13p1 = 1.00000;
-	vec2 n_out13p0 = vec2(float(n_out12p0), n_in13p1);
-
-
-// UVFunc:11
-	vec2 n_in11p2 = vec2(0.50000, 0.50000);
-	vec2 n_out11p0 = (n_out5p0 - n_in11p2) * n_out13p0 + n_in11p2;
-
-
-	vec4 n_out2p0;
-// Texture2D:2
-	n_out2p0 = texture(TEXTURE, n_out11p0);
-
-
-// Texture2D:3
-	vec4 n_out3p0 = texture(tex_frg_3, UV);
-	float n_out3p1 = n_out3p0.r;
-
-
-// Output:0
-	COLOR.rgb = vec3(n_out2p0.xyz);
-	COLOR.a = n_out3p1;
-
-
-}
-"
 mode = 1
 flags/light_only = false
 nodes/fragment/2/node = SubResource("VisualShaderNodeTexture_ptokf")

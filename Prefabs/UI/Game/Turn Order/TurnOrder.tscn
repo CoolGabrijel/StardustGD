@@ -1,6 +1,6 @@
-[gd_scene load_steps=14 format=3 uid="uid://dyhegt1q52b2f"]
+[gd_scene format=3 uid="uid://dyhegt1q52b2f"]
 
-[ext_resource type="Script" path="res://Scripts/UI/Game/TurnOrderDisplay.cs" id="1_wdqc8"]
+[ext_resource type="Script" uid="uid://6o4hmoepod16" path="res://Scripts/UI/Game/TurnOrderDisplay.cs" id="1_wdqc8"]
 [ext_resource type="PackedScene" uid="uid://cowi6qfmdent6" path="res://Prefabs/UI/Game/Turn Order/TurnOrderItem.tscn" id="7_sawvq"]
 [ext_resource type="Shader" uid="uid://cac7re2oe0rws" path="res://Shaders/TurnOrderPawnShader.tres" id="8_45ksd"]
 [ext_resource type="Texture2D" uid="uid://cf2xy8cu14wbe" path="res://Textures/CaptainHoers/Horse cards/Concorde.png" id="8_64i7l"]
@@ -39,7 +39,7 @@ shader_parameter/Panning = Vector2(0.558, -0.17)
 shader_parameter/Scale = 1.0
 shader_parameter/Flip = false
 
-[node name="TurnOrder" type="Control" node_paths=PackedStringArray("portraitParent")]
+[node name="TurnOrder" type="Control" unique_id=905246386 node_paths=PackedStringArray("portraitParent")]
 layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
@@ -65,13 +65,13 @@ zambukoColor = Color(0.486275, 0.486275, 0.486275, 1)
 rosettaColor = Color(0.792157, 0.392157, 1, 1)
 wolframColor = Color(0.619608, 0.729412, 0.803922, 1)
 
-[node name="List" type="VBoxContainer" parent="."]
+[node name="List" type="VBoxContainer" parent="." unique_id=1132370808]
 custom_minimum_size = Vector2(130, 0)
 layout_mode = 0
 offset_right = 201.0
 offset_bottom = 257.0
 
-[node name="Concorde" parent="List" instance=ExtResource("7_sawvq")]
+[node name="Concorde" parent="List" unique_id=922640631 instance=ExtResource("7_sawvq")]
 layout_mode = 2
 
 [node name="GPUParticles2D" parent="List/Concorde" index="1"]
@@ -84,13 +84,13 @@ texture = ExtResource("8_64i7l")
 [node name="Label" parent="List/Concorde" index="3"]
 text = "Concorde"
 
-[node name="Aurora" parent="List" node_paths=PackedStringArray("portrait", "pawnNameLabel", "particles") instance=ExtResource("7_sawvq")]
+[node name="Aurora" parent="List" unique_id=1668667967 node_paths=PackedStringArray("portrait", "pawnNameLabel", "particles") instance=ExtResource("7_sawvq")]
 layout_mode = 2
 portrait = NodePath("../Concorde/Portrait")
 pawnNameLabel = NodePath("../Concorde/Label")
 particles = NodePath("../Concorde/GPUParticles2D")
 
-[node name="Zambuko" parent="List" node_paths=PackedStringArray("portrait", "pawnNameLabel", "particles") instance=ExtResource("7_sawvq")]
+[node name="Zambuko" parent="List" unique_id=468800306 node_paths=PackedStringArray("portrait", "pawnNameLabel", "particles") instance=ExtResource("7_sawvq")]
 layout_mode = 2
 portrait = NodePath("../Concorde/Portrait")
 pawnNameLabel = NodePath("../Concorde/Label")
@@ -106,7 +106,7 @@ texture = ExtResource("10_b22hq")
 [node name="Label" parent="List/Zambuko" index="3"]
 text = "Zambuko"
 
-[node name="Rosetta" parent="List" node_paths=PackedStringArray("portrait", "pawnNameLabel", "particles") instance=ExtResource("7_sawvq")]
+[node name="Rosetta" parent="List" unique_id=294301625 node_paths=PackedStringArray("portrait", "pawnNameLabel", "particles") instance=ExtResource("7_sawvq")]
 layout_mode = 2
 portrait = NodePath("../Concorde/Portrait")
 pawnNameLabel = NodePath("../Concorde/Label")
@@ -122,7 +122,7 @@ texture = ExtResource("11_ui2fj")
 [node name="Label" parent="List/Rosetta" index="3"]
 text = "Rosetta"
 
-[node name="Wolfram" parent="List" node_paths=PackedStringArray("portrait", "pawnNameLabel", "particles") instance=ExtResource("7_sawvq")]
+[node name="Wolfram" parent="List" unique_id=1634100471 node_paths=PackedStringArray("portrait", "pawnNameLabel", "particles") instance=ExtResource("7_sawvq")]
 layout_mode = 2
 portrait = NodePath("../Concorde/Portrait")
 pawnNameLabel = NodePath("../Concorde/Label")

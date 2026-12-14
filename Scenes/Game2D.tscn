@@ -1,34 +1,33 @@
-[gd_scene load_steps=42 format=3 uid="uid://bkahpnv2redrw"]
+[gd_scene format=3 uid="uid://bkahpnv2redrw"]
 
 [ext_resource type="Material" uid="uid://rexexdtaml2k" path="res://Materials/SpaceStarsMat.tres" id="1_08knh"]
 [ext_resource type="Shader" uid="uid://cja3tbgcnw8su" path="res://Shaders/RoomSheen.tres" id="1_d2325"]
-[ext_resource type="Script" path="res://Scripts/2D/RoomGen2D.cs" id="1_rotuu"]
-[ext_resource type="Script" path="res://Scripts/2D/Camera2DController.cs" id="2_fdinn"]
+[ext_resource type="Script" uid="uid://b8fxa844op4u0" path="res://Scripts/2D/RoomGen2D.cs" id="1_rotuu"]
+[ext_resource type="Script" uid="uid://biiwi7whdcnik" path="res://Scripts/2D/Camera2DController.cs" id="2_fdinn"]
 [ext_resource type="PackedScene" uid="uid://dyhegt1q52b2f" path="res://Prefabs/UI/Game/Turn Order/TurnOrder.tscn" id="3_kxsqj"]
 [ext_resource type="PackedScene" uid="uid://dd12b25ehcgfr" path="res://Prefabs/2D/Pawn2D.tscn" id="4_xd6pi"]
 [ext_resource type="FontFile" uid="uid://jb1ewcqnawpf" path="res://Fonts/planetncompact.ttf" id="4_ypirp"]
-[ext_resource type="Script" path="res://Scripts/GameStart.cs" id="5_dg8px"]
+[ext_resource type="Script" uid="uid://b6g683286aa80" path="res://Scripts/GameStart.cs" id="5_dg8px"]
 [ext_resource type="PackedScene" uid="uid://216lvahbo0u2" path="res://Prefabs/UI/Game/YourTurnNotifier.tscn" id="6_5xn3o"]
 [ext_resource type="Texture2D" uid="uid://bw6b1kehnf6ko" path="res://Textures/Other/DamageBar.png" id="6_k5505"]
-[ext_resource type="Script" path="res://Scripts/UI/Game/DamageIndicator.cs" id="6_nidup"]
-[ext_resource type="Script" path="res://Scripts/2D/RoomSelection2D.cs" id="8_6w5tx"]
+[ext_resource type="Script" uid="uid://g7lw1jirhsvg" path="res://Scripts/UI/Game/DamageIndicator.cs" id="6_nidup"]
+[ext_resource type="Script" uid="uid://bm3yxhmr3m0lm" path="res://Scripts/2D/RoomSelection2D.cs" id="8_6w5tx"]
 [ext_resource type="Texture2D" uid="uid://dx7yik4v2q2wg" path="res://Textures/CaptainHoers/Video icons/RW_FF.png" id="8_u05v0"]
 [ext_resource type="Texture2D" uid="uid://78bwjebsa1nx" path="res://Textures/CaptainHoers/Rooms/Airlock.png" id="9_p5cjo"]
 [ext_resource type="PackedScene" uid="uid://nmik5oau663j" path="res://Prefabs/UI/Game/DamageIndicator.tscn" id="9_phcxd"]
-[ext_resource type="Script" path="res://Scripts/UI/Game/TurnButtons.cs" id="9_yiud2"]
-[ext_resource type="Script" path="res://Scripts/UI/CenterPivot.cs" id="10_t882l"]
+[ext_resource type="Script" uid="uid://bhvuwkpffe0ht" path="res://Scripts/UI/Game/TurnButtons.cs" id="9_yiud2"]
 [ext_resource type="PackedScene" uid="uid://drnsv3rfbym4u" path="res://Prefabs/UI/Game/VictoryScreen.tscn" id="11_alr5n"]
 [ext_resource type="PackedScene" uid="uid://vsfjln1evw8f" path="res://Prefabs/UI/Game/ObjectiveDisplay.tscn" id="11_f8qgo"]
 [ext_resource type="Theme" uid="uid://dnrdk6b1gwj0e" path="res://Themes/GameUITheme.tres" id="12_cvj7j"]
 [ext_resource type="Texture2D" uid="uid://der8s6i532n3a" path="res://Textures/CaptainHoers/Background Bit Alternate.png" id="12_l0nto"]
-[ext_resource type="Script" path="res://Scripts/UI/Game/EnergyDisplay.cs" id="13_ghygi"]
+[ext_resource type="Script" uid="uid://d2vnmic6dguxy" path="res://Scripts/UI/Game/EnergyDisplay.cs" id="13_ghygi"]
 [ext_resource type="Texture2D" uid="uid://cfid71506n7nl" path="res://Textures/CaptainHoers/Battery.png" id="13_pndv2"]
 [ext_resource type="AudioStream" uid="uid://djwkl73sys1xk" path="res://Sfx/Kenney Sfx/Button_Hover.ogg" id="13_vipu5"]
-[ext_resource type="Script" path="res://Scripts/UI/ButtonHoverSfx.cs" id="14_4iwk4"]
+[ext_resource type="Script" uid="uid://cxjffgbhg28kn" path="res://Scripts/UI/ButtonHoverSfx.cs" id="14_4iwk4"]
 [ext_resource type="Texture2D" uid="uid://df1r6badr8jku" path="res://Textures/CaptainHoers/Lightning Bolt.png" id="14_x6gs1"]
 [ext_resource type="AudioStream" uid="uid://bsajha0q81nh0" path="res://Sfx/Kenney Sfx/Undo_Click.ogg" id="16_2ux1q"]
 [ext_resource type="AudioStream" uid="uid://bvipnp56jmhm8" path="res://Sfx/Kenney Sfx/Room_Hover.ogg" id="22_n1cgi"]
-[ext_resource type="Script" path="res://Scripts/GameMusicController.cs" id="28_q3cga"]
+[ext_resource type="Script" uid="uid://byxfnfy7qtthc" path="res://Scripts/GameMusicController.cs" id="28_q3cga"]
 [ext_resource type="AudioStream" uid="uid://y0hdeadwru2i" path="res://Sfx/Music/SDG - Game - Low Damage - Intro.ogg" id="29_p1sy7"]
 [ext_resource type="AudioStream" uid="uid://ed6pjrifmu5w" path="res://Sfx/Music/SDG - Game - Low Damage - Loop.ogg" id="30_l2ioi"]
 [ext_resource type="AudioStream" uid="uid://cul6w5q0i6ejq" path="res://Sfx/Music/SDG - Game - Medium Damage - Intro.ogg" id="31_h5kqm"]
@@ -73,14 +72,14 @@ font_color = Color(0.215686, 0.27451, 0.4, 1)
 shader = ExtResource("1_d2325")
 shader_parameter/Color = Color(0.678431, 0.996078, 1, 1)
 
-[node name="Game2D" type="Node2D"]
+[node name="Game2D" type="Node2D" unique_id=1014122325]
 
-[node name="Station" type="Node2D" parent="."]
+[node name="Station" type="Node2D" parent="." unique_id=1662194839]
 script = ExtResource("1_rotuu")
 
-[node name="Pawns" type="Node2D" parent="."]
+[node name="Pawns" type="Node2D" parent="." unique_id=1466693516]
 
-[node name="Camera2D" type="Camera2D" parent="."]
+[node name="Camera2D" type="Camera2D" parent="." unique_id=3652733]
 zoom = Vector2(0.25, 0.25)
 script = ExtResource("2_fdinn")
 movementSpeed = 30.0
@@ -89,26 +88,26 @@ maxZoom = 0.4
 minZoom = 0.15
 boundaries = Vector2(5000, 3000)
 
-[node name="GameStart" type="Node" parent="." node_paths=PackedStringArray("roomGen", "pawnParent")]
+[node name="GameStart" type="Node" parent="." unique_id=263069224 node_paths=PackedStringArray("roomGen", "pawnParent")]
 script = ExtResource("5_dg8px")
 roomGen = NodePath("../Station")
 pawnParent = NodePath("../Pawns")
 pawnPrefab = ExtResource("4_xd6pi")
 
-[node name="HUD" type="CanvasLayer" parent="."]
+[node name="HUD" type="CanvasLayer" parent="." unique_id=1905590731]
 
-[node name="TurnOrder" parent="HUD" instance=ExtResource("3_kxsqj")]
+[node name="TurnOrder" parent="HUD" unique_id=1553033373 instance=ExtResource("3_kxsqj")]
 anchors_preset = 0
 anchor_right = 0.0
 anchor_bottom = 0.0
 grow_horizontal = 1
 grow_vertical = 1
 
-[node name="YourTurnNotifier" parent="HUD" instance=ExtResource("6_5xn3o")]
+[node name="YourTurnNotifier" parent="HUD" unique_id=1434640173 instance=ExtResource("6_5xn3o")]
 offset_top = 67.0
 offset_bottom = 97.0
 
-[node name="DamageIndicatorLegacy" type="Control" parent="HUD" node_paths=PackedStringArray("tickParent")]
+[node name="DamageIndicatorLegacy" type="Control" parent="HUD" unique_id=1943280986 node_paths=PackedStringArray("tickParent")]
 visible = false
 layout_mode = 3
 anchors_preset = 5
@@ -124,7 +123,7 @@ healthyColor = Color(0.494118, 0.494118, 0.494118, 1)
 damagedColor = Color(0.819608, 0.239216, 0.258824, 1)
 tickParent = NodePath("DamageTicks/BG/Ticks")
 
-[node name="DmgIndicatorBG" type="TextureRect" parent="HUD/DamageIndicatorLegacy"]
+[node name="DmgIndicatorBG" type="TextureRect" parent="HUD/DamageIndicatorLegacy" unique_id=37295118]
 self_modulate = Color(0.215686, 0.27451, 0.4, 1)
 layout_mode = 1
 anchors_preset = 15
@@ -137,7 +136,7 @@ pivot_offset = Vector2(111.67, 0)
 texture = ExtResource("6_k5505")
 expand_mode = 3
 
-[node name="DmgIndicatorFG" type="TextureRect" parent="HUD/DamageIndicatorLegacy"]
+[node name="DmgIndicatorFG" type="TextureRect" parent="HUD/DamageIndicatorLegacy" unique_id=2116053220]
 self_modulate = Color(0.894118, 0.890196, 0.921569, 1)
 layout_mode = 1
 anchors_preset = 15
@@ -148,7 +147,7 @@ grow_vertical = 2
 texture = ExtResource("6_k5505")
 expand_mode = 3
 
-[node name="Ticks" type="HBoxContainer" parent="HUD/DamageIndicatorLegacy/DmgIndicatorFG"]
+[node name="Ticks" type="HBoxContainer" parent="HUD/DamageIndicatorLegacy/DmgIndicatorFG" unique_id=1268432158]
 visible = false
 layout_mode = 1
 anchors_preset = 15
@@ -162,57 +161,57 @@ grow_horizontal = 2
 grow_vertical = 2
 alignment = 1
 
-[node name="DamageTick" type="ColorRect" parent="HUD/DamageIndicatorLegacy/DmgIndicatorFG/Ticks"]
+[node name="DamageTick" type="ColorRect" parent="HUD/DamageIndicatorLegacy/DmgIndicatorFG/Ticks" unique_id=1498368471]
 layout_mode = 2
 size_flags_horizontal = 3
 color = Color(0.615686, 0.611765, 0.65098, 1)
 
-[node name="DamageTick2" type="ColorRect" parent="HUD/DamageIndicatorLegacy/DmgIndicatorFG/Ticks"]
+[node name="DamageTick2" type="ColorRect" parent="HUD/DamageIndicatorLegacy/DmgIndicatorFG/Ticks" unique_id=629363246]
 layout_mode = 2
 size_flags_horizontal = 3
 color = Color(0.615686, 0.611765, 0.65098, 1)
 
-[node name="DamageTick3" type="ColorRect" parent="HUD/DamageIndicatorLegacy/DmgIndicatorFG/Ticks"]
+[node name="DamageTick3" type="ColorRect" parent="HUD/DamageIndicatorLegacy/DmgIndicatorFG/Ticks" unique_id=632918598]
 layout_mode = 2
 size_flags_horizontal = 3
 color = Color(0.615686, 0.611765, 0.65098, 1)
 
-[node name="DamageTick4" type="ColorRect" parent="HUD/DamageIndicatorLegacy/DmgIndicatorFG/Ticks"]
+[node name="DamageTick4" type="ColorRect" parent="HUD/DamageIndicatorLegacy/DmgIndicatorFG/Ticks" unique_id=1506944412]
 layout_mode = 2
 size_flags_horizontal = 3
 color = Color(0.615686, 0.611765, 0.65098, 1)
 
-[node name="DamageTick5" type="ColorRect" parent="HUD/DamageIndicatorLegacy/DmgIndicatorFG/Ticks"]
+[node name="DamageTick5" type="ColorRect" parent="HUD/DamageIndicatorLegacy/DmgIndicatorFG/Ticks" unique_id=70303242]
 layout_mode = 2
 size_flags_horizontal = 3
 color = Color(0.615686, 0.611765, 0.65098, 1)
 
-[node name="DamageTick6" type="ColorRect" parent="HUD/DamageIndicatorLegacy/DmgIndicatorFG/Ticks"]
+[node name="DamageTick6" type="ColorRect" parent="HUD/DamageIndicatorLegacy/DmgIndicatorFG/Ticks" unique_id=1009461870]
 layout_mode = 2
 size_flags_horizontal = 3
 color = Color(0.615686, 0.611765, 0.65098, 1)
 
-[node name="DamageTick7" type="ColorRect" parent="HUD/DamageIndicatorLegacy/DmgIndicatorFG/Ticks"]
+[node name="DamageTick7" type="ColorRect" parent="HUD/DamageIndicatorLegacy/DmgIndicatorFG/Ticks" unique_id=1958196161]
 layout_mode = 2
 size_flags_horizontal = 3
 color = Color(0.615686, 0.611765, 0.65098, 1)
 
-[node name="DamageTick8" type="ColorRect" parent="HUD/DamageIndicatorLegacy/DmgIndicatorFG/Ticks"]
+[node name="DamageTick8" type="ColorRect" parent="HUD/DamageIndicatorLegacy/DmgIndicatorFG/Ticks" unique_id=2128518101]
 layout_mode = 2
 size_flags_horizontal = 3
 color = Color(0.615686, 0.611765, 0.65098, 1)
 
-[node name="DamageTick9" type="ColorRect" parent="HUD/DamageIndicatorLegacy/DmgIndicatorFG/Ticks"]
+[node name="DamageTick9" type="ColorRect" parent="HUD/DamageIndicatorLegacy/DmgIndicatorFG/Ticks" unique_id=980533412]
 layout_mode = 2
 size_flags_horizontal = 3
 color = Color(0.615686, 0.611765, 0.65098, 1)
 
-[node name="DamageTick10" type="ColorRect" parent="HUD/DamageIndicatorLegacy/DmgIndicatorFG/Ticks"]
+[node name="DamageTick10" type="ColorRect" parent="HUD/DamageIndicatorLegacy/DmgIndicatorFG/Ticks" unique_id=1679429834]
 layout_mode = 2
 size_flags_horizontal = 3
 color = Color(0.615686, 0.611765, 0.65098, 1)
 
-[node name="DamageText" type="Label" parent="HUD/DamageIndicatorLegacy"]
+[node name="DamageText" type="Label" parent="HUD/DamageIndicatorLegacy" unique_id=1808263166]
 layout_mode = 1
 anchors_preset = 10
 anchor_right = 1.0
@@ -222,7 +221,7 @@ text = "Total Damage"
 label_settings = SubResource("LabelSettings_2v04b")
 horizontal_alignment = 1
 
-[node name="DamageTicks" type="Control" parent="HUD/DamageIndicatorLegacy"]
+[node name="DamageTicks" type="Control" parent="HUD/DamageIndicatorLegacy" unique_id=274212823]
 clip_contents = true
 layout_mode = 1
 anchor_top = 0.5
@@ -236,7 +235,7 @@ grow_horizontal = 2
 grow_vertical = 2
 mouse_filter = 2
 
-[node name="BG" type="TextureRect" parent="HUD/DamageIndicatorLegacy/DamageTicks"]
+[node name="BG" type="TextureRect" parent="HUD/DamageIndicatorLegacy/DamageTicks" unique_id=1733002059]
 self_modulate = Color(0.215686, 0.27451, 0.4, 1)
 clip_children = 2
 clip_contents = true
@@ -252,7 +251,7 @@ texture = ExtResource("6_k5505")
 expand_mode = 3
 stretch_mode = 5
 
-[node name="Ticks" type="HBoxContainer" parent="HUD/DamageIndicatorLegacy/DamageTicks/BG"]
+[node name="Ticks" type="HBoxContainer" parent="HUD/DamageIndicatorLegacy/DamageTicks/BG" unique_id=87953141]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -264,102 +263,102 @@ grow_vertical = 2
 mouse_filter = 2
 alignment = 1
 
-[node name="DamageTick" type="ColorRect" parent="HUD/DamageIndicatorLegacy/DamageTicks/BG/Ticks"]
+[node name="DamageTick" type="ColorRect" parent="HUD/DamageIndicatorLegacy/DamageTicks/BG/Ticks" unique_id=1414292202]
 layout_mode = 2
 size_flags_horizontal = 3
 mouse_filter = 2
 color = Color(0.615686, 0.611765, 0.65098, 1)
 
-[node name="DamageTick2" type="ColorRect" parent="HUD/DamageIndicatorLegacy/DamageTicks/BG/Ticks"]
+[node name="DamageTick2" type="ColorRect" parent="HUD/DamageIndicatorLegacy/DamageTicks/BG/Ticks" unique_id=2007747851]
 layout_mode = 2
 size_flags_horizontal = 3
 mouse_filter = 2
 color = Color(0.615686, 0.611765, 0.65098, 1)
 
-[node name="DamageTick3" type="ColorRect" parent="HUD/DamageIndicatorLegacy/DamageTicks/BG/Ticks"]
+[node name="DamageTick3" type="ColorRect" parent="HUD/DamageIndicatorLegacy/DamageTicks/BG/Ticks" unique_id=1436142657]
 layout_mode = 2
 size_flags_horizontal = 3
 mouse_filter = 2
 color = Color(0.615686, 0.611765, 0.65098, 1)
 
-[node name="DamageTick4" type="ColorRect" parent="HUD/DamageIndicatorLegacy/DamageTicks/BG/Ticks"]
+[node name="DamageTick4" type="ColorRect" parent="HUD/DamageIndicatorLegacy/DamageTicks/BG/Ticks" unique_id=2034962229]
 layout_mode = 2
 size_flags_horizontal = 3
 mouse_filter = 2
 color = Color(0.615686, 0.611765, 0.65098, 1)
 
-[node name="DamageTick5" type="ColorRect" parent="HUD/DamageIndicatorLegacy/DamageTicks/BG/Ticks"]
+[node name="DamageTick5" type="ColorRect" parent="HUD/DamageIndicatorLegacy/DamageTicks/BG/Ticks" unique_id=1782747439]
 layout_mode = 2
 size_flags_horizontal = 3
 mouse_filter = 2
 color = Color(0.615686, 0.611765, 0.65098, 1)
 
-[node name="DamageTick6" type="ColorRect" parent="HUD/DamageIndicatorLegacy/DamageTicks/BG/Ticks"]
+[node name="DamageTick6" type="ColorRect" parent="HUD/DamageIndicatorLegacy/DamageTicks/BG/Ticks" unique_id=1670028952]
 layout_mode = 2
 size_flags_horizontal = 3
 mouse_filter = 2
 color = Color(0.615686, 0.611765, 0.65098, 1)
 
-[node name="DamageTick7" type="ColorRect" parent="HUD/DamageIndicatorLegacy/DamageTicks/BG/Ticks"]
+[node name="DamageTick7" type="ColorRect" parent="HUD/DamageIndicatorLegacy/DamageTicks/BG/Ticks" unique_id=124277972]
 layout_mode = 2
 size_flags_horizontal = 3
 mouse_filter = 2
 color = Color(0.615686, 0.611765, 0.65098, 1)
 
-[node name="DamageTick8" type="ColorRect" parent="HUD/DamageIndicatorLegacy/DamageTicks/BG/Ticks"]
+[node name="DamageTick8" type="ColorRect" parent="HUD/DamageIndicatorLegacy/DamageTicks/BG/Ticks" unique_id=410303467]
 layout_mode = 2
 size_flags_horizontal = 3
 mouse_filter = 2
 color = Color(0.615686, 0.611765, 0.65098, 1)
 
-[node name="DamageTick9" type="ColorRect" parent="HUD/DamageIndicatorLegacy/DamageTicks/BG/Ticks"]
+[node name="DamageTick9" type="ColorRect" parent="HUD/DamageIndicatorLegacy/DamageTicks/BG/Ticks" unique_id=1956306843]
 layout_mode = 2
 size_flags_horizontal = 3
 mouse_filter = 2
 color = Color(0.615686, 0.611765, 0.65098, 1)
 
-[node name="DamageTick10" type="ColorRect" parent="HUD/DamageIndicatorLegacy/DamageTicks/BG/Ticks"]
+[node name="DamageTick10" type="ColorRect" parent="HUD/DamageIndicatorLegacy/DamageTicks/BG/Ticks" unique_id=1263359794]
 layout_mode = 2
 size_flags_horizontal = 3
 mouse_filter = 2
 color = Color(0.615686, 0.611765, 0.65098, 1)
 
-[node name="DamageTick11" type="ColorRect" parent="HUD/DamageIndicatorLegacy/DamageTicks/BG/Ticks"]
+[node name="DamageTick11" type="ColorRect" parent="HUD/DamageIndicatorLegacy/DamageTicks/BG/Ticks" unique_id=801447125]
 layout_mode = 2
 size_flags_horizontal = 3
 mouse_filter = 2
 color = Color(0.615686, 0.611765, 0.65098, 1)
 
-[node name="DamageTick12" type="ColorRect" parent="HUD/DamageIndicatorLegacy/DamageTicks/BG/Ticks"]
+[node name="DamageTick12" type="ColorRect" parent="HUD/DamageIndicatorLegacy/DamageTicks/BG/Ticks" unique_id=2036404743]
 layout_mode = 2
 size_flags_horizontal = 3
 mouse_filter = 2
 color = Color(0.615686, 0.611765, 0.65098, 1)
 
-[node name="DamageTick13" type="ColorRect" parent="HUD/DamageIndicatorLegacy/DamageTicks/BG/Ticks"]
+[node name="DamageTick13" type="ColorRect" parent="HUD/DamageIndicatorLegacy/DamageTicks/BG/Ticks" unique_id=461640610]
 layout_mode = 2
 size_flags_horizontal = 3
 mouse_filter = 2
 color = Color(0.615686, 0.611765, 0.65098, 1)
 
-[node name="DamageTick14" type="ColorRect" parent="HUD/DamageIndicatorLegacy/DamageTicks/BG/Ticks"]
+[node name="DamageTick14" type="ColorRect" parent="HUD/DamageIndicatorLegacy/DamageTicks/BG/Ticks" unique_id=1962060463]
 layout_mode = 2
 size_flags_horizontal = 3
 mouse_filter = 2
 color = Color(0.615686, 0.611765, 0.65098, 1)
 
-[node name="DamageTick15" type="ColorRect" parent="HUD/DamageIndicatorLegacy/DamageTicks/BG/Ticks"]
+[node name="DamageTick15" type="ColorRect" parent="HUD/DamageIndicatorLegacy/DamageTicks/BG/Ticks" unique_id=589229705]
 layout_mode = 2
 size_flags_horizontal = 3
 mouse_filter = 2
 color = Color(0.615686, 0.611765, 0.65098, 1)
 
-[node name="DamageIndicator" parent="HUD" instance=ExtResource("9_phcxd")]
+[node name="DamageIndicator" parent="HUD" unique_id=213218159 instance=ExtResource("9_phcxd")]
 custom_minimum_size = Vector2(234, 50)
 offset_top = 13.0
 offset_bottom = 63.0
 
-[node name="TurnButtons" type="Control" parent="HUD" node_paths=PackedStringArray("nextTurnButton", "undoButton", "undoAudioPlayer")]
+[node name="TurnButtons" type="Control" parent="HUD" unique_id=1050481228 node_paths=PackedStringArray("nextTurnButton", "undoButton", "undoAudioPlayer")]
 layout_mode = 3
 anchors_preset = 3
 anchor_left = 1.0
@@ -374,7 +373,7 @@ nextTurnButton = NodePath("NextTurn")
 undoButton = NodePath("Undo")
 undoAudioPlayer = NodePath("Undo/UndoSfx")
 
-[node name="NextTurn" type="Button" parent="HUD/TurnButtons"]
+[node name="NextTurn" type="Button" parent="HUD/TurnButtons" unique_id=2120177444]
 layout_mode = 1
 anchors_preset = -1
 anchor_left = 1.0
@@ -391,7 +390,7 @@ tooltip_text = "Next turn"
 focus_mode = 0
 mouse_default_cursor_shape = 2
 
-[node name="TextureRect" type="TextureRect" parent="HUD/TurnButtons/NextTurn"]
+[node name="TextureRect" type="TextureRect" parent="HUD/TurnButtons/NextTurn" unique_id=512536722]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -399,22 +398,19 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 rotation = 1.5708
-pivot_offset = Vector2(25, 25)
+pivot_offset_ratio = Vector2(0.5, 0.5)
 texture = ExtResource("8_u05v0")
 expand_mode = 3
 stretch_mode = 5
 
-[node name="CenterPivot" type="Node" parent="HUD/TurnButtons/NextTurn/TextureRect"]
-script = ExtResource("10_t882l")
-
-[node name="ButtonHoverSfx" type="AudioStreamPlayer" parent="HUD/TurnButtons/NextTurn"]
+[node name="ButtonHoverSfx" type="AudioStreamPlayer" parent="HUD/TurnButtons/NextTurn" unique_id=1988426404]
 stream = ExtResource("13_vipu5")
 bus = &"ButtonHover"
 script = ExtResource("14_4iwk4")
 pitchRandomMax = 0.9
 pitchRandomMin = 0.7
 
-[node name="Undo" type="Button" parent="HUD/TurnButtons"]
+[node name="Undo" type="Button" parent="HUD/TurnButtons" unique_id=1928789123]
 layout_mode = 1
 anchors_preset = -1
 anchor_left = 1.0
@@ -431,7 +427,7 @@ tooltip_text = "Undo last turn"
 focus_mode = 0
 mouse_default_cursor_shape = 2
 
-[node name="TextureRect" type="TextureRect" parent="HUD/TurnButtons/Undo"]
+[node name="TextureRect" type="TextureRect" parent="HUD/TurnButtons/Undo" unique_id=1798170786]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -439,31 +435,28 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 rotation = -1.5708
-pivot_offset = Vector2(20, 20)
+pivot_offset_ratio = Vector2(0.5, 0.5)
 texture = ExtResource("8_u05v0")
 expand_mode = 3
 stretch_mode = 5
 
-[node name="CenterPivot" type="Node" parent="HUD/TurnButtons/Undo/TextureRect"]
-script = ExtResource("10_t882l")
-
-[node name="ButtonHoverSfx" type="AudioStreamPlayer" parent="HUD/TurnButtons/Undo"]
+[node name="ButtonHoverSfx" type="AudioStreamPlayer" parent="HUD/TurnButtons/Undo" unique_id=1012020823]
 stream = ExtResource("13_vipu5")
 bus = &"ButtonHover"
 script = ExtResource("14_4iwk4")
 pitchRandomMax = 0.9
 pitchRandomMin = 0.7
 
-[node name="UndoSfx" type="AudioStreamPlayer" parent="HUD/TurnButtons/Undo"]
+[node name="UndoSfx" type="AudioStreamPlayer" parent="HUD/TurnButtons/Undo" unique_id=458158328]
 stream = ExtResource("16_2ux1q")
 bus = &"Sfx"
 
-[node name="VictoryScreen" parent="HUD" instance=ExtResource("11_alr5n")]
+[node name="VictoryScreen" parent="HUD" unique_id=1824048769 instance=ExtResource("11_alr5n")]
 visible = false
 
-[node name="ObjectiveDisplay" parent="HUD" instance=ExtResource("11_f8qgo")]
+[node name="ObjectiveDisplay" parent="HUD" unique_id=316783390 instance=ExtResource("11_f8qgo")]
 
-[node name="Objectives" type="Control" parent="HUD"]
+[node name="Objectives" type="Control" parent="HUD" unique_id=361805339]
 visible = false
 layout_mode = 3
 anchors_preset = 1
@@ -473,7 +466,7 @@ offset_left = -240.0
 offset_bottom = 110.0
 grow_horizontal = 0
 
-[node name="DetailedObjectives" type="Control" parent="HUD/Objectives"]
+[node name="DetailedObjectives" type="Control" parent="HUD/Objectives" unique_id=1942653637]
 layout_mode = 1
 anchor_left = 0.162
 anchor_top = 0.409
@@ -485,7 +478,7 @@ offset_bottom = -34.0
 grow_horizontal = 2
 grow_vertical = 0
 
-[node name="BG" type="ColorRect" parent="HUD/Objectives/DetailedObjectives"]
+[node name="BG" type="ColorRect" parent="HUD/Objectives/DetailedObjectives" unique_id=916755520]
 layout_mode = 1
 anchors_preset = -1
 anchor_right = 1.0
@@ -497,7 +490,7 @@ grow_vertical = 2
 pivot_offset = Vector2(87, 0)
 color = Color(0.215686, 0.27451, 0.4, 1)
 
-[node name="FG" type="ColorRect" parent="HUD/Objectives/DetailedObjectives"]
+[node name="FG" type="ColorRect" parent="HUD/Objectives/DetailedObjectives" unique_id=1835147239]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -506,7 +499,7 @@ grow_horizontal = 2
 grow_vertical = 2
 color = Color(0.894118, 0.890196, 0.921569, 1)
 
-[node name="VBoxContainer" type="VBoxContainer" parent="HUD/Objectives/DetailedObjectives"]
+[node name="VBoxContainer" type="VBoxContainer" parent="HUD/Objectives/DetailedObjectives" unique_id=708540088]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -516,24 +509,24 @@ offset_top = 3.0
 grow_horizontal = 2
 grow_vertical = 2
 
-[node name="Label" type="Label" parent="HUD/Objectives/DetailedObjectives/VBoxContainer"]
+[node name="Label" type="Label" parent="HUD/Objectives/DetailedObjectives/VBoxContainer" unique_id=1659912159]
 layout_mode = 2
 text = "Do Objectives on Life Support"
 label_settings = SubResource("LabelSettings_ic10b")
 
-[node name="Label2" type="Label" parent="HUD/Objectives/DetailedObjectives/VBoxContainer"]
+[node name="Label2" type="Label" parent="HUD/Objectives/DetailedObjectives/VBoxContainer" unique_id=509130980]
 layout_mode = 2
 text = "Do Objectives on Solar Panels"
 label_settings = SubResource("LabelSettings_ic10b")
 
-[node name="TopBar" type="Control" parent="HUD/Objectives"]
+[node name="TopBar" type="Control" parent="HUD/Objectives" unique_id=1332215918]
 layout_mode = 1
 anchor_right = 1.0
 anchor_bottom = 0.409
 offset_bottom = 0.00999832
 grow_horizontal = 2
 
-[node name="BG" type="TextureRect" parent="HUD/Objectives/TopBar"]
+[node name="BG" type="TextureRect" parent="HUD/Objectives/TopBar" unique_id=899795334]
 self_modulate = Color(0.215686, 0.27451, 0.4, 1)
 layout_mode = 1
 anchors_preset = -1
@@ -546,7 +539,7 @@ pivot_offset = Vector2(111.67, 0)
 texture = ExtResource("6_k5505")
 expand_mode = 3
 
-[node name="BGPadding" type="ColorRect" parent="HUD/Objectives/TopBar/BG"]
+[node name="BGPadding" type="ColorRect" parent="HUD/Objectives/TopBar/BG" unique_id=1655048203]
 layout_mode = 1
 anchors_preset = -1
 anchor_left = 0.818
@@ -558,7 +551,7 @@ grow_horizontal = 0
 grow_vertical = 2
 color = Color(0.215686, 0.27451, 0.4, 1)
 
-[node name="FG" type="TextureRect" parent="HUD/Objectives/TopBar"]
+[node name="FG" type="TextureRect" parent="HUD/Objectives/TopBar" unique_id=1659597851]
 self_modulate = Color(0.894118, 0.890196, 0.921569, 1)
 layout_mode = 1
 anchors_preset = 15
@@ -569,7 +562,7 @@ grow_vertical = 2
 texture = ExtResource("6_k5505")
 expand_mode = 3
 
-[node name="FGPadding" type="ColorRect" parent="HUD/Objectives/TopBar/FG"]
+[node name="FGPadding" type="ColorRect" parent="HUD/Objectives/TopBar/FG" unique_id=247316275]
 layout_mode = 1
 anchors_preset = -1
 anchor_left = 0.818
@@ -581,7 +574,7 @@ grow_horizontal = 0
 grow_vertical = 2
 color = Color(0.894118, 0.890196, 0.921569, 1)
 
-[node name="Label" type="Label" parent="HUD/Objectives/TopBar"]
+[node name="Label" type="Label" parent="HUD/Objectives/TopBar" unique_id=1850285253]
 layout_mode = 1
 anchors_preset = -1
 anchor_right = 1.0
@@ -594,7 +587,7 @@ label_settings = SubResource("LabelSettings_2v04b")
 horizontal_alignment = 1
 vertical_alignment = 1
 
-[node name="BlipContainer" type="HBoxContainer" parent="HUD/Objectives/TopBar"]
+[node name="BlipContainer" type="HBoxContainer" parent="HUD/Objectives/TopBar" unique_id=1407239301]
 layout_mode = 1
 anchors_preset = -1
 anchor_left = 0.131
@@ -609,70 +602,70 @@ grow_horizontal = 2
 grow_vertical = 0
 alignment = 1
 
-[node name="ObjBlip" type="TextureRect" parent="HUD/Objectives/TopBar/BlipContainer"]
+[node name="ObjBlip" type="TextureRect" parent="HUD/Objectives/TopBar/BlipContainer" unique_id=494674858]
 self_modulate = Color(0.215686, 0.27451, 0.4, 1)
 layout_mode = 2
 size_flags_horizontal = 3
 texture = ExtResource("12_l0nto")
 expand_mode = 1
 
-[node name="ObjBlip2" type="TextureRect" parent="HUD/Objectives/TopBar/BlipContainer"]
+[node name="ObjBlip2" type="TextureRect" parent="HUD/Objectives/TopBar/BlipContainer" unique_id=1057043004]
 self_modulate = Color(0.215686, 0.27451, 0.4, 1)
 layout_mode = 2
 size_flags_horizontal = 3
 texture = ExtResource("12_l0nto")
 expand_mode = 1
 
-[node name="ObjBlip3" type="TextureRect" parent="HUD/Objectives/TopBar/BlipContainer"]
+[node name="ObjBlip3" type="TextureRect" parent="HUD/Objectives/TopBar/BlipContainer" unique_id=2037117610]
 self_modulate = Color(0.215686, 0.27451, 0.4, 1)
 layout_mode = 2
 size_flags_horizontal = 3
 texture = ExtResource("12_l0nto")
 expand_mode = 1
 
-[node name="ObjBlip4" type="TextureRect" parent="HUD/Objectives/TopBar/BlipContainer"]
+[node name="ObjBlip4" type="TextureRect" parent="HUD/Objectives/TopBar/BlipContainer" unique_id=428185405]
 self_modulate = Color(0.215686, 0.27451, 0.4, 1)
 layout_mode = 2
 size_flags_horizontal = 3
 texture = ExtResource("12_l0nto")
 expand_mode = 1
 
-[node name="ObjBlip5" type="TextureRect" parent="HUD/Objectives/TopBar/BlipContainer"]
+[node name="ObjBlip5" type="TextureRect" parent="HUD/Objectives/TopBar/BlipContainer" unique_id=670512902]
 self_modulate = Color(0.215686, 0.27451, 0.4, 1)
 layout_mode = 2
 size_flags_horizontal = 3
 texture = ExtResource("12_l0nto")
 expand_mode = 1
 
-[node name="ObjBlip6" type="TextureRect" parent="HUD/Objectives/TopBar/BlipContainer"]
+[node name="ObjBlip6" type="TextureRect" parent="HUD/Objectives/TopBar/BlipContainer" unique_id=840354041]
 self_modulate = Color(0.215686, 0.27451, 0.4, 1)
 layout_mode = 2
 size_flags_horizontal = 3
 texture = ExtResource("12_l0nto")
 expand_mode = 1
 
-[node name="ObjBlip7" type="TextureRect" parent="HUD/Objectives/TopBar/BlipContainer"]
+[node name="ObjBlip7" type="TextureRect" parent="HUD/Objectives/TopBar/BlipContainer" unique_id=1003135546]
 self_modulate = Color(0.215686, 0.27451, 0.4, 1)
 layout_mode = 2
 size_flags_horizontal = 3
 texture = ExtResource("12_l0nto")
 expand_mode = 1
 
-[node name="ObjBlip8" type="TextureRect" parent="HUD/Objectives/TopBar/BlipContainer"]
+[node name="ObjBlip8" type="TextureRect" parent="HUD/Objectives/TopBar/BlipContainer" unique_id=1006015782]
 self_modulate = Color(0.215686, 0.27451, 0.4, 1)
 layout_mode = 2
 size_flags_horizontal = 3
 texture = ExtResource("12_l0nto")
 expand_mode = 1
 
-[node name="ObjBlip9" type="TextureRect" parent="HUD/Objectives/TopBar/BlipContainer"]
+[node name="ObjBlip9" type="TextureRect" parent="HUD/Objectives/TopBar/BlipContainer" unique_id=838416422]
 self_modulate = Color(0.215686, 0.27451, 0.4, 1)
 layout_mode = 2
 size_flags_horizontal = 3
 texture = ExtResource("12_l0nto")
 expand_mode = 1
 
-[node name="Energy" type="Control" parent="HUD" node_paths=PackedStringArray("energyLabel", "actionCardContainer")]
+[node name="Energy" type="Control" parent="HUD" unique_id=1582103088 node_paths=PackedStringArray("energyLabel", "actionCardContainer")]
 layout_mode = 3
 anchors_preset = 2
 anchor_top = 1.0
@@ -687,7 +680,7 @@ script = ExtResource("13_ghygi")
 energyLabel = NodePath("Battery/EnergyUsed")
 actionCardContainer = NodePath("HBoxContainer")
 
-[node name="Battery" type="TextureRect" parent="HUD/Energy"]
+[node name="Battery" type="TextureRect" parent="HUD/Energy" unique_id=491733524]
 self_modulate = Color(0.894118, 0.890196, 0.921569, 1)
 layout_mode = 1
 anchors_preset = 15
@@ -699,7 +692,7 @@ texture = ExtResource("13_pndv2")
 expand_mode = 1
 stretch_mode = 4
 
-[node name="Lightning" type="TextureRect" parent="HUD/Energy/Battery"]
+[node name="Lightning" type="TextureRect" parent="HUD/Energy/Battery" unique_id=1367515659]
 self_modulate = Color(0.215686, 0.27451, 0.4, 1)
 layout_mode = 1
 anchors_preset = 9
@@ -711,7 +704,7 @@ texture = ExtResource("14_x6gs1")
 expand_mode = 1
 stretch_mode = 5
 
-[node name="EnergyUsed" type="Label" parent="HUD/Energy/Battery"]
+[node name="EnergyUsed" type="Label" parent="HUD/Energy/Battery" unique_id=137716148]
 layout_mode = 1
 anchors_preset = 11
 anchor_left = 1.0
@@ -726,7 +719,7 @@ label_settings = SubResource("LabelSettings_fanpc")
 horizontal_alignment = 1
 vertical_alignment = 1
 
-[node name="HBoxContainer" type="HBoxContainer" parent="HUD/Energy"]
+[node name="HBoxContainer" type="HBoxContainer" parent="HUD/Energy" unique_id=1188995986]
 layout_mode = 1
 anchors_preset = -1
 anchor_left = 1.0
@@ -739,12 +732,12 @@ offset_right = 50.0
 offset_bottom = 12.5
 grow_vertical = 2
 
-[node name="ActionCard" type="Panel" parent="HUD/Energy/HBoxContainer"]
+[node name="ActionCard" type="Panel" parent="HUD/Energy/HBoxContainer" unique_id=298351929]
 custom_minimum_size = Vector2(25, 0)
 layout_mode = 2
 theme_override_styles/panel = SubResource("StyleBoxFlat_p8lxk")
 
-[node name="Label" type="Label" parent="HUD/Energy/HBoxContainer/ActionCard"]
+[node name="Label" type="Label" parent="HUD/Energy/HBoxContainer/ActionCard" unique_id=1020115503]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -756,12 +749,12 @@ label_settings = SubResource("LabelSettings_0djhh")
 horizontal_alignment = 1
 vertical_alignment = 1
 
-[node name="ActionCard2" type="Panel" parent="HUD/Energy/HBoxContainer"]
+[node name="ActionCard2" type="Panel" parent="HUD/Energy/HBoxContainer" unique_id=1344372704]
 custom_minimum_size = Vector2(25, 0)
 layout_mode = 2
 theme_override_styles/panel = SubResource("StyleBoxFlat_p8lxk")
 
-[node name="Label" type="Label" parent="HUD/Energy/HBoxContainer/ActionCard2"]
+[node name="Label" type="Label" parent="HUD/Energy/HBoxContainer/ActionCard2" unique_id=214236785]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -773,12 +766,12 @@ label_settings = SubResource("LabelSettings_0djhh")
 horizontal_alignment = 1
 vertical_alignment = 1
 
-[node name="ActionCard3" type="Panel" parent="HUD/Energy/HBoxContainer"]
+[node name="ActionCard3" type="Panel" parent="HUD/Energy/HBoxContainer" unique_id=373246492]
 custom_minimum_size = Vector2(25, 0)
 layout_mode = 2
 theme_override_styles/panel = SubResource("StyleBoxFlat_p8lxk")
 
-[node name="Label" type="Label" parent="HUD/Energy/HBoxContainer/ActionCard3"]
+[node name="Label" type="Label" parent="HUD/Energy/HBoxContainer/ActionCard3" unique_id=2034081723]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -790,12 +783,12 @@ label_settings = SubResource("LabelSettings_0djhh")
 horizontal_alignment = 1
 vertical_alignment = 1
 
-[node name="ActionCard4" type="Panel" parent="HUD/Energy/HBoxContainer"]
+[node name="ActionCard4" type="Panel" parent="HUD/Energy/HBoxContainer" unique_id=1470424522]
 custom_minimum_size = Vector2(25, 0)
 layout_mode = 2
 theme_override_styles/panel = SubResource("StyleBoxFlat_p8lxk")
 
-[node name="Label" type="Label" parent="HUD/Energy/HBoxContainer/ActionCard4"]
+[node name="Label" type="Label" parent="HUD/Energy/HBoxContainer/ActionCard4" unique_id=1240622160]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -807,12 +800,12 @@ label_settings = SubResource("LabelSettings_0djhh")
 horizontal_alignment = 1
 vertical_alignment = 1
 
-[node name="ActionCard5" type="Panel" parent="HUD/Energy/HBoxContainer"]
+[node name="ActionCard5" type="Panel" parent="HUD/Energy/HBoxContainer" unique_id=2017635872]
 custom_minimum_size = Vector2(25, 0)
 layout_mode = 2
 theme_override_styles/panel = SubResource("StyleBoxFlat_p8lxk")
 
-[node name="Label" type="Label" parent="HUD/Energy/HBoxContainer/ActionCard5"]
+[node name="Label" type="Label" parent="HUD/Energy/HBoxContainer/ActionCard5" unique_id=204322972]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -824,7 +817,7 @@ label_settings = SubResource("LabelSettings_0djhh")
 horizontal_alignment = 1
 vertical_alignment = 1
 
-[node name="Selection" type="Sprite2D" parent="." node_paths=PackedStringArray("audioPlayer")]
+[node name="Selection" type="Sprite2D" parent="." unique_id=1251758600 node_paths=PackedStringArray("audioPlayer")]
 z_index = 1
 material = SubResource("ShaderMaterial_4pipj")
 texture = ExtResource("9_p5cjo")
@@ -832,11 +825,11 @@ script = ExtResource("8_6w5tx")
 spriteSize = 1125
 audioPlayer = NodePath("AudioStreamPlayer")
 
-[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="Selection"]
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="Selection" unique_id=1922683902]
 stream = ExtResource("22_n1cgi")
 bus = &"Sfx"
 
-[node name="Space" type="ColorRect" parent="."]
+[node name="Space" type="ColorRect" parent="." unique_id=459792390]
 z_index = -100
 z_as_relative = false
 material = ExtResource("1_08knh")
@@ -852,7 +845,7 @@ grow_vertical = 2
 mouse_filter = 2
 color = Color(0.109804, 0.109804, 0.109804, 1)
 
-[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="."]
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=1729219911]
 volume_db = -2.0
 bus = &"Music"
 script = ExtResource("28_q3cga")

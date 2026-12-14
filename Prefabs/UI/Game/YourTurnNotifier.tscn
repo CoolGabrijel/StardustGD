@@ -1,9 +1,8 @@
-[gd_scene load_steps=8 format=3 uid="uid://216lvahbo0u2"]
+[gd_scene format=3 uid="uid://216lvahbo0u2"]
 
 [ext_resource type="Theme" uid="uid://dnrdk6b1gwj0e" path="res://Themes/GameUITheme.tres" id="1_6op2o"]
-[ext_resource type="Script" path="res://Scripts/UI/Game/YourTurnNotifier.cs" id="2_0u2dk"]
+[ext_resource type="Script" uid="uid://gkpapr8gs3b1" path="res://Scripts/UI/Game/YourTurnNotifier.cs" id="2_0u2dk"]
 [ext_resource type="Texture2D" uid="uid://b1c5cgoaxl1q4" path="res://Textures/Other/Rounded Ramp.png" id="2_87kx3"]
-[ext_resource type="Script" path="res://Scripts/UI/CenterPivot.cs" id="3_cgecp"]
 [ext_resource type="FontFile" uid="uid://jb1ewcqnawpf" path="res://Fonts/planetncompact.ttf" id="4_pxauk"]
 [ext_resource type="AudioStream" uid="uid://mpnv1d4rxo73" path="res://Sfx/Kenney Sfx/Slot_Click.ogg" id="6_oltc3"]
 
@@ -12,7 +11,7 @@ font = ExtResource("4_pxauk")
 font_color = Color(0.215686, 0.27451, 0.4, 1)
 outline_color = Color(0, 0, 0, 1)
 
-[node name="YourTurnNotifier" type="Control" node_paths=PackedStringArray("foreground", "audioPlayer")]
+[node name="YourTurnNotifier" type="Control" unique_id=405496280 node_paths=PackedStringArray("foreground", "audioPlayer")]
 custom_minimum_size = Vector2(150, 30)
 layout_mode = 3
 anchors_preset = 5
@@ -31,7 +30,7 @@ startColor = Color(0.894118, 0.890196, 0.921569, 1)
 endColor = Color(1, 1, 1, 1)
 audioPlayer = NodePath("Sfx")
 
-[node name="BG" type="HBoxContainer" parent="."]
+[node name="BG" type="HBoxContainer" parent="." unique_id=1129200457]
 modulate = Color(0.215686, 0.27451, 0.4, 1)
 layout_mode = 1
 anchors_preset = 15
@@ -39,25 +38,25 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
-theme_override_constants/separation = 0
+theme_override_constants/separation = -1
 
-[node name="TextureRect" type="TextureRect" parent="BG"]
+[node name="TextureRect" type="TextureRect" parent="BG" unique_id=1085118725]
 layout_mode = 2
 texture = ExtResource("2_87kx3")
 expand_mode = 3
 stretch_mode = 4
 
-[node name="ColorRect" type="ColorRect" parent="BG"]
+[node name="ColorRect" type="ColorRect" parent="BG" unique_id=943715309]
 layout_mode = 2
 size_flags_horizontal = 3
 
-[node name="TextureRect2" type="TextureRect" parent="BG"]
+[node name="TextureRect2" type="TextureRect" parent="BG" unique_id=28867414]
 layout_mode = 2
 texture = ExtResource("2_87kx3")
 expand_mode = 3
 flip_h = true
 
-[node name="FG" type="HBoxContainer" parent="."]
+[node name="FG" type="HBoxContainer" parent="." unique_id=273780493]
 modulate = Color(0.894118, 0.890196, 0.921569, 1)
 layout_mode = 1
 anchors_preset = 15
@@ -69,29 +68,26 @@ offset_right = -8.0
 offset_bottom = -4.0
 grow_horizontal = 2
 grow_vertical = 2
-pivot_offset = Vector2(66.5, 11)
-theme_override_constants/separation = 0
+pivot_offset_ratio = Vector2(0.5, 0.5)
+theme_override_constants/separation = -1
 
-[node name="TextureRect" type="TextureRect" parent="FG"]
+[node name="TextureRect" type="TextureRect" parent="FG" unique_id=1584972202]
 layout_mode = 2
 texture = ExtResource("2_87kx3")
 expand_mode = 3
 stretch_mode = 4
 
-[node name="ColorRect" type="ColorRect" parent="FG"]
+[node name="ColorRect" type="ColorRect" parent="FG" unique_id=473544907]
 layout_mode = 2
 size_flags_horizontal = 3
 
-[node name="TextureRect2" type="TextureRect" parent="FG"]
+[node name="TextureRect2" type="TextureRect" parent="FG" unique_id=2128081517]
 layout_mode = 2
 texture = ExtResource("2_87kx3")
 expand_mode = 3
 flip_h = true
 
-[node name="CenterPivot" type="Node" parent="FG"]
-script = ExtResource("3_cgecp")
-
-[node name="Label" type="Label" parent="."]
+[node name="Label" type="Label" parent="." unique_id=1262678217]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -103,6 +99,6 @@ label_settings = SubResource("LabelSettings_aec03")
 horizontal_alignment = 1
 vertical_alignment = 1
 
-[node name="Sfx" type="AudioStreamPlayer" parent="."]
+[node name="Sfx" type="AudioStreamPlayer" parent="." unique_id=389943049]
 stream = ExtResource("6_oltc3")
 bus = &"Sfx"

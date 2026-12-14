@@ -1,4 +1,4 @@
-[gd_scene load_steps=6 format=3 uid="uid://5mlrfygsixea"]
+[gd_scene format=3 uid="uid://5mlrfygsixea"]
 
 [ext_resource type="Shader" uid="uid://cac7re2oe0rws" path="res://Shaders/TurnOrderPawnShader.tres" id="1_dey4x"]
 [ext_resource type="Texture2D" uid="uid://bikvdx5le53qr" path="res://Textures/CaptainHoers/Horse cards/Rosetta.png" id="2_f2x1p"]
@@ -14,13 +14,13 @@ shader_parameter/Flip = false
 font = ExtResource("3_g3gbs")
 font_size = 13
 
-[node name="Rosetta" type="Control"]
-clip_contents = true
+[node name="Rosetta" type="Control" unique_id=1002474975]
 custom_minimum_size = Vector2(0, 30)
+clip_contents = true
 layout_mode = 3
 anchors_preset = 0
 
-[node name="BG4" type="ColorRect" parent="."]
+[node name="BG4" type="ColorRect" parent="." unique_id=1267277965]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -29,7 +29,7 @@ grow_horizontal = 2
 grow_vertical = 2
 color = Color(0, 0, 0, 0.196078)
 
-[node name="Portrait4" type="TextureRect" parent="."]
+[node name="Portrait4" type="TextureRect" parent="." unique_id=1507806197]
 material = SubResource("ShaderMaterial_r6p80")
 layout_mode = 1
 anchors_preset = 15
@@ -40,7 +40,7 @@ grow_vertical = 2
 texture = ExtResource("2_f2x1p")
 expand_mode = 4
 
-[node name="Label" type="Label" parent="."]
+[node name="Label" type="Label" parent="." unique_id=1476086061]
 layout_mode = 1
 anchors_preset = 6
 anchor_left = 1.0

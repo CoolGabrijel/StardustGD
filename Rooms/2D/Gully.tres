@@ -1,7 +1,7 @@
-[gd_resource type="Resource" script_class="RoomRes2D" load_steps=3 format=3 uid="uid://pa8p2hk2rn0s"]
+[gd_resource type="Resource" script_class="RoomRes2D" format=3 uid="uid://pa8p2hk2rn0s"]
 
 [ext_resource type="Texture2D" uid="uid://68lfkm8dxnog" path="res://Textures/CaptainHoers/Rooms/Gully.png" id="1_0mdyn"]
-[ext_resource type="Script" path="res://Scripts/2D/RoomRes2D.cs" id="1_qhr5g"]
+[ext_resource type="Script" uid="uid://dc3ecx7fir4v8" path="res://Scripts/2D/RoomRes2D.cs" id="1_qhr5g"]
 
 [resource]
 script = ExtResource("1_qhr5g")

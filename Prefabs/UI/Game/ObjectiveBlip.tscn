@@ -1,9 +1,9 @@
-[gd_scene load_steps=3 format=3 uid="uid://dsguuy3l60gyh"]
+[gd_scene format=3 uid="uid://dsguuy3l60gyh"]
 
-[ext_resource type="Script" path="res://Scripts/UI/Game/ObjectiveBlip.cs" id="1_3ogi6"]
+[ext_resource type="Script" uid="uid://eum5k2coctbw" path="res://Scripts/UI/Game/ObjectiveBlip.cs" id="1_3ogi6"]
 [ext_resource type="Texture2D" uid="uid://der8s6i532n3a" path="res://Textures/CaptainHoers/Background Bit Alternate.png" id="1_f2pjq"]
 
-[node name="ObjectiveBlip" type="Control" node_paths=PackedStringArray("textureRect")]
+[node name="ObjectiveBlip" type="Control" unique_id=260776346 node_paths=PackedStringArray("textureRect")]
 modulate = Color(0.215686, 0.27451, 0.4, 1)
 layout_mode = 3
 anchors_preset = 15
@@ -22,7 +22,7 @@ activeColor = Color(0.3834, 0.486823, 0.71, 1)
 marsCompletedColor = Color(0.4, 0.235294, 0.215686, 1)
 marsActiveColor = Color(0.71, 0.41606, 0.3834, 1)
 
-[node name="Texture" type="TextureRect" parent="."]
+[node name="Texture" type="TextureRect" parent="." unique_id=1802656762]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0

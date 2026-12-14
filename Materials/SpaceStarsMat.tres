@@ -1,4 +1,4 @@
-[gd_resource type="ShaderMaterial" load_steps=2 format=3 uid="uid://rexexdtaml2k"]
+[gd_resource type="ShaderMaterial" format=3 uid="uid://rexexdtaml2k"]
 
 [ext_resource type="Shader" uid="uid://dee1ym3im1kl7" path="res://Shaders/SpaceStars.tres" id="1_45l3q"]
 

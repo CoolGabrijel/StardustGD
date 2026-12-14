@@ -1,4 +1,4 @@
-[gd_scene load_steps=6 format=3 uid="uid://bc2b83gjtffrs"]
+[gd_scene format=3 uid="uid://bc2b83gjtffrs"]
 
 [ext_resource type="Texture2D" uid="uid://der8s6i532n3a" path="res://Textures/CaptainHoers/Background Bit Alternate.png" id="1_8y27j"]
 [ext_resource type="Theme" uid="uid://beri00884ypmy" path="res://Themes/MainTheme.tres" id="1_pls8g"]
@@ -144,11 +144,11 @@ tracks/5/keys = {
 
 [sub_resource type="AnimationLibrary" id="AnimationLibrary_xy51u"]
 _data = {
-"RESET": SubResource("Animation_5iyuf"),
-"loading_loop": SubResource("Animation_twiqq")
+&"RESET": SubResource("Animation_5iyuf"),
+&"loading_loop": SubResource("Animation_twiqq")
 }
 
-[node name="AuthWidget" type="Control"]
+[node name="AuthWidget" type="Control" unique_id=1935640630]
 layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
@@ -159,7 +159,7 @@ grow_horizontal = 2
 grow_vertical = 2
 theme = ExtResource("1_pls8g")
 
-[node name="HBoxContainer" type="HBoxContainer" parent="."]
+[node name="HBoxContainer" type="HBoxContainer" parent="." unique_id=1704755986]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -168,60 +168,60 @@ grow_horizontal = 2
 grow_vertical = 2
 theme_override_constants/separation = -50
 
-[node name="Bit" type="TextureRect" parent="HBoxContainer"]
+[node name="Bit" type="TextureRect" parent="HBoxContainer" unique_id=918026610]
 self_modulate = Color(0.792157, 0.792157, 0.792157, 1)
 clip_children = 2
 layout_mode = 2
 texture = ExtResource("1_8y27j")
 expand_mode = 3
 
-[node name="ColorRect" type="ColorRect" parent="HBoxContainer/Bit"]
+[node name="ColorRect" type="ColorRect" parent="HBoxContainer/Bit" unique_id=812239511]
 layout_mode = 1
 anchors_preset = 11
 anchor_left = 1.0
 anchor_right = 1.0
 anchor_bottom = 1.0
-offset_left = 815.211
-offset_right = 820.211
+offset_left = 815.0
+offset_right = 820.0
 grow_horizontal = 0
 grow_vertical = 2
 
-[node name="ColorRect" type="ColorRect" parent="HBoxContainer"]
+[node name="ColorRect" type="ColorRect" parent="HBoxContainer" unique_id=741732984]
 clip_children = 2
 layout_mode = 2
 size_flags_horizontal = 3
 color = Color(0.792157, 0.792157, 0.792157, 1)
 
-[node name="ColorRect" type="ColorRect" parent="HBoxContainer/ColorRect"]
+[node name="ColorRect" type="ColorRect" parent="HBoxContainer/ColorRect" unique_id=1684119456]
 layout_mode = 1
 anchors_preset = 11
 anchor_left = 1.0
 anchor_right = 1.0
 anchor_bottom = 1.0
-offset_left = 472.0
-offset_right = 477.0
+offset_left = 474.0
+offset_right = 479.0
 grow_horizontal = 0
 grow_vertical = 2
 
-[node name="Bit2" type="TextureRect" parent="HBoxContainer"]
+[node name="Bit2" type="TextureRect" parent="HBoxContainer" unique_id=782348097]
 self_modulate = Color(0.792157, 0.792157, 0.792157, 1)
 clip_children = 2
 layout_mode = 2
 texture = ExtResource("1_8y27j")
 expand_mode = 3
 
-[node name="ColorRect" type="ColorRect" parent="HBoxContainer/Bit2"]
+[node name="ColorRect" type="ColorRect" parent="HBoxContainer/Bit2" unique_id=1221413709]
 layout_mode = 1
 anchors_preset = 11
 anchor_left = 1.0
 anchor_right = 1.0
 anchor_bottom = 1.0
-offset_left = -120.789
-offset_right = -115.789
+offset_left = -121.0
+offset_right = -116.0
 grow_horizontal = 0
 grow_vertical = 2
 
-[node name="RichTextLabel" type="RichTextLabel" parent="."]
+[node name="RichTextLabel" type="RichTextLabel" parent="." unique_id=2133024264]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -231,7 +231,5 @@ grow_vertical = 2
 theme_override_colors/default_color = Color(0.0117647, 0, 0.0901961, 1)
 text = "Authenticating..."
 
-[node name="AnimationPlayer" type="AnimationPlayer" parent="."]
-libraries = {
-"": SubResource("AnimationLibrary_xy51u")
-}
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=131092884]
+libraries/ = SubResource("AnimationLibrary_xy51u")

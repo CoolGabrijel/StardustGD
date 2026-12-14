@@ -1,6 +1,6 @@
-[gd_resource type="Resource" script_class="RoomRes2D" load_steps=4 format=3 uid="uid://p0pmexb3kbyu"]
+[gd_resource type="Resource" script_class="RoomRes2D" format=3 uid="uid://p0pmexb3kbyu"]
 
-[ext_resource type="Script" path="res://Scripts/2D/RoomRes2D.cs" id="1_cjlyx"]
+[ext_resource type="Script" uid="uid://dc3ecx7fir4v8" path="res://Scripts/2D/RoomRes2D.cs" id="1_cjlyx"]
 [ext_resource type="Texture2D" uid="uid://cxmq8cdi8lrt1" path="res://Textures/CaptainHoers/Rooms/Lander Space.png" id="1_i1kyw"]
 [ext_resource type="Texture2D" uid="uid://kqimgfxek071" path="res://Textures/CaptainHoers/Rooms/Overlays/Lander Activation.png" id="1_kn7o6"]
 

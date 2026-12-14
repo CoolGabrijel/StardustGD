@@ -1,6 +1,6 @@
-[gd_scene load_steps=13 format=3 uid="uid://cowi6qfmdent6"]
+[gd_scene format=3 uid="uid://cowi6qfmdent6"]
 
-[ext_resource type="Script" path="res://Scripts/UI/Game/TurnOrderItem.cs" id="1_jr7po"]
+[ext_resource type="Script" uid="uid://b27xp2l6p5oe2" path="res://Scripts/UI/Game/TurnOrderItem.cs" id="1_jr7po"]
 [ext_resource type="Shader" uid="uid://cac7re2oe0rws" path="res://Shaders/TurnOrderPawnShader.tres" id="2_6xbnu"]
 [ext_resource type="Texture2D" uid="uid://defq6ia742nep" path="res://Textures/Other/Hex.png" id="2_q13vh"]
 [ext_resource type="Texture2D" uid="uid://cpk05b2mm7bje" path="res://Textures/CaptainHoers/Horse cards/Aurora.png" id="3_a3234"]
@@ -42,9 +42,9 @@ font = ExtResource("4_77nsi")
 font_size = 20
 shadow_color = Color(0, 0, 0, 1)
 
-[node name="TurnOrderItem" type="Control" node_paths=PackedStringArray("portrait", "pawnNameLabel", "particles")]
-clip_contents = true
+[node name="TurnOrderItem" type="Control" unique_id=144276969 node_paths=PackedStringArray("portrait", "pawnNameLabel", "particles")]
 custom_minimum_size = Vector2(0, 45)
+clip_contents = true
 layout_mode = 3
 anchors_preset = 0
 offset_right = 200.0
@@ -54,7 +54,7 @@ portrait = NodePath("Portrait")
 pawnNameLabel = NodePath("Label")
 particles = NodePath("GPUParticles2D")
 
-[node name="Background" type="ColorRect" parent="."]
+[node name="Background" type="ColorRect" parent="." unique_id=1667327588]
 visible = false
 layout_mode = 1
 anchors_preset = 15
@@ -64,16 +64,16 @@ grow_horizontal = 2
 grow_vertical = 2
 color = Color(0, 0, 0, 0.196078)
 
-[node name="GPUParticles2D" type="GPUParticles2D" parent="."]
+[node name="GPUParticles2D" type="GPUParticles2D" parent="." unique_id=1984531250]
 self_modulate = Color(0.941176, 0.72549, 0.141176, 1)
 amount = 50
-process_material = SubResource("ParticleProcessMaterial_8e5i0")
 texture = ExtResource("2_q13vh")
 lifetime = 2.3
 visibility_rect = Rect2(-1.87592, -30.6027, 231.041, 61.3738)
 local_coords = true
+process_material = SubResource("ParticleProcessMaterial_8e5i0")
 
-[node name="Portrait" type="TextureRect" parent="."]
+[node name="Portrait" type="TextureRect" parent="." unique_id=1448064642]
 material = SubResource("ShaderMaterial_y2sa7")
 layout_mode = 1
 anchors_preset = 15
@@ -84,7 +84,7 @@ grow_vertical = 2
 texture = ExtResource("3_a3234")
 expand_mode = 4
 
-[node name="Label" type="Label" parent="."]
+[node name="Label" type="Label" parent="." unique_id=635070135]
 layout_mode = 1
 anchors_preset = 6
 anchor_left = 1.0

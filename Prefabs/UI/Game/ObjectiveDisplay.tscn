@@ -1,18 +1,18 @@
-[gd_scene load_steps=29 format=3 uid="uid://vsfjln1evw8f"]
+[gd_scene format=3 uid="uid://vsfjln1evw8f"]
 
 [ext_resource type="FontFile" uid="uid://jb1ewcqnawpf" path="res://Fonts/planetncompact.ttf" id="1_6lu3u"]
 [ext_resource type="Theme" uid="uid://dnrdk6b1gwj0e" path="res://Themes/GameUITheme.tres" id="1_20dkc"]
-[ext_resource type="Script" path="res://Scripts/UI/Game/ObjectiveDisplay.cs" id="1_sr80u"]
+[ext_resource type="Script" uid="uid://dhehvrm6svnfp" path="res://Scripts/UI/Game/ObjectiveDisplay.cs" id="1_sr80u"]
 [ext_resource type="Texture2D" uid="uid://der8s6i532n3a" path="res://Textures/CaptainHoers/Background Bit Alternate.png" id="2_kjpdo"]
 [ext_resource type="PackedScene" uid="uid://dsguuy3l60gyh" path="res://Prefabs/UI/Game/ObjectiveBlip.tscn" id="3_6r8y3"]
-[ext_resource type="Script" path="res://Scripts/UI/Game/TaskDisplay.cs" id="6_etlys"]
-[ext_resource type="Script" path="res://Scripts/UI/ResizingVBoxContainer.cs" id="6_y3anf"]
+[ext_resource type="Script" uid="uid://f8rmhmw5ry7e" path="res://Scripts/UI/Game/TaskDisplay.cs" id="6_etlys"]
+[ext_resource type="Script" uid="uid://dro4auwdkdqck" path="res://Scripts/UI/ResizingVBoxContainer.cs" id="6_y3anf"]
 [ext_resource type="Texture2D" uid="uid://dihf2cpnc3mbx" path="res://Textures/CaptainHoers/Rooms/Icons/Life Support Icon.png" id="7_8mgvg"]
 [ext_resource type="Texture2D" uid="uid://dgw655564qgxp" path="res://Textures/CaptainHoers/Rooms/Icons/Airlock Icon.png" id="7_j1h6w"]
 [ext_resource type="Texture2D" uid="uid://bskgw1ud0apmo" path="res://Textures/CaptainHoers/Rooms/Icons/Solar Panels Icon.png" id="8_hjpa2"]
 [ext_resource type="PackedScene" uid="uid://cr3bqpilxypa8" path="res://Prefabs/UI/Game/TaskGraphic.tscn" id="8_jpjdu"]
 [ext_resource type="Texture2D" uid="uid://dnhuffsfrmp3e" path="res://Textures/CaptainHoers/Rooms/Icons/Engines Icon.png" id="8_ma460"]
-[ext_resource type="Script" path="res://Scripts/2D/RoomIcon.cs" id="9_giyf4"]
+[ext_resource type="Script" uid="uid://cux0g4dayrs4s" path="res://Scripts/2D/RoomIcon.cs" id="9_giyf4"]
 [ext_resource type="Texture2D" uid="uid://b0nkqaymk30wj" path="res://Textures/CaptainHoers/Rooms/Icons/Workshop Icon.png" id="10_74bbp"]
 [ext_resource type="Texture2D" uid="uid://bnvi5k1dfyuq" path="res://Textures/CaptainHoers/Rooms/Icons/Habitation Icon.png" id="11_503i1"]
 [ext_resource type="Texture2D" uid="uid://b8qsm2eig5hoj" path="res://Textures/CaptainHoers/Rooms/Icons/Comms Icon.png" id="15_2vfvk"]
@@ -32,7 +32,6 @@ font_color = Color(0.215686, 0.27451, 0.4, 1)
 [sub_resource type="Resource" id="Resource_inm74"]
 script = ExtResource("9_giyf4")
 Icon = ExtResource("8_ma460")
-RoomType = 0
 
 [sub_resource type="Resource" id="Resource_y2fpd"]
 script = ExtResource("9_giyf4")
@@ -74,7 +73,7 @@ color = Color(0.215686, 0.27451, 0.4, 1)
 grow_begin = -50.0
 grow_end = -50.0
 
-[node name="ObjectiveDisplay" type="Control" node_paths=PackedStringArray("blipContainer")]
+[node name="ObjectiveDisplay" type="Control" unique_id=535837563 node_paths=PackedStringArray("blipContainer")]
 layout_mode = 3
 anchors_preset = 1
 anchor_left = 1.0
@@ -85,14 +84,14 @@ script = ExtResource("1_sr80u")
 blipComponent = ExtResource("3_6r8y3")
 blipContainer = NodePath("Header/BlipContainer")
 
-[node name="Header" type="Panel" parent="."]
+[node name="Header" type="Panel" parent="." unique_id=1332753091]
 layout_mode = 0
 offset_left = -183.0
 offset_top = 13.0
 offset_right = -13.0
 offset_bottom = 56.0
 
-[node name="Label" type="Label" parent="Header"]
+[node name="Label" type="Label" parent="Header" unique_id=1826600754]
 layout_mode = 1
 anchors_preset = 10
 anchor_right = 1.0
@@ -103,7 +102,7 @@ text = "Objectives"
 label_settings = SubResource("LabelSettings_363o7")
 horizontal_alignment = 1
 
-[node name="BlipContainer" type="HBoxContainer" parent="Header"]
+[node name="BlipContainer" type="HBoxContainer" parent="Header" unique_id=1781677835]
 layout_mode = 1
 anchors_preset = 12
 anchor_top = 1.0
@@ -117,66 +116,66 @@ grow_horizontal = 2
 grow_vertical = 0
 alignment = 1
 
-[node name="ObjectiveBlip" parent="Header/BlipContainer" instance=ExtResource("3_6r8y3")]
+[node name="ObjectiveBlip" parent="Header/BlipContainer" unique_id=68669462 instance=ExtResource("3_6r8y3")]
 layout_mode = 2
 
-[node name="ObjBlip2" type="TextureRect" parent="Header/BlipContainer"]
+[node name="ObjBlip2" type="TextureRect" parent="Header/BlipContainer" unique_id=1510489651]
 self_modulate = Color(0.215686, 0.27451, 0.4, 1)
 layout_mode = 2
 size_flags_horizontal = 3
 texture = ExtResource("2_kjpdo")
 expand_mode = 1
 
-[node name="ObjBlip3" type="TextureRect" parent="Header/BlipContainer"]
+[node name="ObjBlip3" type="TextureRect" parent="Header/BlipContainer" unique_id=1110728255]
 self_modulate = Color(0.215686, 0.27451, 0.4, 1)
 layout_mode = 2
 size_flags_horizontal = 3
 texture = ExtResource("2_kjpdo")
 expand_mode = 1
 
-[node name="ObjBlip4" type="TextureRect" parent="Header/BlipContainer"]
+[node name="ObjBlip4" type="TextureRect" parent="Header/BlipContainer" unique_id=613608121]
 self_modulate = Color(0.4, 0.2344, 0.216, 1)
 layout_mode = 2
 size_flags_horizontal = 3
 texture = ExtResource("2_kjpdo")
 expand_mode = 1
 
-[node name="ObjBlip5" type="TextureRect" parent="Header/BlipContainer"]
+[node name="ObjBlip5" type="TextureRect" parent="Header/BlipContainer" unique_id=502074715]
 self_modulate = Color(0.4, 0.4, 0.4, 1)
 layout_mode = 2
 size_flags_horizontal = 3
 texture = ExtResource("2_kjpdo")
 expand_mode = 1
 
-[node name="ObjBlip6" type="TextureRect" parent="Header/BlipContainer"]
+[node name="ObjBlip6" type="TextureRect" parent="Header/BlipContainer" unique_id=1731686132]
 self_modulate = Color(0.4, 0.4, 0.4, 1)
 layout_mode = 2
 size_flags_horizontal = 3
 texture = ExtResource("2_kjpdo")
 expand_mode = 1
 
-[node name="ObjBlip7" type="TextureRect" parent="Header/BlipContainer"]
+[node name="ObjBlip7" type="TextureRect" parent="Header/BlipContainer" unique_id=819480592]
 self_modulate = Color(0.4, 0.4, 0.4, 1)
 layout_mode = 2
 size_flags_horizontal = 3
 texture = ExtResource("2_kjpdo")
 expand_mode = 1
 
-[node name="ObjBlip8" type="TextureRect" parent="Header/BlipContainer"]
+[node name="ObjBlip8" type="TextureRect" parent="Header/BlipContainer" unique_id=593617546]
 self_modulate = Color(0.4, 0.4, 0.4, 1)
 layout_mode = 2
 size_flags_horizontal = 3
 texture = ExtResource("2_kjpdo")
 expand_mode = 1
 
-[node name="ObjBlip9" type="TextureRect" parent="Header/BlipContainer"]
+[node name="ObjBlip9" type="TextureRect" parent="Header/BlipContainer" unique_id=511887802]
 self_modulate = Color(0.4, 0.4, 0.4, 1)
 layout_mode = 2
 size_flags_horizontal = 3
 texture = ExtResource("2_kjpdo")
 expand_mode = 1
 
-[node name="Detailed" type="Panel" parent="."]
+[node name="Detailed" type="Panel" parent="." unique_id=1513576450]
 visible = false
 layout_mode = 0
 offset_left = -205.0
@@ -184,7 +183,7 @@ offset_top = 60.0
 offset_right = -13.0
 offset_bottom = 83.0
 
-[node name="Label" type="Label" parent="Detailed"]
+[node name="Label" type="Label" parent="Detailed" unique_id=746249256]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -199,7 +198,7 @@ label_settings = SubResource("LabelSettings_wmlw3")
 horizontal_alignment = 2
 vertical_alignment = 1
 
-[node name="Detailed2" type="Panel" parent="."]
+[node name="Detailed2" type="Panel" parent="." unique_id=1403769270]
 visible = false
 layout_mode = 0
 offset_left = -211.0
@@ -207,7 +206,7 @@ offset_top = 87.0
 offset_right = -13.0
 offset_bottom = 110.0
 
-[node name="Label" type="Label" parent="Detailed2"]
+[node name="Label" type="Label" parent="Detailed2" unique_id=1855067626]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -222,7 +221,7 @@ label_settings = SubResource("LabelSettings_wmlw3")
 horizontal_alignment = 2
 vertical_alignment = 1
 
-[node name="Tasks" type="Panel" parent="." node_paths=PackedStringArray("taskContainer", "separator")]
+[node name="Tasks" type="Panel" parent="." unique_id=605676230 node_paths=PackedStringArray("taskContainer", "separator")]
 layout_mode = 1
 anchors_preset = -1
 offset_left = -237.0
@@ -236,7 +235,7 @@ taskPrefab = ExtResource("8_jpjdu")
 roomIcons = [SubResource("Resource_inm74"), SubResource("Resource_y2fpd"), SubResource("Resource_u2lfq"), SubResource("Resource_7nnbh"), SubResource("Resource_yvkab"), SubResource("Resource_wwo3x"), SubResource("Resource_v1rbk"), SubResource("Resource_tbuks")]
 separator = NodePath("VBoxContainer/HSeparator")
 
-[node name="VBoxContainer" type="VBoxContainer" parent="Tasks"]
+[node name="VBoxContainer" type="VBoxContainer" parent="Tasks" unique_id=650299176]
 layout_mode = 1
 anchors_preset = 8
 anchor_left = 0.5
@@ -254,14 +253,25 @@ script = ExtResource("6_y3anf")
 heightPadding = 14.0
 widthPadding = 15.0
 
-[node name="TaskGraphic" parent="Tasks/VBoxContainer" instance=ExtResource("8_jpjdu")]
+[node name="TaskGraphic" parent="Tasks/VBoxContainer" unique_id=1190436572 instance=ExtResource("8_jpjdu")]
 layout_mode = 2
 
-[node name="HSeparator" type="HSeparator" parent="Tasks/VBoxContainer"]
+[node name="HSeparator" type="HSeparator" parent="Tasks/VBoxContainer" unique_id=439713235]
 layout_mode = 2
 theme_override_styles/separator = SubResource("StyleBoxLine_sv7fj")
 
-[node name="TaskGraphic2" parent="Tasks/VBoxContainer" instance=ExtResource("8_jpjdu")]
+[node name="TaskGraphic2" parent="Tasks/VBoxContainer" unique_id=666853829 instance=ExtResource("8_jpjdu")]
 layout_mode = 2
+
+[node name="HBoxContainer" parent="Tasks/VBoxContainer/TaskGraphic2" index="1"]
+layout_mode = 0
+
+[node name="Curtain" parent="Tasks/VBoxContainer/TaskGraphic2" index="2"]
+offset_left = -2.0
+offset_right = -2.0
+
+[node name="Flash" parent="Tasks/VBoxContainer/TaskGraphic2" index="3"]
+offset_left = -2.0
+offset_right = -2.0
 
 [editable path="Tasks/VBoxContainer/TaskGraphic2"]

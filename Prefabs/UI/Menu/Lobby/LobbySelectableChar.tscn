@@ -1,6 +1,6 @@
-[gd_scene load_steps=15 format=3 uid="uid://7ky63yvh43nu"]
+[gd_scene format=3 uid="uid://7ky63yvh43nu"]
 
-[ext_resource type="Script" path="res://Scripts/UI/Menu/LobbyChar.cs" id="1_w4pks"]
+[ext_resource type="Script" uid="uid://ci8ou2sw3fcs4" path="res://Scripts/UI/Menu/LobbyChar.cs" id="1_w4pks"]
 [ext_resource type="Material" uid="uid://d02hdwrqarhyh" path="res://Materials/2D/Greyscale.tres" id="2_8p642"]
 [ext_resource type="Texture2D" uid="uid://llrsidiajdsu" path="res://Textures/Other/RoundedTriangle.png" id="2_60x13"]
 [ext_resource type="Texture2D" uid="uid://cf2xy8cu14wbe" path="res://Textures/CaptainHoers/Horse cards/Concorde.png" id="2_v31ix"]
@@ -11,11 +11,10 @@
 [ext_resource type="Texture2D" uid="uid://bikvdx5le53qr" path="res://Textures/CaptainHoers/Horse cards/Rosetta.png" id="5_oqqd6"]
 [ext_resource type="Texture2D" uid="uid://dxw4c53leeyvu" path="res://Textures/CaptainHoers/Horse cards/Wolfram.png" id="6_4j81l"]
 [ext_resource type="AudioStream" uid="uid://djwkl73sys1xk" path="res://Sfx/Kenney Sfx/Button_Hover.ogg" id="6_bmpcg"]
-[ext_resource type="Script" path="res://Scripts/UI/ButtonHoverSfx.cs" id="7_dxm53"]
+[ext_resource type="Script" uid="uid://cxjffgbhg28kn" path="res://Scripts/UI/ButtonHoverSfx.cs" id="7_dxm53"]
 [ext_resource type="Texture2D" uid="uid://kvphavh0hdu" path="res://Textures/CaptainHoers/RandomCard.png" id="8_6p1hg"]
-[ext_resource type="Script" path="res://Scripts/UI/CenterPivot.cs" id="10_ciy2j"]
 
-[node name="LobbySelectableChar" type="Control" node_paths=PackedStringArray("btn", "btnBorder", "btnMask", "portraits")]
+[node name="LobbySelectableChar" type="Control" unique_id=149861962 node_paths=PackedStringArray("btn", "btnBorder", "btnMask", "portraits")]
 custom_minimum_size = Vector2(0, 65)
 layout_mode = 3
 anchors_preset = 0
@@ -29,7 +28,7 @@ btnMask = NodePath("Mask")
 portraits = NodePath("Mask/Portraits")
 greyscaleShader = ExtResource("2_8p642")
 
-[node name="Button" type="TextureButton" parent="."]
+[node name="Button" type="TextureButton" parent="." unique_id=1674452300]
 self_modulate = Color(0.78, 0.78, 0.78, 1)
 clip_children = 2
 layout_mode = 1
@@ -39,7 +38,7 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 rotation = 1.5708
-pivot_offset = Vector2(32.5, 32.5)
+pivot_offset_ratio = Vector2(0.5, 0.5)
 mouse_filter = 1
 mouse_default_cursor_shape = 2
 texture_normal = ExtResource("2_60x13")
@@ -50,15 +49,12 @@ texture_click_mask = ExtResource("3_tunvd")
 ignore_texture_size = true
 stretch_mode = 4
 
-[node name="CenterPivot" type="Node" parent="Button"]
-script = ExtResource("10_ciy2j")
-
-[node name="ButtonHoverSfx" type="AudioStreamPlayer" parent="Button"]
+[node name="ButtonHoverSfx" type="AudioStreamPlayer" parent="Button" unique_id=1378790804]
 stream = ExtResource("6_bmpcg")
 bus = &"Sfx"
 script = ExtResource("7_dxm53")
 
-[node name="Mask" type="TextureRect" parent="."]
+[node name="Mask" type="TextureRect" parent="." unique_id=797138015]
 clip_children = 2
 layout_mode = 1
 anchors_preset = 15
@@ -67,13 +63,13 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 rotation = 1.5708
-pivot_offset = Vector2(32.5, 32.5)
+pivot_offset_ratio = Vector2(0.5, 0.5)
 mouse_filter = 2
 texture = ExtResource("2_60x13")
 expand_mode = 1
 stretch_mode = 4
 
-[node name="Portraits" type="Control" parent="Mask"]
+[node name="Portraits" type="Control" parent="Mask" unique_id=84345111]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -86,7 +82,7 @@ grow_horizontal = 2
 grow_vertical = 2
 mouse_filter = 2
 
-[node name="Concorde" type="TextureRect" parent="Mask/Portraits"]
+[node name="Concorde" type="TextureRect" parent="Mask/Portraits" unique_id=232898749]
 visible = false
 layout_mode = 0
 offset_left = -9.0
@@ -98,7 +94,7 @@ mouse_filter = 2
 texture = ExtResource("2_v31ix")
 expand_mode = 1
 
-[node name="Aurora" type="TextureRect" parent="Mask/Portraits"]
+[node name="Aurora" type="TextureRect" parent="Mask/Portraits" unique_id=883985056]
 visible = false
 layout_mode = 0
 offset_left = -37.0
@@ -110,7 +106,7 @@ mouse_filter = 2
 texture = ExtResource("4_otyri")
 expand_mode = 1
 
-[node name="Zambuko" type="TextureRect" parent="Mask/Portraits"]
+[node name="Zambuko" type="TextureRect" parent="Mask/Portraits" unique_id=1041225112]
 visible = false
 layout_mode = 0
 offset_left = -36.0
@@ -122,7 +118,7 @@ mouse_filter = 2
 texture = ExtResource("4_gyuph")
 expand_mode = 1
 
-[node name="Rosetta" type="TextureRect" parent="Mask/Portraits"]
+[node name="Rosetta" type="TextureRect" parent="Mask/Portraits" unique_id=363351411]
 visible = false
 layout_mode = 0
 offset_left = -23.0
@@ -134,7 +130,7 @@ mouse_filter = 2
 texture = ExtResource("5_oqqd6")
 expand_mode = 1
 
-[node name="Wolfram" type="TextureRect" parent="Mask/Portraits"]
+[node name="Wolfram" type="TextureRect" parent="Mask/Portraits" unique_id=1755948746]
 visible = false
 layout_mode = 0
 offset_left = -5.0
@@ -146,7 +142,8 @@ mouse_filter = 2
 texture = ExtResource("6_4j81l")
 expand_mode = 1
 
-[node name="Random" type="TextureRect" parent="Mask/Portraits"]
+[node name="Random" type="TextureRect" parent="Mask/Portraits" unique_id=172821665]
+layout_mode = 0
 offset_left = -21.0
 offset_top = 70.0003
 offset_right = 92.0
@@ -156,7 +153,7 @@ mouse_filter = 2
 texture = ExtResource("8_6p1hg")
 expand_mode = 1
 
-[node name="Border" type="TextureRect" parent="Mask"]
+[node name="Border" type="TextureRect" parent="Mask" unique_id=852954263]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -171,8 +168,5 @@ mouse_filter = 2
 texture = ExtResource("5_5rxrc")
 expand_mode = 1
 stretch_mode = 4
-
-[node name="CenterPivot" type="Node" parent="Mask"]
-script = ExtResource("10_ciy2j")
 
 [connection signal="pressed" from="Button" to="." method="OnClicked"]

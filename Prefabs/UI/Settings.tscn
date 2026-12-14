@@ -1,11 +1,11 @@
-[gd_scene load_steps=12 format=3 uid="uid://c6uo5do5x0krg"]
+[gd_scene format=3 uid="uid://c6uo5do5x0krg"]
 
 [ext_resource type="Theme" uid="uid://beri00884ypmy" path="res://Themes/MainTheme.tres" id="1_o3wf5"]
 [ext_resource type="Texture2D" uid="uid://der8s6i532n3a" path="res://Textures/CaptainHoers/Background Bit Alternate.png" id="1_qj0if"]
-[ext_resource type="Script" path="res://Scripts/UI/Menu/SettingsMenu.cs" id="2_k5m6e"]
-[ext_resource type="Script" path="res://Scripts/UI/Menu/SettingNode.cs" id="3_jurvs"]
+[ext_resource type="Script" uid="uid://bmi7dvfaju18j" path="res://Scripts/UI/Menu/SettingsMenu.cs" id="2_k5m6e"]
+[ext_resource type="Script" uid="uid://ceywsf5djrpkx" path="res://Scripts/UI/Menu/SettingNode.cs" id="3_jurvs"]
 [ext_resource type="AudioStream" uid="uid://djwkl73sys1xk" path="res://Sfx/Kenney Sfx/Button_Hover.ogg" id="4_udjtp"]
-[ext_resource type="Script" path="res://Scripts/UI/ButtonHoverSfx.cs" id="5_2eg30"]
+[ext_resource type="Script" uid="uid://cxjffgbhg28kn" path="res://Scripts/UI/ButtonHoverSfx.cs" id="5_2eg30"]
 [ext_resource type="Texture2D" uid="uid://coj87xj33rl2r" path="res://Textures/CaptainHoers/Video icons/Ico_X.png" id="7_yuukv"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ycskb"]
@@ -22,7 +22,7 @@ bg_color = Color(0.792157, 0.792157, 0.792157, 1)
 
 [sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_sl41v"]
 
-[node name="Settings" type="Control"]
+[node name="Settings" type="Control" unique_id=1840025530]
 layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
@@ -32,7 +32,7 @@ grow_vertical = 2
 theme = ExtResource("1_o3wf5")
 script = ExtResource("2_k5m6e")
 
-[node name="VBoxContainer" type="VBoxContainer" parent="."]
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=1269825598]
 layout_mode = 0
 offset_left = 89.0
 offset_top = 48.0
@@ -40,12 +40,12 @@ offset_right = 1191.0
 offset_bottom = 672.0
 theme_override_constants/separation = 0
 
-[node name="Header" type="Panel" parent="VBoxContainer"]
+[node name="Header" type="Panel" parent="VBoxContainer" unique_id=167975941]
 custom_minimum_size = Vector2(0, 40)
 layout_mode = 2
 theme_override_styles/panel = SubResource("StyleBoxFlat_ycskb")
 
-[node name="Label" type="Label" parent="VBoxContainer/Header"]
+[node name="Label" type="Label" parent="VBoxContainer/Header" unique_id=724705946]
 layout_mode = 1
 anchors_preset = 9
 anchor_bottom = 1.0
@@ -55,7 +55,7 @@ grow_vertical = 2
 text = "Settings"
 vertical_alignment = 1
 
-[node name="BtnClose" type="Button" parent="VBoxContainer/Header"]
+[node name="BtnClose" type="Button" parent="VBoxContainer/Header" unique_id=651519491]
 layout_mode = 1
 anchors_preset = 11
 anchor_left = 1.0
@@ -67,7 +67,7 @@ grow_vertical = 2
 mouse_default_cursor_shape = 2
 theme_override_styles/normal = SubResource("StyleBoxFlat_ne820")
 
-[node name="TextureRect" type="TextureRect" parent="VBoxContainer/Header/BtnClose"]
+[node name="TextureRect" type="TextureRect" parent="VBoxContainer/Header/BtnClose" unique_id=842241653]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -78,17 +78,17 @@ texture = ExtResource("7_yuukv")
 expand_mode = 1
 stretch_mode = 5
 
-[node name="ButtonHoverSfx" type="AudioStreamPlayer" parent="VBoxContainer/Header/BtnClose"]
+[node name="ButtonHoverSfx" type="AudioStreamPlayer" parent="VBoxContainer/Header/BtnClose" unique_id=605700682]
 stream = ExtResource("4_udjtp")
 bus = &"Sfx"
 script = ExtResource("5_2eg30")
 
-[node name="Content" type="Panel" parent="VBoxContainer"]
+[node name="Content" type="Panel" parent="VBoxContainer" unique_id=734049139]
 layout_mode = 2
 size_flags_vertical = 3
 theme_override_styles/panel = SubResource("StyleBoxFlat_wqiba")
 
-[node name="Background" type="Panel" parent="VBoxContainer/Content"]
+[node name="Background" type="Panel" parent="VBoxContainer/Content" unique_id=743227768]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -100,7 +100,7 @@ offset_bottom = -53.0
 grow_horizontal = 2
 grow_vertical = 2
 
-[node name="SettingsList" type="VBoxContainer" parent="VBoxContainer/Content/Background"]
+[node name="SettingsList" type="VBoxContainer" parent="VBoxContainer/Content/Background" unique_id=1234440053]
 layout_mode = 1
 anchors_preset = 8
 anchor_left = 0.5
@@ -114,7 +114,7 @@ offset_bottom = 233.0
 grow_horizontal = 2
 grow_vertical = 2
 
-[node name="VolumeMain" type="HBoxContainer" parent="VBoxContainer/Content/Background/SettingsList" node_paths=PackedStringArray("slider", "lineEdit", "grabber", "fillContainer", "fillRect")]
+[node name="VolumeMain" type="HBoxContainer" parent="VBoxContainer/Content/Background/SettingsList" unique_id=1535483738 node_paths=PackedStringArray("slider", "lineEdit", "grabber", "fillContainer", "fillRect")]
 layout_mode = 2
 script = ExtResource("3_jurvs")
 slider = NodePath("HSlider")
@@ -126,15 +126,15 @@ normalFillColor = Color(0.215686, 0.27451, 0.4, 1)
 highlightedFillColor = Color(0.196078, 0.392157, 0.568627, 1)
 grabberOffset = Vector2(-15, 0)
 
-[node name="Label" type="Label" parent="VBoxContainer/Content/Background/SettingsList/VolumeMain"]
+[node name="Label" type="Label" parent="VBoxContainer/Content/Background/SettingsList/VolumeMain" unique_id=1069563596]
 layout_mode = 2
 text = "Main Volume"
 
-[node name="Space" type="Control" parent="VBoxContainer/Content/Background/SettingsList/VolumeMain"]
+[node name="Space" type="Control" parent="VBoxContainer/Content/Background/SettingsList/VolumeMain" unique_id=378795061]
 custom_minimum_size = Vector2(10, 0)
 layout_mode = 2
 
-[node name="HSlider" type="HSlider" parent="VBoxContainer/Content/Background/SettingsList/VolumeMain"]
+[node name="HSlider" type="HSlider" parent="VBoxContainer/Content/Background/SettingsList/VolumeMain" unique_id=782247941]
 layout_mode = 2
 size_flags_horizontal = 3
 size_flags_vertical = 4
@@ -142,7 +142,7 @@ mouse_default_cursor_shape = 10
 theme_override_styles/slider = SubResource("StyleBoxEmpty_sl41v")
 value = 50.0
 
-[node name="Background" type="Control" parent="VBoxContainer/Content/Background/SettingsList/VolumeMain/HSlider"]
+[node name="Background" type="Control" parent="VBoxContainer/Content/Background/SettingsList/VolumeMain/HSlider" unique_id=2016209410]
 modulate = Color(0.792157, 0.792157, 0.792157, 1)
 layout_mode = 1
 anchors_preset = 15
@@ -152,7 +152,7 @@ grow_horizontal = 2
 grow_vertical = 2
 mouse_filter = 1
 
-[node name="Left" type="TextureRect" parent="VBoxContainer/Content/Background/SettingsList/VolumeMain/HSlider/Background"]
+[node name="Left" type="TextureRect" parent="VBoxContainer/Content/Background/SettingsList/VolumeMain/HSlider/Background" unique_id=1806808414]
 layout_mode = 1
 anchors_preset = 9
 anchor_bottom = 1.0
@@ -162,7 +162,7 @@ texture = ExtResource("1_qj0if")
 expand_mode = 2
 stretch_mode = 5
 
-[node name="Right" type="TextureRect" parent="VBoxContainer/Content/Background/SettingsList/VolumeMain/HSlider/Background"]
+[node name="Right" type="TextureRect" parent="VBoxContainer/Content/Background/SettingsList/VolumeMain/HSlider/Background" unique_id=1873970598]
 layout_mode = 1
 anchors_preset = 11
 anchor_left = 1.0
@@ -175,7 +175,7 @@ texture = ExtResource("1_qj0if")
 expand_mode = 2
 stretch_mode = 5
 
-[node name="Middle" type="ColorRect" parent="VBoxContainer/Content/Background/SettingsList/VolumeMain/HSlider/Background"]
+[node name="Middle" type="ColorRect" parent="VBoxContainer/Content/Background/SettingsList/VolumeMain/HSlider/Background" unique_id=423264114]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -185,7 +185,7 @@ offset_right = -9.0
 grow_horizontal = 2
 grow_vertical = 2
 
-[node name="Fill" type="Control" parent="VBoxContainer/Content/Background/SettingsList/VolumeMain/HSlider"]
+[node name="Fill" type="Control" parent="VBoxContainer/Content/Background/SettingsList/VolumeMain/HSlider" unique_id=697614947]
 modulate = Color(0.215686, 0.27451, 0.4, 1)
 layout_mode = 1
 anchors_preset = 15
@@ -195,7 +195,7 @@ grow_horizontal = 2
 grow_vertical = 2
 mouse_filter = 1
 
-[node name="LeftFill" type="TextureRect" parent="VBoxContainer/Content/Background/SettingsList/VolumeMain/HSlider/Fill"]
+[node name="LeftFill" type="TextureRect" parent="VBoxContainer/Content/Background/SettingsList/VolumeMain/HSlider/Fill" unique_id=313500332]
 layout_mode = 1
 anchors_preset = 9
 anchor_bottom = 1.0
@@ -205,7 +205,7 @@ texture = ExtResource("1_qj0if")
 expand_mode = 2
 stretch_mode = 5
 
-[node name="MainFill" type="ColorRect" parent="VBoxContainer/Content/Background/SettingsList/VolumeMain/HSlider/Fill"]
+[node name="MainFill" type="ColorRect" parent="VBoxContainer/Content/Background/SettingsList/VolumeMain/HSlider/Fill" unique_id=1439441975]
 layout_mode = 1
 anchors_preset = 9
 anchor_bottom = 1.0
@@ -214,7 +214,7 @@ offset_right = 82.0
 grow_vertical = 2
 mouse_filter = 1
 
-[node name="Grabber" type="TextureRect" parent="VBoxContainer/Content/Background/SettingsList/VolumeMain/HSlider"]
+[node name="Grabber" type="TextureRect" parent="VBoxContainer/Content/Background/SettingsList/VolumeMain/HSlider" unique_id=1151788072]
 layout_mode = 1
 anchors_preset = 8
 anchor_left = 0.5
@@ -231,25 +231,25 @@ texture = ExtResource("1_qj0if")
 expand_mode = 1
 stretch_mode = 5
 
-[node name="ButtonHoverSfx" type="AudioStreamPlayer" parent="VBoxContainer/Content/Background/SettingsList/VolumeMain/HSlider"]
+[node name="ButtonHoverSfx" type="AudioStreamPlayer" parent="VBoxContainer/Content/Background/SettingsList/VolumeMain/HSlider" unique_id=2086214908]
 stream = ExtResource("4_udjtp")
 bus = &"Sfx"
 script = ExtResource("5_2eg30")
 
-[node name="Space2" type="Control" parent="VBoxContainer/Content/Background/SettingsList/VolumeMain"]
+[node name="Space2" type="Control" parent="VBoxContainer/Content/Background/SettingsList/VolumeMain" unique_id=2024037585]
 custom_minimum_size = Vector2(25, 0)
 layout_mode = 2
 
-[node name="LineEdit" type="LineEdit" parent="VBoxContainer/Content/Background/SettingsList/VolumeMain"]
+[node name="LineEdit" type="LineEdit" parent="VBoxContainer/Content/Background/SettingsList/VolumeMain" unique_id=89893877]
 layout_mode = 2
 text = "50"
 alignment = 1
 context_menu_enabled = false
-virtual_keyboard_type = 2
 middle_mouse_paste_enabled = false
 drag_and_drop_selection_enabled = false
+virtual_keyboard_type = 2
 
-[node name="VolumeMain2" type="HBoxContainer" parent="VBoxContainer/Content/Background/SettingsList" node_paths=PackedStringArray("slider", "lineEdit", "grabber", "fillContainer", "fillRect")]
+[node name="VolumeMain2" type="HBoxContainer" parent="VBoxContainer/Content/Background/SettingsList" unique_id=2056687549 node_paths=PackedStringArray("slider", "lineEdit", "grabber", "fillContainer", "fillRect")]
 layout_mode = 2
 script = ExtResource("3_jurvs")
 volumeType = 1
@@ -262,15 +262,15 @@ normalFillColor = Color(0.215686, 0.27451, 0.4, 1)
 highlightedFillColor = Color(0.196078, 0.392157, 0.568627, 1)
 grabberOffset = Vector2(-15, 0)
 
-[node name="Label" type="Label" parent="VBoxContainer/Content/Background/SettingsList/VolumeMain2"]
+[node name="Label" type="Label" parent="VBoxContainer/Content/Background/SettingsList/VolumeMain2" unique_id=1869052974]
 layout_mode = 2
 text = "Music Volume"
 
-[node name="Space" type="Control" parent="VBoxContainer/Content/Background/SettingsList/VolumeMain2"]
+[node name="Space" type="Control" parent="VBoxContainer/Content/Background/SettingsList/VolumeMain2" unique_id=1046653058]
 custom_minimum_size = Vector2(10, 0)
 layout_mode = 2
 
-[node name="HSlider" type="HSlider" parent="VBoxContainer/Content/Background/SettingsList/VolumeMain2"]
+[node name="HSlider" type="HSlider" parent="VBoxContainer/Content/Background/SettingsList/VolumeMain2" unique_id=1797307188]
 layout_mode = 2
 size_flags_horizontal = 3
 size_flags_vertical = 4
@@ -278,7 +278,7 @@ mouse_default_cursor_shape = 10
 theme_override_styles/slider = SubResource("StyleBoxEmpty_sl41v")
 value = 50.0
 
-[node name="Background" type="Control" parent="VBoxContainer/Content/Background/SettingsList/VolumeMain2/HSlider"]
+[node name="Background" type="Control" parent="VBoxContainer/Content/Background/SettingsList/VolumeMain2/HSlider" unique_id=1155068575]
 modulate = Color(0.792157, 0.792157, 0.792157, 1)
 layout_mode = 1
 anchors_preset = 15
@@ -288,7 +288,7 @@ grow_horizontal = 2
 grow_vertical = 2
 mouse_filter = 1
 
-[node name="Left" type="TextureRect" parent="VBoxContainer/Content/Background/SettingsList/VolumeMain2/HSlider/Background"]
+[node name="Left" type="TextureRect" parent="VBoxContainer/Content/Background/SettingsList/VolumeMain2/HSlider/Background" unique_id=157149239]
 layout_mode = 1
 anchors_preset = 9
 anchor_bottom = 1.0
@@ -298,7 +298,7 @@ texture = ExtResource("1_qj0if")
 expand_mode = 2
 stretch_mode = 5
 
-[node name="Right" type="TextureRect" parent="VBoxContainer/Content/Background/SettingsList/VolumeMain2/HSlider/Background"]
+[node name="Right" type="TextureRect" parent="VBoxContainer/Content/Background/SettingsList/VolumeMain2/HSlider/Background" unique_id=1233683950]
 layout_mode = 1
 anchors_preset = 11
 anchor_left = 1.0
@@ -311,7 +311,7 @@ texture = ExtResource("1_qj0if")
 expand_mode = 2
 stretch_mode = 5
 
-[node name="Middle" type="ColorRect" parent="VBoxContainer/Content/Background/SettingsList/VolumeMain2/HSlider/Background"]
+[node name="Middle" type="ColorRect" parent="VBoxContainer/Content/Background/SettingsList/VolumeMain2/HSlider/Background" unique_id=1491140567]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -321,7 +321,7 @@ offset_right = -9.0
 grow_horizontal = 2
 grow_vertical = 2
 
-[node name="Fill" type="Control" parent="VBoxContainer/Content/Background/SettingsList/VolumeMain2/HSlider"]
+[node name="Fill" type="Control" parent="VBoxContainer/Content/Background/SettingsList/VolumeMain2/HSlider" unique_id=903432417]
 modulate = Color(0.215686, 0.27451, 0.4, 1)
 layout_mode = 1
 anchors_preset = 15
@@ -331,7 +331,7 @@ grow_horizontal = 2
 grow_vertical = 2
 mouse_filter = 1
 
-[node name="LeftFill" type="TextureRect" parent="VBoxContainer/Content/Background/SettingsList/VolumeMain2/HSlider/Fill"]
+[node name="LeftFill" type="TextureRect" parent="VBoxContainer/Content/Background/SettingsList/VolumeMain2/HSlider/Fill" unique_id=1247848033]
 layout_mode = 1
 anchors_preset = 9
 anchor_bottom = 1.0
@@ -341,7 +341,7 @@ texture = ExtResource("1_qj0if")
 expand_mode = 2
 stretch_mode = 5
 
-[node name="MainFill" type="ColorRect" parent="VBoxContainer/Content/Background/SettingsList/VolumeMain2/HSlider/Fill"]
+[node name="MainFill" type="ColorRect" parent="VBoxContainer/Content/Background/SettingsList/VolumeMain2/HSlider/Fill" unique_id=1799096091]
 layout_mode = 1
 anchors_preset = 9
 anchor_bottom = 1.0
@@ -350,7 +350,7 @@ offset_right = 82.0
 grow_vertical = 2
 mouse_filter = 1
 
-[node name="Grabber" type="TextureRect" parent="VBoxContainer/Content/Background/SettingsList/VolumeMain2/HSlider"]
+[node name="Grabber" type="TextureRect" parent="VBoxContainer/Content/Background/SettingsList/VolumeMain2/HSlider" unique_id=1425573299]
 layout_mode = 1
 anchors_preset = 8
 anchor_left = 0.5
@@ -367,25 +367,25 @@ texture = ExtResource("1_qj0if")
 expand_mode = 1
 stretch_mode = 5
 
-[node name="ButtonHoverSfx" type="AudioStreamPlayer" parent="VBoxContainer/Content/Background/SettingsList/VolumeMain2/HSlider"]
+[node name="ButtonHoverSfx" type="AudioStreamPlayer" parent="VBoxContainer/Content/Background/SettingsList/VolumeMain2/HSlider" unique_id=920365954]
 stream = ExtResource("4_udjtp")
 bus = &"Sfx"
 script = ExtResource("5_2eg30")
 
-[node name="Space2" type="Control" parent="VBoxContainer/Content/Background/SettingsList/VolumeMain2"]
+[node name="Space2" type="Control" parent="VBoxContainer/Content/Background/SettingsList/VolumeMain2" unique_id=1148414681]
 custom_minimum_size = Vector2(25, 0)
 layout_mode = 2
 
-[node name="LineEdit" type="LineEdit" parent="VBoxContainer/Content/Background/SettingsList/VolumeMain2"]
+[node name="LineEdit" type="LineEdit" parent="VBoxContainer/Content/Background/SettingsList/VolumeMain2" unique_id=1158293020]
 layout_mode = 2
 text = "50"
 alignment = 1
 context_menu_enabled = false
-virtual_keyboard_type = 2
 middle_mouse_paste_enabled = false
 drag_and_drop_selection_enabled = false
+virtual_keyboard_type = 2
 
-[node name="VolumeMain3" type="HBoxContainer" parent="VBoxContainer/Content/Background/SettingsList" node_paths=PackedStringArray("slider", "lineEdit", "grabber", "fillContainer", "fillRect")]
+[node name="VolumeMain3" type="HBoxContainer" parent="VBoxContainer/Content/Background/SettingsList" unique_id=669381709 node_paths=PackedStringArray("slider", "lineEdit", "grabber", "fillContainer", "fillRect")]
 layout_mode = 2
 script = ExtResource("3_jurvs")
 volumeType = 2
@@ -398,15 +398,15 @@ normalFillColor = Color(0.215686, 0.27451, 0.4, 1)
 highlightedFillColor = Color(0.196078, 0.392157, 0.568627, 1)
 grabberOffset = Vector2(-15, 0)
 
-[node name="Label" type="Label" parent="VBoxContainer/Content/Background/SettingsList/VolumeMain3"]
+[node name="Label" type="Label" parent="VBoxContainer/Content/Background/SettingsList/VolumeMain3" unique_id=1736089003]
 layout_mode = 2
 text = "Sfx Volume"
 
-[node name="Space" type="Control" parent="VBoxContainer/Content/Background/SettingsList/VolumeMain3"]
+[node name="Space" type="Control" parent="VBoxContainer/Content/Background/SettingsList/VolumeMain3" unique_id=617422038]
 custom_minimum_size = Vector2(10, 0)
 layout_mode = 2
 
-[node name="HSlider" type="HSlider" parent="VBoxContainer/Content/Background/SettingsList/VolumeMain3"]
+[node name="HSlider" type="HSlider" parent="VBoxContainer/Content/Background/SettingsList/VolumeMain3" unique_id=24295849]
 layout_mode = 2
 size_flags_horizontal = 3
 size_flags_vertical = 4
@@ -414,7 +414,7 @@ mouse_default_cursor_shape = 10
 theme_override_styles/slider = SubResource("StyleBoxEmpty_sl41v")
 value = 50.0
 
-[node name="Background" type="Control" parent="VBoxContainer/Content/Background/SettingsList/VolumeMain3/HSlider"]
+[node name="Background" type="Control" parent="VBoxContainer/Content/Background/SettingsList/VolumeMain3/HSlider" unique_id=917634752]
 modulate = Color(0.792157, 0.792157, 0.792157, 1)
 layout_mode = 1
 anchors_preset = 15
@@ -424,7 +424,7 @@ grow_horizontal = 2
 grow_vertical = 2
 mouse_filter = 1
 
-[node name="Left" type="TextureRect" parent="VBoxContainer/Content/Background/SettingsList/VolumeMain3/HSlider/Background"]
+[node name="Left" type="TextureRect" parent="VBoxContainer/Content/Background/SettingsList/VolumeMain3/HSlider/Background" unique_id=1059236497]
 layout_mode = 1
 anchors_preset = 9
 anchor_bottom = 1.0
@@ -434,7 +434,7 @@ texture = ExtResource("1_qj0if")
 expand_mode = 2
 stretch_mode = 5
 
-[node name="Right" type="TextureRect" parent="VBoxContainer/Content/Background/SettingsList/VolumeMain3/HSlider/Background"]
+[node name="Right" type="TextureRect" parent="VBoxContainer/Content/Background/SettingsList/VolumeMain3/HSlider/Background" unique_id=1225891653]
 layout_mode = 1
 anchors_preset = 11
 anchor_left = 1.0
@@ -447,7 +447,7 @@ texture = ExtResource("1_qj0if")
 expand_mode = 2
 stretch_mode = 5
 
-[node name="Middle" type="ColorRect" parent="VBoxContainer/Content/Background/SettingsList/VolumeMain3/HSlider/Background"]
+[node name="Middle" type="ColorRect" parent="VBoxContainer/Content/Background/SettingsList/VolumeMain3/HSlider/Background" unique_id=724869835]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -457,7 +457,7 @@ offset_right = -9.0
 grow_horizontal = 2
 grow_vertical = 2
 
-[node name="Fill" type="Control" parent="VBoxContainer/Content/Background/SettingsList/VolumeMain3/HSlider"]
+[node name="Fill" type="Control" parent="VBoxContainer/Content/Background/SettingsList/VolumeMain3/HSlider" unique_id=1646668824]
 modulate = Color(0.215686, 0.27451, 0.4, 1)
 layout_mode = 1
 anchors_preset = 15
@@ -467,7 +467,7 @@ grow_horizontal = 2
 grow_vertical = 2
 mouse_filter = 1
 
-[node name="LeftFill" type="TextureRect" parent="VBoxContainer/Content/Background/SettingsList/VolumeMain3/HSlider/Fill"]
+[node name="LeftFill" type="TextureRect" parent="VBoxContainer/Content/Background/SettingsList/VolumeMain3/HSlider/Fill" unique_id=2079845652]
 layout_mode = 1
 anchors_preset = 9
 anchor_bottom = 1.0
@@ -477,7 +477,7 @@ texture = ExtResource("1_qj0if")
 expand_mode = 2
 stretch_mode = 5
 
-[node name="MainFill" type="ColorRect" parent="VBoxContainer/Content/Background/SettingsList/VolumeMain3/HSlider/Fill"]
+[node name="MainFill" type="ColorRect" parent="VBoxContainer/Content/Background/SettingsList/VolumeMain3/HSlider/Fill" unique_id=1679049940]
 layout_mode = 1
 anchors_preset = 9
 anchor_bottom = 1.0
@@ -486,7 +486,7 @@ offset_right = 82.0
 grow_vertical = 2
 mouse_filter = 1
 
-[node name="Grabber" type="TextureRect" parent="VBoxContainer/Content/Background/SettingsList/VolumeMain3/HSlider"]
+[node name="Grabber" type="TextureRect" parent="VBoxContainer/Content/Background/SettingsList/VolumeMain3/HSlider" unique_id=1802974967]
 layout_mode = 1
 anchors_preset = 8
 anchor_left = 0.5
@@ -503,23 +503,23 @@ texture = ExtResource("1_qj0if")
 expand_mode = 1
 stretch_mode = 5
 
-[node name="ButtonHoverSfx" type="AudioStreamPlayer" parent="VBoxContainer/Content/Background/SettingsList/VolumeMain3/HSlider"]
+[node name="ButtonHoverSfx" type="AudioStreamPlayer" parent="VBoxContainer/Content/Background/SettingsList/VolumeMain3/HSlider" unique_id=1378551835]
 stream = ExtResource("4_udjtp")
 bus = &"Sfx"
 script = ExtResource("5_2eg30")
 
-[node name="Space2" type="Control" parent="VBoxContainer/Content/Background/SettingsList/VolumeMain3"]
+[node name="Space2" type="Control" parent="VBoxContainer/Content/Background/SettingsList/VolumeMain3" unique_id=1058822636]
 custom_minimum_size = Vector2(25, 0)
 layout_mode = 2
 
-[node name="LineEdit" type="LineEdit" parent="VBoxContainer/Content/Background/SettingsList/VolumeMain3"]
+[node name="LineEdit" type="LineEdit" parent="VBoxContainer/Content/Background/SettingsList/VolumeMain3" unique_id=633236772]
 layout_mode = 2
 text = "50"
 alignment = 1
 context_menu_enabled = false
-virtual_keyboard_type = 2
 middle_mouse_paste_enabled = false
 drag_and_drop_selection_enabled = false
+virtual_keyboard_type = 2
 
 [connection signal="pressed" from="VBoxContainer/Header/BtnClose" to="." method="Back"]
 [connection signal="mouse_entered" from="VBoxContainer/Content/Background/SettingsList/VolumeMain/HSlider" to="VBoxContainer/Content/Background/SettingsList/VolumeMain" method="OnMouseEntered"]

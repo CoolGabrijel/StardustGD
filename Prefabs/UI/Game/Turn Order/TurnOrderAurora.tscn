@@ -1,4 +1,4 @@
-[gd_scene load_steps=6 format=3 uid="uid://xn7o38n86ann"]
+[gd_scene format=3 uid="uid://xn7o38n86ann"]
 
 [ext_resource type="Shader" uid="uid://cac7re2oe0rws" path="res://Shaders/TurnOrderPawnShader.tres" id="1_j3n0h"]
 [ext_resource type="Texture2D" uid="uid://cpk05b2mm7bje" path="res://Textures/CaptainHoers/Horse cards/Aurora.png" id="2_8t7nd"]
@@ -14,15 +14,15 @@ shader_parameter/Flip = false
 font = ExtResource("3_e7rc0")
 font_size = 13
 
-[node name="Aurora" type="Control"]
-clip_contents = true
+[node name="Aurora" type="Control" unique_id=1062414190]
 custom_minimum_size = Vector2(0, 30)
+clip_contents = true
 layout_mode = 3
 anchors_preset = 0
 offset_right = 130.0
 offset_bottom = 30.0
 
-[node name="BG2" type="ColorRect" parent="."]
+[node name="BG2" type="ColorRect" parent="." unique_id=216472147]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -31,7 +31,7 @@ grow_horizontal = 2
 grow_vertical = 2
 color = Color(0, 0, 0, 0.196078)
 
-[node name="Portrait2" type="TextureRect" parent="."]
+[node name="Portrait2" type="TextureRect" parent="." unique_id=1860870151]
 material = SubResource("ShaderMaterial_213xc")
 layout_mode = 1
 anchors_preset = 15
@@ -42,7 +42,7 @@ grow_vertical = 2
 texture = ExtResource("2_8t7nd")
 expand_mode = 4
 
-[node name="Label" type="Label" parent="."]
+[node name="Label" type="Label" parent="." unique_id=1640801519]
 layout_mode = 1
 anchors_preset = 6
 anchor_left = 1.0

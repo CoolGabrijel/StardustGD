@@ -1,46 +1,44 @@
-[gd_scene load_steps=64 format=3 uid="uid://5a5l3k857768"]
+[gd_scene format=3 uid="uid://5a5l3k857768"]
 
 [ext_resource type="Material" uid="uid://rexexdtaml2k" path="res://Materials/SpaceStarsMat.tres" id="1_7dcey"]
 [ext_resource type="Theme" uid="uid://beri00884ypmy" path="res://Themes/MainTheme.tres" id="1_lhprw"]
 [ext_resource type="Texture2D" uid="uid://ck7ktofpuetwx" path="res://Textures/CaptainHoers/BoxCoverNoSubtitle.png" id="1_oa4bt"]
 [ext_resource type="FontFile" uid="uid://jb1ewcqnawpf" path="res://Fonts/planetncompact.ttf" id="2_3emmv"]
-[ext_resource type="Script" path="res://Scripts/UI/Menu/MainMenuScreen.cs" id="2_08cdx"]
+[ext_resource type="Script" uid="uid://bbsvtgokb2xl5" path="res://Scripts/UI/Menu/MainMenuScreen.cs" id="2_08cdx"]
 [ext_resource type="Texture2D" uid="uid://dl06m7xjhkwqh" path="res://Textures/Other/Sci fi UI Element with Border.png" id="4_vuvsy"]
 [ext_resource type="PackedScene" uid="uid://cwnns2jklwavn" path="res://Prefabs/UI/Menu/Lobby/PlayerSlot.tscn" id="5_m4o33"]
 [ext_resource type="Texture2D" uid="uid://cj2uv7qqst7ee" path="res://Textures/Other/SmoothDrawer.png" id="6_03cc2"]
 [ext_resource type="PackedScene" uid="uid://7ky63yvh43nu" path="res://Prefabs/UI/Menu/Lobby/LobbySelectableChar.tscn" id="6_56qg5"]
-[ext_resource type="Script" path="res://Scripts/UI/Menu/LobbyScreen.cs" id="6_xtkv1"]
+[ext_resource type="Script" uid="uid://dtlser2cif7pm" path="res://Scripts/UI/Menu/LobbyScreen.cs" id="6_xtkv1"]
 [ext_resource type="Texture2D" uid="uid://llrsidiajdsu" path="res://Textures/Other/RoundedTriangle.png" id="7_af3c0"]
 [ext_resource type="Texture2D" uid="uid://der8s6i532n3a" path="res://Textures/CaptainHoers/Background Bit Alternate.png" id="7_corte"]
-[ext_resource type="Script" path="res://Scripts/UI/AdvancedPivot.cs" id="7_mpixp"]
-[ext_resource type="Script" path="res://Scripts/UI/Menu/MainMenuButton.cs" id="8_glfwl"]
+[ext_resource type="Script" uid="uid://bxasb0p5jx76e" path="res://Scripts/UI/Menu/MainMenuButton.cs" id="8_glfwl"]
 [ext_resource type="AudioStream" uid="uid://djwkl73sys1xk" path="res://Sfx/Kenney Sfx/Button_Hover.ogg" id="9_moa28"]
-[ext_resource type="Script" path="res://Scripts/UI/CenterPivot.cs" id="9_r72vk"]
 [ext_resource type="Texture2D" uid="uid://tpwbkgjvq3q1" path="res://Textures/CaptainHoers/Silica_Logo_Mono.png" id="10_2681s"]
-[ext_resource type="Script" path="res://Scripts/UI/ButtonHoverSfx.cs" id="10_tvdmg"]
-[ext_resource type="Script" path="res://Scripts/MusicController.cs" id="14_n5bsh"]
+[ext_resource type="Script" uid="uid://cxjffgbhg28kn" path="res://Scripts/UI/ButtonHoverSfx.cs" id="10_tvdmg"]
+[ext_resource type="Script" uid="uid://b6in4cyk53y0t" path="res://Scripts/MusicController.cs" id="14_n5bsh"]
 [ext_resource type="AudioStream" uid="uid://b1hsomfqc00pe" path="res://Sfx/Music/SDG - Main Menu - Intro.ogg" id="15_n2lqf"]
 [ext_resource type="AudioStream" uid="uid://bh2nv2euevdgj" path="res://Sfx/Music/SDG - Main Menu - Lobby.ogg" id="16_g5wr7"]
 [ext_resource type="AudioStream" uid="uid://c7fffyka4qmcl" path="res://Sfx/Music/SDG - Main Menu - Ready.ogg" id="17_2wdfa"]
-[ext_resource type="Script" path="res://Scripts/UI/Menu/OnlineMenu.cs" id="19_inaxo"]
+[ext_resource type="Script" uid="uid://lrjhdyletyxs" path="res://Scripts/UI/Menu/OnlineMenu.cs" id="19_inaxo"]
 [ext_resource type="PackedScene" uid="uid://c6uo5do5x0krg" path="res://Prefabs/UI/Settings.tscn" id="19_njj2a"]
 [ext_resource type="Texture2D" uid="uid://coj87xj33rl2r" path="res://Textures/CaptainHoers/Video icons/Ico_X.png" id="19_v2qg2"]
 [ext_resource type="Texture2D" uid="uid://jnptibdxkwur" path="res://Textures/CaptainHoers/Video icons/Plus.png" id="21_almb4"]
-[ext_resource type="Script" path="res://Scripts/UI/Menu/CreditsScreen.cs" id="23_ldmjq"]
+[ext_resource type="Script" uid="uid://cifpxdgsv2jdn" path="res://Scripts/UI/Menu/CreditsScreen.cs" id="23_ldmjq"]
 [ext_resource type="Texture2D" uid="uid://dxu40ph7xwsrt" path="res://Textures/CaptainHoers/StardustBoardGame.jpg" id="24_csrjl"]
-[ext_resource type="Script" path="res://Scripts/UI/ButtonHoverEnlarge.cs" id="25_h4vnb"]
+[ext_resource type="Script" uid="uid://b4fs3xlk30c0g" path="res://Scripts/UI/ButtonHoverEnlarge.cs" id="25_h4vnb"]
 [ext_resource type="Texture2D" uid="uid://rssqcehrfaqu" path="res://Textures/Credits/Gote.png" id="26_5k4dl"]
 [ext_resource type="Texture2D" uid="uid://buytnsenunlrq" path="res://Textures/Excavator2.png" id="26_300ma"]
 [ext_resource type="Texture2D" uid="uid://dckmruoqjbngf" path="res://Textures/Credits/LogoTumblr.png" id="27_dhe8n"]
 [ext_resource type="Texture2D" uid="uid://c64angk41hwbs" path="res://Textures/Credits/LogoYT.png" id="28_as5ni"]
 [ext_resource type="Texture2D" uid="uid://cfa5i1dupd6fv" path="res://Textures/Credits/Gab.png" id="28_r0vc8"]
-[ext_resource type="Script" path="res://Scripts/UI/Menu/CreditElement.cs" id="31_rhxm5"]
+[ext_resource type="Script" uid="uid://cmijb6o5jj64a" path="res://Scripts/UI/Menu/CreditElement.cs" id="31_rhxm5"]
 [ext_resource type="Texture2D" uid="uid://6kd4jko85hsl" path="res://Textures/Credits/LogoGit.png" id="31_themw"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_3f1bu"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_2mqfu"]
 bg_color = Color(0.827451, 0.827451, 0.827451, 1)
-
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_3f1bu"]
 
 [sub_resource type="LabelSettings" id="LabelSettings_ok7yy"]
 font = ExtResource("2_3emmv")
@@ -90,15 +88,13 @@ gradient = SubResource("Gradient_gnrup")
 fill = 1
 fill_from = Vector2(0.5, 0.5)
 
-[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_6je8b"]
-
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_fj6u3"]
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_bj227"]
 bg_color = Color(0.61, 0.427, 0, 0)
 border_width_left = 2
 border_width_top = 2
 border_width_right = 2
 border_width_bottom = 2
-border_color = Color(0.61, 0.427, 0, 0.647059)
+border_color = Color(0.34, 0.238, 0, 1)
 corner_radius_top_left = 4
 corner_radius_top_right = 4
 corner_radius_bottom_right = 4
@@ -116,27 +112,27 @@ corner_radius_top_right = 4
 corner_radius_bottom_right = 4
 corner_radius_bottom_left = 4
 
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_bj227"]
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_fj6u3"]
 bg_color = Color(0.61, 0.427, 0, 0)
 border_width_left = 2
 border_width_top = 2
 border_width_right = 2
 border_width_bottom = 2
-border_color = Color(0.34, 0.238, 0, 1)
+border_color = Color(0.61, 0.427, 0, 0.647059)
 corner_radius_top_left = 4
 corner_radius_top_right = 4
 corner_radius_bottom_right = 4
 corner_radius_bottom_left = 4
 
-[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_7gwlm"]
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_6je8b"]
 
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_0snk2"]
-bg_color = Color(0.86, 0.602, 0, 0.647059)
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_gh10y"]
+bg_color = Color(0.61, 0.427, 0, 0.647059)
 border_width_left = 2
 border_width_top = 2
 border_width_right = 2
 border_width_bottom = 2
-border_color = Color(0.341176, 0.239216, 0, 1)
+border_color = Color(0.34, 0.238, 0, 1)
 corner_radius_top_left = 4
 corner_radius_top_right = 4
 corner_radius_bottom_right = 4
@@ -154,17 +150,19 @@ corner_radius_top_right = 4
 corner_radius_bottom_right = 4
 corner_radius_bottom_left = 4
 
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_gh10y"]
-bg_color = Color(0.61, 0.427, 0, 0.647059)
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_0snk2"]
+bg_color = Color(0.86, 0.602, 0, 0.647059)
 border_width_left = 2
 border_width_top = 2
 border_width_right = 2
 border_width_bottom = 2
-border_color = Color(0.34, 0.238, 0, 1)
+border_color = Color(0.341176, 0.239216, 0, 1)
 corner_radius_top_left = 4
 corner_radius_top_right = 4
 corner_radius_bottom_right = 4
 corner_radius_bottom_left = 4
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_7gwlm"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_jibt7"]
 bg_color = Color(0.215686, 0.27451, 0.4, 1)
@@ -180,19 +178,19 @@ bg_color = Color(0.792157, 0.792157, 0.792157, 1)
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_uw6c2"]
 
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_v0s0a"]
+texture = ExtResource("7_corte")
+
 [sub_resource type="StyleBoxTexture" id="StyleBoxTexture_asgbo"]
 texture = ExtResource("7_corte")
 modulate_color = Color(0.892254, 0.913484, 0.911381, 1)
-
-[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_v0s0a"]
-texture = ExtResource("7_corte")
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_olvp6"]
 bg_color = Color(0.521141, 0.521141, 0.52114, 1)
 corner_radius_bottom_right = 128
 corner_radius_bottom_left = 128
 
-[node name="MainMenu" type="Control" node_paths=PackedStringArray("LobbyScreen", "SettingsMenu", "OnlineMenu", "CreditsScreen", "MenuButtons", "BoxCover")]
+[node name="MainMenu" type="Control" unique_id=831102860 node_paths=PackedStringArray("LobbyScreen", "SettingsMenu", "OnlineMenu", "CreditsScreen", "MenuButtons", "BoxCover")]
 layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
@@ -208,7 +206,7 @@ CreditsScreen = NodePath("Credits")
 MenuButtons = NodePath("MenuButtons3")
 BoxCover = NodePath("BoxCover")
 
-[node name="BG" type="ColorRect" parent="."]
+[node name="BG" type="ColorRect" parent="." unique_id=1340265822]
 material = ExtResource("1_7dcey")
 layout_mode = 1
 anchors_preset = 15
@@ -218,7 +216,7 @@ grow_horizontal = 2
 grow_vertical = 2
 color = Color(0.0117647, 0, 0.0901961, 1)
 
-[node name="BoxCover" type="TextureRect" parent="."]
+[node name="BoxCover" type="TextureRect" parent="." unique_id=902237078]
 layout_mode = 1
 anchors_preset = -1
 anchor_left = 0.5
@@ -232,7 +230,7 @@ texture = ExtResource("1_oa4bt")
 expand_mode = 5
 stretch_mode = 4
 
-[node name="MenuButtons" type="VBoxContainer" parent="."]
+[node name="MenuButtons" type="VBoxContainer" parent="." unique_id=1152403911]
 visible = false
 layout_mode = 1
 anchors_preset = 4
@@ -245,57 +243,57 @@ offset_bottom = 60.0
 grow_vertical = 2
 alignment = 1
 
-[node name="Button" type="Button" parent="MenuButtons"]
+[node name="Button" type="Button" parent="MenuButtons" unique_id=428076026]
 layout_mode = 2
 size_flags_vertical = 3
-theme_override_colors/font_hover_color = Color(0, 0, 0, 1)
 theme_override_colors/font_color = Color(0.2, 0.2, 0.2, 1)
+theme_override_colors/font_hover_color = Color(0, 0, 0, 1)
 theme_override_fonts/font = ExtResource("2_3emmv")
-theme_override_styles/hover = SubResource("StyleBoxFlat_2mqfu")
 theme_override_styles/normal = SubResource("StyleBoxFlat_3f1bu")
+theme_override_styles/hover = SubResource("StyleBoxFlat_2mqfu")
 text = "Singleplayer"
 
-[node name="Button2" type="Button" parent="MenuButtons"]
+[node name="Button2" type="Button" parent="MenuButtons" unique_id=1345615543]
 layout_mode = 2
 size_flags_vertical = 3
-theme_override_colors/font_hover_color = Color(0, 0, 0, 1)
 theme_override_colors/font_color = Color(0.2, 0.2, 0.2, 1)
+theme_override_colors/font_hover_color = Color(0, 0, 0, 1)
 theme_override_fonts/font = ExtResource("2_3emmv")
-theme_override_styles/hover = SubResource("StyleBoxFlat_2mqfu")
 theme_override_styles/normal = SubResource("StyleBoxFlat_3f1bu")
+theme_override_styles/hover = SubResource("StyleBoxFlat_2mqfu")
 text = "Multiplayer"
 
-[node name="Button3" type="Button" parent="MenuButtons"]
+[node name="Button3" type="Button" parent="MenuButtons" unique_id=1053126203]
 layout_mode = 2
 size_flags_vertical = 3
-theme_override_colors/font_hover_color = Color(0, 0, 0, 1)
 theme_override_colors/font_color = Color(0.2, 0.2, 0.2, 1)
+theme_override_colors/font_hover_color = Color(0, 0, 0, 1)
 theme_override_fonts/font = ExtResource("2_3emmv")
-theme_override_styles/hover = SubResource("StyleBoxFlat_2mqfu")
 theme_override_styles/normal = SubResource("StyleBoxFlat_3f1bu")
+theme_override_styles/hover = SubResource("StyleBoxFlat_2mqfu")
 text = "Settings"
 
-[node name="Button4" type="Button" parent="MenuButtons"]
+[node name="Button4" type="Button" parent="MenuButtons" unique_id=1929367169]
 layout_mode = 2
 size_flags_vertical = 3
-theme_override_colors/font_hover_color = Color(0, 0, 0, 1)
 theme_override_colors/font_color = Color(0.2, 0.2, 0.2, 1)
+theme_override_colors/font_hover_color = Color(0, 0, 0, 1)
 theme_override_fonts/font = ExtResource("2_3emmv")
-theme_override_styles/hover = SubResource("StyleBoxFlat_2mqfu")
 theme_override_styles/normal = SubResource("StyleBoxFlat_3f1bu")
+theme_override_styles/hover = SubResource("StyleBoxFlat_2mqfu")
 text = "Credits"
 
-[node name="Button5" type="Button" parent="MenuButtons"]
+[node name="Button5" type="Button" parent="MenuButtons" unique_id=1761729466]
 layout_mode = 2
 size_flags_vertical = 3
-theme_override_colors/font_hover_color = Color(0, 0, 0, 1)
 theme_override_colors/font_color = Color(0.2, 0.2, 0.2, 1)
+theme_override_colors/font_hover_color = Color(0, 0, 0, 1)
 theme_override_fonts/font = ExtResource("2_3emmv")
-theme_override_styles/hover = SubResource("StyleBoxFlat_2mqfu")
 theme_override_styles/normal = SubResource("StyleBoxFlat_3f1bu")
+theme_override_styles/hover = SubResource("StyleBoxFlat_2mqfu")
 text = "Exit"
 
-[node name="MenuButtons2" type="VBoxContainer" parent="."]
+[node name="MenuButtons2" type="VBoxContainer" parent="." unique_id=159646971]
 visible = false
 layout_mode = 1
 anchors_preset = 4
@@ -308,12 +306,12 @@ offset_bottom = 183.0
 grow_vertical = 2
 alignment = 1
 
-[node name="Button" type="Button" parent="MenuButtons2"]
+[node name="Button" type="Button" parent="MenuButtons2" unique_id=1844579301]
 custom_minimum_size = Vector2(0, 50)
 layout_mode = 2
 flat = true
 
-[node name="NinePatchRect" type="NinePatchRect" parent="MenuButtons2/Button"]
+[node name="NinePatchRect" type="NinePatchRect" parent="MenuButtons2/Button" unique_id=523136169]
 self_modulate = Color(0.792157, 0.792157, 0.792157, 1)
 layout_mode = 1
 anchors_preset = 15
@@ -326,7 +324,7 @@ region_rect = Rect2(0, 0, 120, 120)
 patch_margin_left = 37
 patch_margin_right = 37
 
-[node name="TextureRect" type="TextureRect" parent="MenuButtons2/Button"]
+[node name="TextureRect" type="TextureRect" parent="MenuButtons2/Button" unique_id=740523908]
 visible = false
 layout_mode = 1
 anchors_preset = 15
@@ -337,7 +335,7 @@ grow_vertical = 2
 texture = ExtResource("4_vuvsy")
 expand_mode = 1
 
-[node name="Label" type="Label" parent="MenuButtons2/Button"]
+[node name="Label" type="Label" parent="MenuButtons2/Button" unique_id=687305948]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -349,12 +347,12 @@ label_settings = SubResource("LabelSettings_ok7yy")
 horizontal_alignment = 1
 vertical_alignment = 1
 
-[node name="Button2" type="Button" parent="MenuButtons2"]
+[node name="Button2" type="Button" parent="MenuButtons2" unique_id=392317255]
 custom_minimum_size = Vector2(0, 50)
 layout_mode = 2
 flat = true
 
-[node name="NinePatchRect" type="NinePatchRect" parent="MenuButtons2/Button2"]
+[node name="NinePatchRect" type="NinePatchRect" parent="MenuButtons2/Button2" unique_id=1326405588]
 self_modulate = Color(0.792157, 0.792157, 0.792157, 1)
 layout_mode = 1
 anchors_preset = 15
@@ -367,7 +365,7 @@ region_rect = Rect2(0, 0, 120, 120)
 patch_margin_left = 37
 patch_margin_right = 37
 
-[node name="Label" type="Label" parent="MenuButtons2/Button2"]
+[node name="Label" type="Label" parent="MenuButtons2/Button2" unique_id=981411078]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -379,12 +377,12 @@ label_settings = SubResource("LabelSettings_ok7yy")
 horizontal_alignment = 1
 vertical_alignment = 1
 
-[node name="Button3" type="Button" parent="MenuButtons2"]
+[node name="Button3" type="Button" parent="MenuButtons2" unique_id=1875634447]
 custom_minimum_size = Vector2(0, 50)
 layout_mode = 2
 flat = true
 
-[node name="NinePatchRect" type="NinePatchRect" parent="MenuButtons2/Button3"]
+[node name="NinePatchRect" type="NinePatchRect" parent="MenuButtons2/Button3" unique_id=496281293]
 self_modulate = Color(0.792157, 0.792157, 0.792157, 1)
 layout_mode = 1
 anchors_preset = 15
@@ -397,7 +395,7 @@ region_rect = Rect2(0, 0, 120, 120)
 patch_margin_left = 37
 patch_margin_right = 37
 
-[node name="Label" type="Label" parent="MenuButtons2/Button3"]
+[node name="Label" type="Label" parent="MenuButtons2/Button3" unique_id=1885619236]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -409,12 +407,12 @@ label_settings = SubResource("LabelSettings_ok7yy")
 horizontal_alignment = 1
 vertical_alignment = 1
 
-[node name="Button4" type="Button" parent="MenuButtons2"]
+[node name="Button4" type="Button" parent="MenuButtons2" unique_id=594184962]
 custom_minimum_size = Vector2(0, 50)
 layout_mode = 2
 flat = true
 
-[node name="NinePatchRect" type="NinePatchRect" parent="MenuButtons2/Button4"]
+[node name="NinePatchRect" type="NinePatchRect" parent="MenuButtons2/Button4" unique_id=779593131]
 self_modulate = Color(0.792157, 0.792157, 0.792157, 1)
 layout_mode = 1
 anchors_preset = 15
@@ -427,7 +425,7 @@ region_rect = Rect2(0, 0, 120, 120)
 patch_margin_left = 37
 patch_margin_right = 37
 
-[node name="Label" type="Label" parent="MenuButtons2/Button4"]
+[node name="Label" type="Label" parent="MenuButtons2/Button4" unique_id=1648799981]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -439,12 +437,12 @@ label_settings = SubResource("LabelSettings_ok7yy")
 horizontal_alignment = 1
 vertical_alignment = 1
 
-[node name="Button5" type="Button" parent="MenuButtons2"]
+[node name="Button5" type="Button" parent="MenuButtons2" unique_id=256409881]
 custom_minimum_size = Vector2(0, 50)
 layout_mode = 2
 flat = true
 
-[node name="NinePatchRect" type="NinePatchRect" parent="MenuButtons2/Button5"]
+[node name="NinePatchRect" type="NinePatchRect" parent="MenuButtons2/Button5" unique_id=20475322]
 self_modulate = Color(0.792157, 0.792157, 0.792157, 1)
 layout_mode = 1
 anchors_preset = 15
@@ -457,7 +455,7 @@ region_rect = Rect2(0, 0, 120, 120)
 patch_margin_left = 37
 patch_margin_right = 37
 
-[node name="Label" type="Label" parent="MenuButtons2/Button5"]
+[node name="Label" type="Label" parent="MenuButtons2/Button5" unique_id=989659822]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -469,7 +467,7 @@ label_settings = SubResource("LabelSettings_ok7yy")
 horizontal_alignment = 1
 vertical_alignment = 1
 
-[node name="MenuButtons3" type="VBoxContainer" parent="."]
+[node name="MenuButtons3" type="VBoxContainer" parent="." unique_id=1167480241]
 layout_mode = 1
 anchors_preset = 4
 anchor_top = 0.5
@@ -481,7 +479,7 @@ offset_bottom = 183.0
 grow_vertical = 2
 alignment = 1
 
-[node name="Btn_SP" type="Button" parent="MenuButtons3" node_paths=PackedStringArray("ButtonBase", "Graphics")]
+[node name="Btn_SP" type="Button" parent="MenuButtons3" unique_id=1144675260 node_paths=PackedStringArray("ButtonBase", "Graphics")]
 custom_minimum_size = Vector2(0, 50)
 layout_mode = 2
 mouse_default_cursor_shape = 2
@@ -491,7 +489,7 @@ script = ExtResource("8_glfwl")
 ButtonBase = NodePath("Graphics/ButtonBase")
 Graphics = NodePath("Graphics")
 
-[node name="Highlight" type="TextureRect" parent="MenuButtons3/Btn_SP"]
+[node name="Highlight" type="TextureRect" parent="MenuButtons3/Btn_SP" unique_id=1933524437]
 modulate = Color(0.215686, 0.27451, 0.4, 1)
 layout_mode = 1
 anchors_preset = 9
@@ -502,7 +500,7 @@ texture = ExtResource("7_corte")
 expand_mode = 2
 stretch_mode = 4
 
-[node name="Graphics" type="Control" parent="MenuButtons3/Btn_SP"]
+[node name="Graphics" type="Control" parent="MenuButtons3/Btn_SP" unique_id=1365153053]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -511,7 +509,7 @@ grow_horizontal = 2
 grow_vertical = 2
 mouse_filter = 1
 
-[node name="ButtonBase" type="Control" parent="MenuButtons3/Btn_SP/Graphics"]
+[node name="ButtonBase" type="Control" parent="MenuButtons3/Btn_SP/Graphics" unique_id=1149378487]
 modulate = Color(0.792157, 0.792157, 0.792157, 1)
 layout_mode = 1
 anchors_preset = 15
@@ -521,7 +519,7 @@ grow_horizontal = 2
 grow_vertical = 2
 mouse_filter = 1
 
-[node name="Middle" type="ColorRect" parent="MenuButtons3/Btn_SP/Graphics/ButtonBase"]
+[node name="Middle" type="ColorRect" parent="MenuButtons3/Btn_SP/Graphics/ButtonBase" unique_id=1659733085]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -532,7 +530,7 @@ grow_horizontal = 2
 grow_vertical = 2
 mouse_filter = 1
 
-[node name="EdgeLeft" type="TextureRect" parent="MenuButtons3/Btn_SP/Graphics/ButtonBase"]
+[node name="EdgeLeft" type="TextureRect" parent="MenuButtons3/Btn_SP/Graphics/ButtonBase" unique_id=42121847]
 layout_mode = 1
 anchors_preset = 9
 anchor_bottom = 1.0
@@ -542,7 +540,7 @@ texture = ExtResource("7_corte")
 expand_mode = 2
 stretch_mode = 4
 
-[node name="EdgeRight" type="TextureRect" parent="MenuButtons3/Btn_SP/Graphics/ButtonBase"]
+[node name="EdgeRight" type="TextureRect" parent="MenuButtons3/Btn_SP/Graphics/ButtonBase" unique_id=452486190]
 layout_mode = 1
 anchors_preset = 11
 anchor_left = 1.0
@@ -555,7 +553,7 @@ texture = ExtResource("7_corte")
 expand_mode = 2
 stretch_mode = 4
 
-[node name="Label" type="Label" parent="MenuButtons3/Btn_SP/Graphics"]
+[node name="Label" type="Label" parent="MenuButtons3/Btn_SP/Graphics" unique_id=1702412375]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -567,12 +565,12 @@ label_settings = SubResource("LabelSettings_ok7yy")
 horizontal_alignment = 1
 vertical_alignment = 1
 
-[node name="ButtonHoverSfx" type="AudioStreamPlayer" parent="MenuButtons3/Btn_SP"]
+[node name="ButtonHoverSfx" type="AudioStreamPlayer" parent="MenuButtons3/Btn_SP" unique_id=1191159687]
 stream = ExtResource("9_moa28")
 bus = &"Sfx"
 script = ExtResource("10_tvdmg")
 
-[node name="Btn_MP" type="Button" parent="MenuButtons3" node_paths=PackedStringArray("ButtonBase", "Graphics")]
+[node name="Btn_MP" type="Button" parent="MenuButtons3" unique_id=1687166426 node_paths=PackedStringArray("ButtonBase", "Graphics")]
 custom_minimum_size = Vector2(0, 50)
 layout_mode = 2
 mouse_default_cursor_shape = 2
@@ -582,7 +580,7 @@ script = ExtResource("8_glfwl")
 ButtonBase = NodePath("Graphics/ButtonBase")
 Graphics = NodePath("Graphics")
 
-[node name="Highlight" type="TextureRect" parent="MenuButtons3/Btn_MP"]
+[node name="Highlight" type="TextureRect" parent="MenuButtons3/Btn_MP" unique_id=627404047]
 modulate = Color(0.215686, 0.27451, 0.4, 1)
 layout_mode = 1
 anchors_preset = 9
@@ -593,7 +591,7 @@ texture = ExtResource("7_corte")
 expand_mode = 2
 stretch_mode = 4
 
-[node name="Graphics" type="Control" parent="MenuButtons3/Btn_MP"]
+[node name="Graphics" type="Control" parent="MenuButtons3/Btn_MP" unique_id=87888270]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -602,7 +600,7 @@ grow_horizontal = 2
 grow_vertical = 2
 mouse_filter = 1
 
-[node name="ButtonBase" type="Control" parent="MenuButtons3/Btn_MP/Graphics"]
+[node name="ButtonBase" type="Control" parent="MenuButtons3/Btn_MP/Graphics" unique_id=1385277791]
 modulate = Color(0.792157, 0.792157, 0.792157, 1)
 layout_mode = 1
 anchors_preset = 15
@@ -612,7 +610,7 @@ grow_horizontal = 2
 grow_vertical = 2
 mouse_filter = 1
 
-[node name="Middle" type="ColorRect" parent="MenuButtons3/Btn_MP/Graphics/ButtonBase"]
+[node name="Middle" type="ColorRect" parent="MenuButtons3/Btn_MP/Graphics/ButtonBase" unique_id=1173357151]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -623,7 +621,7 @@ grow_horizontal = 2
 grow_vertical = 2
 mouse_filter = 1
 
-[node name="EdgeLeft" type="TextureRect" parent="MenuButtons3/Btn_MP/Graphics/ButtonBase"]
+[node name="EdgeLeft" type="TextureRect" parent="MenuButtons3/Btn_MP/Graphics/ButtonBase" unique_id=1604027325]
 layout_mode = 1
 anchors_preset = 9
 anchor_bottom = 1.0
@@ -633,7 +631,7 @@ texture = ExtResource("7_corte")
 expand_mode = 2
 stretch_mode = 4
 
-[node name="EdgeRight" type="TextureRect" parent="MenuButtons3/Btn_MP/Graphics/ButtonBase"]
+[node name="EdgeRight" type="TextureRect" parent="MenuButtons3/Btn_MP/Graphics/ButtonBase" unique_id=1603571157]
 layout_mode = 1
 anchors_preset = 11
 anchor_left = 1.0
@@ -646,7 +644,7 @@ texture = ExtResource("7_corte")
 expand_mode = 2
 stretch_mode = 4
 
-[node name="Label" type="Label" parent="MenuButtons3/Btn_MP/Graphics"]
+[node name="Label" type="Label" parent="MenuButtons3/Btn_MP/Graphics" unique_id=1602018051]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -658,12 +656,12 @@ label_settings = SubResource("LabelSettings_ok7yy")
 horizontal_alignment = 1
 vertical_alignment = 1
 
-[node name="ButtonHoverSfx" type="AudioStreamPlayer" parent="MenuButtons3/Btn_MP"]
+[node name="ButtonHoverSfx" type="AudioStreamPlayer" parent="MenuButtons3/Btn_MP" unique_id=193322694]
 stream = ExtResource("9_moa28")
 bus = &"Sfx"
 script = ExtResource("10_tvdmg")
 
-[node name="Btn_Settings" type="Button" parent="MenuButtons3" node_paths=PackedStringArray("ButtonBase", "Graphics")]
+[node name="Btn_Settings" type="Button" parent="MenuButtons3" unique_id=363443883 node_paths=PackedStringArray("ButtonBase", "Graphics")]
 custom_minimum_size = Vector2(0, 50)
 layout_mode = 2
 mouse_default_cursor_shape = 2
@@ -673,7 +671,7 @@ script = ExtResource("8_glfwl")
 ButtonBase = NodePath("Graphics/ButtonBase")
 Graphics = NodePath("Graphics")
 
-[node name="Highlight" type="TextureRect" parent="MenuButtons3/Btn_Settings"]
+[node name="Highlight" type="TextureRect" parent="MenuButtons3/Btn_Settings" unique_id=1478745454]
 modulate = Color(0.215686, 0.27451, 0.4, 1)
 layout_mode = 1
 anchors_preset = 9
@@ -684,7 +682,7 @@ texture = ExtResource("7_corte")
 expand_mode = 2
 stretch_mode = 4
 
-[node name="Graphics" type="Control" parent="MenuButtons3/Btn_Settings"]
+[node name="Graphics" type="Control" parent="MenuButtons3/Btn_Settings" unique_id=260325674]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -693,7 +691,7 @@ grow_horizontal = 2
 grow_vertical = 2
 mouse_filter = 1
 
-[node name="ButtonBase" type="Control" parent="MenuButtons3/Btn_Settings/Graphics"]
+[node name="ButtonBase" type="Control" parent="MenuButtons3/Btn_Settings/Graphics" unique_id=148031147]
 modulate = Color(0.792157, 0.792157, 0.792157, 1)
 layout_mode = 1
 anchors_preset = 15
@@ -703,7 +701,7 @@ grow_horizontal = 2
 grow_vertical = 2
 mouse_filter = 1
 
-[node name="Middle" type="ColorRect" parent="MenuButtons3/Btn_Settings/Graphics/ButtonBase"]
+[node name="Middle" type="ColorRect" parent="MenuButtons3/Btn_Settings/Graphics/ButtonBase" unique_id=1513609237]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -714,7 +712,7 @@ grow_horizontal = 2
 grow_vertical = 2
 mouse_filter = 1
 
-[node name="EdgeLeft" type="TextureRect" parent="MenuButtons3/Btn_Settings/Graphics/ButtonBase"]
+[node name="EdgeLeft" type="TextureRect" parent="MenuButtons3/Btn_Settings/Graphics/ButtonBase" unique_id=1193871100]
 layout_mode = 1
 anchors_preset = 9
 anchor_bottom = 1.0
@@ -724,7 +722,7 @@ texture = ExtResource("7_corte")
 expand_mode = 2
 stretch_mode = 4
 
-[node name="EdgeRight" type="TextureRect" parent="MenuButtons3/Btn_Settings/Graphics/ButtonBase"]
+[node name="EdgeRight" type="TextureRect" parent="MenuButtons3/Btn_Settings/Graphics/ButtonBase" unique_id=1176935862]
 layout_mode = 1
 anchors_preset = 11
 anchor_left = 1.0
@@ -737,7 +735,7 @@ texture = ExtResource("7_corte")
 expand_mode = 2
 stretch_mode = 4
 
-[node name="Label" type="Label" parent="MenuButtons3/Btn_Settings/Graphics"]
+[node name="Label" type="Label" parent="MenuButtons3/Btn_Settings/Graphics" unique_id=666030352]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -749,12 +747,12 @@ label_settings = SubResource("LabelSettings_ok7yy")
 horizontal_alignment = 1
 vertical_alignment = 1
 
-[node name="ButtonHoverSfx" type="AudioStreamPlayer" parent="MenuButtons3/Btn_Settings"]
+[node name="ButtonHoverSfx" type="AudioStreamPlayer" parent="MenuButtons3/Btn_Settings" unique_id=434261119]
 stream = ExtResource("9_moa28")
 bus = &"Sfx"
 script = ExtResource("10_tvdmg")
 
-[node name="Btn_Credits" type="Button" parent="MenuButtons3" node_paths=PackedStringArray("ButtonBase", "Graphics")]
+[node name="Btn_Credits" type="Button" parent="MenuButtons3" unique_id=623150829 node_paths=PackedStringArray("ButtonBase", "Graphics")]
 custom_minimum_size = Vector2(0, 50)
 layout_mode = 2
 mouse_default_cursor_shape = 2
@@ -764,7 +762,7 @@ script = ExtResource("8_glfwl")
 ButtonBase = NodePath("Graphics/ButtonBase")
 Graphics = NodePath("Graphics")
 
-[node name="Highlight" type="TextureRect" parent="MenuButtons3/Btn_Credits"]
+[node name="Highlight" type="TextureRect" parent="MenuButtons3/Btn_Credits" unique_id=1308649679]
 modulate = Color(0.215686, 0.27451, 0.4, 1)
 layout_mode = 1
 anchors_preset = 9
@@ -775,7 +773,7 @@ texture = ExtResource("7_corte")
 expand_mode = 2
 stretch_mode = 4
 
-[node name="Graphics" type="Control" parent="MenuButtons3/Btn_Credits"]
+[node name="Graphics" type="Control" parent="MenuButtons3/Btn_Credits" unique_id=312665029]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -784,7 +782,7 @@ grow_horizontal = 2
 grow_vertical = 2
 mouse_filter = 1
 
-[node name="ButtonBase" type="Control" parent="MenuButtons3/Btn_Credits/Graphics"]
+[node name="ButtonBase" type="Control" parent="MenuButtons3/Btn_Credits/Graphics" unique_id=1948052500]
 modulate = Color(0.792157, 0.792157, 0.792157, 1)
 layout_mode = 1
 anchors_preset = 15
@@ -794,7 +792,7 @@ grow_horizontal = 2
 grow_vertical = 2
 mouse_filter = 1
 
-[node name="Middle" type="ColorRect" parent="MenuButtons3/Btn_Credits/Graphics/ButtonBase"]
+[node name="Middle" type="ColorRect" parent="MenuButtons3/Btn_Credits/Graphics/ButtonBase" unique_id=568751491]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -805,7 +803,7 @@ grow_horizontal = 2
 grow_vertical = 2
 mouse_filter = 1
 
-[node name="EdgeLeft" type="TextureRect" parent="MenuButtons3/Btn_Credits/Graphics/ButtonBase"]
+[node name="EdgeLeft" type="TextureRect" parent="MenuButtons3/Btn_Credits/Graphics/ButtonBase" unique_id=956843468]
 layout_mode = 1
 anchors_preset = 9
 anchor_bottom = 1.0
@@ -815,7 +813,7 @@ texture = ExtResource("7_corte")
 expand_mode = 2
 stretch_mode = 4
 
-[node name="EdgeRight" type="TextureRect" parent="MenuButtons3/Btn_Credits/Graphics/ButtonBase"]
+[node name="EdgeRight" type="TextureRect" parent="MenuButtons3/Btn_Credits/Graphics/ButtonBase" unique_id=157608484]
 layout_mode = 1
 anchors_preset = 11
 anchor_left = 1.0
@@ -828,7 +826,7 @@ texture = ExtResource("7_corte")
 expand_mode = 2
 stretch_mode = 4
 
-[node name="Label" type="Label" parent="MenuButtons3/Btn_Credits/Graphics"]
+[node name="Label" type="Label" parent="MenuButtons3/Btn_Credits/Graphics" unique_id=795346750]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -840,12 +838,12 @@ label_settings = SubResource("LabelSettings_ok7yy")
 horizontal_alignment = 1
 vertical_alignment = 1
 
-[node name="ButtonHoverSfx" type="AudioStreamPlayer" parent="MenuButtons3/Btn_Credits"]
+[node name="ButtonHoverSfx" type="AudioStreamPlayer" parent="MenuButtons3/Btn_Credits" unique_id=1787220083]
 stream = ExtResource("9_moa28")
 bus = &"Sfx"
 script = ExtResource("10_tvdmg")
 
-[node name="Btn_Exit" type="Button" parent="MenuButtons3" node_paths=PackedStringArray("ButtonBase", "Graphics")]
+[node name="Btn_Exit" type="Button" parent="MenuButtons3" unique_id=1777505292 node_paths=PackedStringArray("ButtonBase", "Graphics")]
 custom_minimum_size = Vector2(0, 50)
 layout_mode = 2
 mouse_default_cursor_shape = 2
@@ -855,7 +853,7 @@ script = ExtResource("8_glfwl")
 ButtonBase = NodePath("Graphics/ButtonBase")
 Graphics = NodePath("Graphics")
 
-[node name="Highlight" type="TextureRect" parent="MenuButtons3/Btn_Exit"]
+[node name="Highlight" type="TextureRect" parent="MenuButtons3/Btn_Exit" unique_id=754375901]
 modulate = Color(0.215686, 0.27451, 0.4, 1)
 layout_mode = 1
 anchors_preset = 9
@@ -866,7 +864,7 @@ texture = ExtResource("7_corte")
 expand_mode = 2
 stretch_mode = 4
 
-[node name="Graphics" type="Control" parent="MenuButtons3/Btn_Exit"]
+[node name="Graphics" type="Control" parent="MenuButtons3/Btn_Exit" unique_id=584826852]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -875,7 +873,7 @@ grow_horizontal = 2
 grow_vertical = 2
 mouse_filter = 1
 
-[node name="ButtonBase" type="Control" parent="MenuButtons3/Btn_Exit/Graphics"]
+[node name="ButtonBase" type="Control" parent="MenuButtons3/Btn_Exit/Graphics" unique_id=1127630269]
 modulate = Color(0.792157, 0.792157, 0.792157, 1)
 layout_mode = 1
 anchors_preset = 15
@@ -885,7 +883,7 @@ grow_horizontal = 2
 grow_vertical = 2
 mouse_filter = 1
 
-[node name="Middle" type="ColorRect" parent="MenuButtons3/Btn_Exit/Graphics/ButtonBase"]
+[node name="Middle" type="ColorRect" parent="MenuButtons3/Btn_Exit/Graphics/ButtonBase" unique_id=1664802840]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -896,7 +894,7 @@ grow_horizontal = 2
 grow_vertical = 2
 mouse_filter = 1
 
-[node name="EdgeLeft" type="TextureRect" parent="MenuButtons3/Btn_Exit/Graphics/ButtonBase"]
+[node name="EdgeLeft" type="TextureRect" parent="MenuButtons3/Btn_Exit/Graphics/ButtonBase" unique_id=453940661]
 layout_mode = 1
 anchors_preset = 9
 anchor_bottom = 1.0
@@ -906,7 +904,7 @@ texture = ExtResource("7_corte")
 expand_mode = 2
 stretch_mode = 4
 
-[node name="EdgeRight" type="TextureRect" parent="MenuButtons3/Btn_Exit/Graphics/ButtonBase"]
+[node name="EdgeRight" type="TextureRect" parent="MenuButtons3/Btn_Exit/Graphics/ButtonBase" unique_id=910017164]
 layout_mode = 1
 anchors_preset = 11
 anchor_left = 1.0
@@ -919,7 +917,7 @@ texture = ExtResource("7_corte")
 expand_mode = 2
 stretch_mode = 4
 
-[node name="Label" type="Label" parent="MenuButtons3/Btn_Exit/Graphics"]
+[node name="Label" type="Label" parent="MenuButtons3/Btn_Exit/Graphics" unique_id=1909998008]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -931,12 +929,12 @@ label_settings = SubResource("LabelSettings_ok7yy")
 horizontal_alignment = 1
 vertical_alignment = 1
 
-[node name="ButtonHoverSfx" type="AudioStreamPlayer" parent="MenuButtons3/Btn_Exit"]
+[node name="ButtonHoverSfx" type="AudioStreamPlayer" parent="MenuButtons3/Btn_Exit" unique_id=1989864923]
 stream = ExtResource("9_moa28")
 bus = &"Sfx"
 script = ExtResource("10_tvdmg")
 
-[node name="LobbyScreen" type="Control" parent="." node_paths=PackedStringArray("backBtn", "readyBtn", "lobbyBtns", "playerSlots", "localSlot", "firstStepsExpansionBtn")]
+[node name="LobbyScreen" type="Control" parent="." unique_id=1569687201 node_paths=PackedStringArray("backBtn", "readyBtn", "lobbyBtns", "playerSlots", "localSlot", "firstStepsExpansionBtn")]
 visible = false
 layout_mode = 1
 anchors_preset = 15
@@ -952,7 +950,7 @@ playerSlots = [NodePath("Players/HBoxContainer/PlayerSlot"), NodePath("Players/H
 localSlot = NodePath("Players/HBoxContainer/PlayerSlot5")
 firstStepsExpansionBtn = NodePath("LobbySettings/Panel/VBoxContainer/HBoxContainer/Button")
 
-[node name="LobbySettings" type="Panel" parent="LobbyScreen"]
+[node name="LobbySettings" type="Panel" parent="LobbyScreen" unique_id=741791978]
 layout_mode = 1
 anchors_preset = -1
 anchor_left = 0.5
@@ -965,7 +963,7 @@ offset_right = 533.0
 offset_bottom = 0.239868
 theme_override_styles/panel = SubResource("StyleBoxFlat_a4e60")
 
-[node name="CharSelectDrawer" type="NinePatchRect" parent="LobbyScreen/LobbySettings"]
+[node name="CharSelectDrawer" type="NinePatchRect" parent="LobbyScreen/LobbySettings" unique_id=152973699]
 self_modulate = Color(0.913725, 0.913725, 0.913725, 1)
 show_behind_parent = true
 clip_children = 2
@@ -987,7 +985,7 @@ texture = ExtResource("6_03cc2")
 patch_margin_left = 76
 patch_margin_right = 78
 
-[node name="Shadow" type="TextureRect" parent="LobbyScreen/LobbySettings/CharSelectDrawer"]
+[node name="Shadow" type="TextureRect" parent="LobbyScreen/LobbySettings/CharSelectDrawer" unique_id=546741945]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -996,7 +994,7 @@ grow_horizontal = 2
 grow_vertical = 2
 texture = SubResource("GradientTexture2D_fnjlc")
 
-[node name="Label" type="Label" parent="LobbyScreen/LobbySettings"]
+[node name="Label" type="Label" parent="LobbyScreen/LobbySettings" unique_id=823936369]
 layout_mode = 1
 anchors_preset = 6
 anchor_left = 1.0
@@ -1010,11 +1008,11 @@ offset_bottom = 11.5
 grow_horizontal = 0
 grow_vertical = 2
 rotation = -1.5708
-pivot_offset = Vector2(99, 11.5)
+pivot_offset_ratio = Vector2(0.5, 0.5)
 theme_override_colors/font_color = Color(0, 0, 0, 1)
 text = "CHARACTER SELECT"
 
-[node name="TextureRect" type="TextureRect" parent="LobbyScreen/LobbySettings/Label"]
+[node name="TextureRect" type="TextureRect" parent="LobbyScreen/LobbySettings/Label" unique_id=38031319]
 modulate = Color(0.190762, 0.190762, 0.190762, 1)
 layout_mode = 0
 offset_left = -23.29
@@ -1025,7 +1023,7 @@ texture = ExtResource("7_af3c0")
 expand_mode = 4
 flip_v = true
 
-[node name="TextureRect2" type="TextureRect" parent="LobbyScreen/LobbySettings/Label"]
+[node name="TextureRect2" type="TextureRect" parent="LobbyScreen/LobbySettings/Label" unique_id=481206535]
 modulate = Color(0.190762, 0.190762, 0.190762, 1)
 layout_mode = 0
 offset_left = 204.0
@@ -1036,10 +1034,7 @@ texture = ExtResource("7_af3c0")
 expand_mode = 4
 flip_v = true
 
-[node name="CenterPivot" type="Node" parent="LobbyScreen/LobbySettings/Label"]
-script = ExtResource("9_r72vk")
-
-[node name="Panel" type="Panel" parent="LobbyScreen/LobbySettings"]
+[node name="Panel" type="Panel" parent="LobbyScreen/LobbySettings" unique_id=492954830]
 layout_mode = 1
 anchors_preset = -1
 anchor_right = 1.0
@@ -1052,7 +1047,7 @@ grow_horizontal = 2
 grow_vertical = 2
 theme_override_styles/panel = SubResource("StyleBoxFlat_l31we")
 
-[node name="TextureRect" type="TextureRect" parent="LobbyScreen/LobbySettings/Panel"]
+[node name="TextureRect" type="TextureRect" parent="LobbyScreen/LobbySettings/Panel" unique_id=1731585040]
 self_modulate = Color(1, 0.907, 0.82, 0.298039)
 layout_mode = 1
 anchors_preset = 2
@@ -1065,7 +1060,7 @@ texture = ExtResource("10_2681s")
 expand_mode = 1
 stretch_mode = 5
 
-[node name="Scanlines" type="TextureRect" parent="LobbyScreen/LobbySettings/Panel"]
+[node name="Scanlines" type="TextureRect" parent="LobbyScreen/LobbySettings/Panel" unique_id=885162958]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -1075,7 +1070,7 @@ grow_vertical = 2
 texture = SubResource("GradientTexture2D_736v6")
 stretch_mode = 1
 
-[node name="Shadow" type="TextureRect" parent="LobbyScreen/LobbySettings/Panel"]
+[node name="Shadow" type="TextureRect" parent="LobbyScreen/LobbySettings/Panel" unique_id=2600971]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -1084,7 +1079,7 @@ grow_horizontal = 2
 grow_vertical = 2
 texture = SubResource("GradientTexture2D_4dp3w")
 
-[node name="VBoxContainer" type="VBoxContainer" parent="LobbyScreen/LobbySettings/Panel"]
+[node name="VBoxContainer" type="VBoxContainer" parent="LobbyScreen/LobbySettings/Panel" unique_id=856409619]
 layout_mode = 1
 anchors_preset = 8
 anchor_left = 0.5
@@ -1098,31 +1093,31 @@ offset_bottom = 109.0
 grow_horizontal = 2
 grow_vertical = 2
 
-[node name="HBoxContainer" type="HBoxContainer" parent="LobbyScreen/LobbySettings/Panel/VBoxContainer"]
+[node name="HBoxContainer" type="HBoxContainer" parent="LobbyScreen/LobbySettings/Panel/VBoxContainer" unique_id=1539094516]
 layout_mode = 2
 alignment = 1
 
-[node name="Label" type="Label" parent="LobbyScreen/LobbySettings/Panel/VBoxContainer/HBoxContainer"]
+[node name="Label" type="Label" parent="LobbyScreen/LobbySettings/Panel/VBoxContainer/HBoxContainer" unique_id=1403636546]
 layout_mode = 2
 size_flags_horizontal = 4
 text = "First Steps Expansion"
 
-[node name="Button" type="Button" parent="LobbyScreen/LobbySettings/Panel/VBoxContainer/HBoxContainer"]
+[node name="Button" type="Button" parent="LobbyScreen/LobbySettings/Panel/VBoxContainer/HBoxContainer" unique_id=378514852]
 custom_minimum_size = Vector2(18, 0)
 layout_mode = 2
 mouse_default_cursor_shape = 2
-theme_override_styles/focus = SubResource("StyleBoxEmpty_6je8b")
-theme_override_styles/hover = SubResource("StyleBoxFlat_fj6u3")
-theme_override_styles/pressed = SubResource("StyleBoxFlat_m3k2d")
 theme_override_styles/normal = SubResource("StyleBoxFlat_bj227")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_m3k2d")
+theme_override_styles/hover = SubResource("StyleBoxFlat_fj6u3")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_6je8b")
 toggle_mode = true
 
-[node name="ButtonHoverSfx" type="AudioStreamPlayer" parent="LobbyScreen/LobbySettings/Panel/VBoxContainer/HBoxContainer/Button"]
+[node name="ButtonHoverSfx" type="AudioStreamPlayer" parent="LobbyScreen/LobbySettings/Panel/VBoxContainer/HBoxContainer/Button" unique_id=2144663063]
 stream = ExtResource("9_moa28")
 bus = &"Sfx"
 script = ExtResource("10_tvdmg")
 
-[node name="LobbyButtons" type="HBoxContainer" parent="LobbyScreen/LobbySettings"]
+[node name="LobbyButtons" type="HBoxContainer" parent="LobbyScreen/LobbySettings" unique_id=592606940]
 layout_mode = 1
 anchors_preset = 10
 anchor_right = 1.0
@@ -1134,54 +1129,54 @@ grow_horizontal = 2
 theme_override_constants/separation = 10
 alignment = 1
 
-[node name="Btn_Back" type="Button" parent="LobbyScreen/LobbySettings/LobbyButtons"]
+[node name="Btn_Back" type="Button" parent="LobbyScreen/LobbySettings/LobbyButtons" unique_id=254032191]
 visible = false
 layout_mode = 2
 mouse_default_cursor_shape = 2
 text = " < Back "
 
-[node name="ButtonHoverSfx" type="AudioStreamPlayer" parent="LobbyScreen/LobbySettings/LobbyButtons/Btn_Back"]
+[node name="ButtonHoverSfx" type="AudioStreamPlayer" parent="LobbyScreen/LobbySettings/LobbyButtons/Btn_Back" unique_id=744762691]
 stream = ExtResource("9_moa28")
 bus = &"Sfx"
 script = ExtResource("10_tvdmg")
 
-[node name="Btn_Leave" type="Button" parent="LobbyScreen/LobbySettings/LobbyButtons"]
+[node name="Btn_Leave" type="Button" parent="LobbyScreen/LobbySettings/LobbyButtons" unique_id=1691384536]
 layout_mode = 2
 mouse_default_cursor_shape = 2
 text = " Leave "
 
-[node name="ButtonHoverSfx" type="AudioStreamPlayer" parent="LobbyScreen/LobbySettings/LobbyButtons/Btn_Leave"]
+[node name="ButtonHoverSfx" type="AudioStreamPlayer" parent="LobbyScreen/LobbySettings/LobbyButtons/Btn_Leave" unique_id=693590091]
 stream = ExtResource("9_moa28")
 bus = &"Sfx"
 script = ExtResource("10_tvdmg")
 
-[node name="Btn_Ready" type="Button" parent="LobbyScreen/LobbySettings/LobbyButtons"]
+[node name="Btn_Ready" type="Button" parent="LobbyScreen/LobbySettings/LobbyButtons" unique_id=103477879]
 custom_minimum_size = Vector2(80, 0)
 layout_mode = 2
 mouse_default_cursor_shape = 2
-theme_override_styles/focus = SubResource("StyleBoxEmpty_7gwlm")
-theme_override_styles/hover = SubResource("StyleBoxFlat_0snk2")
-theme_override_styles/pressed = SubResource("StyleBoxFlat_yyds3")
 theme_override_styles/normal = SubResource("StyleBoxFlat_gh10y")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_yyds3")
+theme_override_styles/hover = SubResource("StyleBoxFlat_0snk2")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_7gwlm")
 toggle_mode = true
 text = " READY "
 
-[node name="ButtonHoverSfx" type="AudioStreamPlayer" parent="LobbyScreen/LobbySettings/LobbyButtons/Btn_Ready"]
+[node name="ButtonHoverSfx" type="AudioStreamPlayer" parent="LobbyScreen/LobbySettings/LobbyButtons/Btn_Ready" unique_id=873719410]
 stream = ExtResource("9_moa28")
 bus = &"Sfx"
 script = ExtResource("10_tvdmg")
 
-[node name="Btn_Options" type="Button" parent="LobbyScreen/LobbySettings/LobbyButtons"]
+[node name="Btn_Options" type="Button" parent="LobbyScreen/LobbySettings/LobbyButtons" unique_id=1897432949]
 layout_mode = 2
 mouse_default_cursor_shape = 2
 text = " Options "
 
-[node name="ButtonHoverSfx" type="AudioStreamPlayer" parent="LobbyScreen/LobbySettings/LobbyButtons/Btn_Options"]
+[node name="ButtonHoverSfx" type="AudioStreamPlayer" parent="LobbyScreen/LobbySettings/LobbyButtons/Btn_Options" unique_id=1159969418]
 stream = ExtResource("9_moa28")
 bus = &"Sfx"
 script = ExtResource("10_tvdmg")
 
-[node name="Players" type="Control" parent="LobbyScreen"]
+[node name="Players" type="Control" parent="LobbyScreen" unique_id=344486546]
 layout_mode = 1
 anchors_preset = 14
 anchor_top = 0.5
@@ -1194,9 +1189,9 @@ offset_bottom = 166.0
 grow_horizontal = 2
 grow_vertical = 2
 scale = Vector2(0.855, 0.855)
-pivot_offset = Vector2(640, 414.128)
+pivot_offset_ratio = Vector2(0.5, 1.144)
 
-[node name="HBoxContainer" type="HBoxContainer" parent="LobbyScreen/Players"]
+[node name="HBoxContainer" type="HBoxContainer" parent="LobbyScreen/Players" unique_id=1217472152]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -1206,31 +1201,27 @@ grow_vertical = 2
 theme_override_constants/separation = 60
 alignment = 1
 
-[node name="PlayerSlot" parent="LobbyScreen/Players/HBoxContainer" instance=ExtResource("5_m4o33")]
+[node name="PlayerSlot" parent="LobbyScreen/Players/HBoxContainer" unique_id=827639317 instance=ExtResource("5_m4o33")]
 z_index = 4
 layout_mode = 2
 
-[node name="PlayerSlot4" parent="LobbyScreen/Players/HBoxContainer" instance=ExtResource("5_m4o33")]
+[node name="PlayerSlot4" parent="LobbyScreen/Players/HBoxContainer" unique_id=1266185484 instance=ExtResource("5_m4o33")]
 z_index = 3
 layout_mode = 2
 
-[node name="PlayerSlot5" parent="LobbyScreen/Players/HBoxContainer" instance=ExtResource("5_m4o33")]
+[node name="PlayerSlot5" parent="LobbyScreen/Players/HBoxContainer" unique_id=2075829110 instance=ExtResource("5_m4o33")]
 z_index = 2
 layout_mode = 2
 IsLocal = true
 
-[node name="PlayerSlot2" parent="LobbyScreen/Players/HBoxContainer" instance=ExtResource("5_m4o33")]
+[node name="PlayerSlot2" parent="LobbyScreen/Players/HBoxContainer" unique_id=825376455 instance=ExtResource("5_m4o33")]
 z_index = 1
 layout_mode = 2
 
-[node name="PlayerSlot3" parent="LobbyScreen/Players/HBoxContainer" instance=ExtResource("5_m4o33")]
+[node name="PlayerSlot3" parent="LobbyScreen/Players/HBoxContainer" unique_id=1328879639 instance=ExtResource("5_m4o33")]
 layout_mode = 2
 
-[node name="AdvancedPivot" type="Node" parent="LobbyScreen/Players"]
-script = ExtResource("7_mpixp")
-pivot = Vector2(0.5, 1.144)
-
-[node name="HeaderLabel" type="Label" parent="LobbyScreen"]
+[node name="HeaderLabel" type="Label" parent="LobbyScreen" unique_id=1874161864]
 layout_mode = 1
 anchors_preset = 8
 anchor_left = 0.5
@@ -1248,7 +1239,7 @@ text = "LOBBY"
 horizontal_alignment = 1
 vertical_alignment = 1
 
-[node name="CharacterSelectionDELETELATER" type="Control" parent="LobbyScreen"]
+[node name="CharacterSelectionDELETELATER" type="Control" parent="LobbyScreen" unique_id=577692153]
 visible = false
 layout_mode = 1
 anchors_preset = 8
@@ -1263,7 +1254,7 @@ offset_bottom = 102.0
 grow_horizontal = 2
 grow_vertical = 2
 
-[node name="VBoxContainer" type="VBoxContainer" parent="LobbyScreen/CharacterSelectionDELETELATER"]
+[node name="VBoxContainer" type="VBoxContainer" parent="LobbyScreen/CharacterSelectionDELETELATER" unique_id=1362484130]
 layout_mode = 1
 anchors_preset = -1
 anchor_right = 0.5
@@ -1273,30 +1264,30 @@ grow_vertical = 2
 theme_override_constants/separation = -20
 alignment = 1
 
-[node name="LobbySelectableChar" parent="LobbyScreen/CharacterSelectionDELETELATER/VBoxContainer" instance=ExtResource("6_56qg5")]
+[node name="LobbySelectableChar" parent="LobbyScreen/CharacterSelectionDELETELATER/VBoxContainer" unique_id=420129970 instance=ExtResource("6_56qg5")]
 layout_mode = 2
 isRandom = true
 
-[node name="LobbySelectableChar6" parent="LobbyScreen/CharacterSelectionDELETELATER/VBoxContainer" instance=ExtResource("6_56qg5")]
+[node name="LobbySelectableChar6" parent="LobbyScreen/CharacterSelectionDELETELATER/VBoxContainer" unique_id=608046350 instance=ExtResource("6_56qg5")]
 layout_mode = 2
 
-[node name="LobbySelectableChar2" parent="LobbyScreen/CharacterSelectionDELETELATER/VBoxContainer" instance=ExtResource("6_56qg5")]
+[node name="LobbySelectableChar2" parent="LobbyScreen/CharacterSelectionDELETELATER/VBoxContainer" unique_id=1272588524 instance=ExtResource("6_56qg5")]
 layout_mode = 2
 PawnType = 1
 
-[node name="LobbySelectableChar3" parent="LobbyScreen/CharacterSelectionDELETELATER/VBoxContainer" instance=ExtResource("6_56qg5")]
+[node name="LobbySelectableChar3" parent="LobbyScreen/CharacterSelectionDELETELATER/VBoxContainer" unique_id=902799683 instance=ExtResource("6_56qg5")]
 layout_mode = 2
 PawnType = 2
 
-[node name="LobbySelectableChar4" parent="LobbyScreen/CharacterSelectionDELETELATER/VBoxContainer" instance=ExtResource("6_56qg5")]
+[node name="LobbySelectableChar4" parent="LobbyScreen/CharacterSelectionDELETELATER/VBoxContainer" unique_id=1500413052 instance=ExtResource("6_56qg5")]
 layout_mode = 2
 PawnType = 3
 
-[node name="LobbySelectableChar5" parent="LobbyScreen/CharacterSelectionDELETELATER/VBoxContainer" instance=ExtResource("6_56qg5")]
+[node name="LobbySelectableChar5" parent="LobbyScreen/CharacterSelectionDELETELATER/VBoxContainer" unique_id=667093864 instance=ExtResource("6_56qg5")]
 layout_mode = 2
 PawnType = 4
 
-[node name="Lobbies" type="Control" parent="." node_paths=PackedStringArray("lobbyScreen", "authWidget", "authLabel", "lobbyNameField", "roomButtonPrefab", "roomContainer")]
+[node name="Lobbies" type="Control" parent="." unique_id=2088891482 node_paths=PackedStringArray("lobbyScreen", "authWidget", "authLabel", "lobbyNameField", "roomButtonPrefab", "roomContainer")]
 visible = false
 layout_mode = 1
 anchors_preset = 15
@@ -1316,7 +1307,7 @@ lobbyNameField = NodePath("VBoxContainer/Content/LineEdit")
 roomButtonPrefab = NodePath("VBoxContainer/Content/LobbyContainer/ScrollContainer/LobbyContainer/Lobby")
 roomContainer = NodePath("VBoxContainer/Content/LobbyContainer/ScrollContainer/LobbyContainer")
 
-[node name="VBoxContainer" type="VBoxContainer" parent="Lobbies"]
+[node name="VBoxContainer" type="VBoxContainer" parent="Lobbies" unique_id=745161576]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -1325,12 +1316,12 @@ grow_horizontal = 2
 grow_vertical = 2
 theme_override_constants/separation = 0
 
-[node name="Header" type="Panel" parent="Lobbies/VBoxContainer"]
+[node name="Header" type="Panel" parent="Lobbies/VBoxContainer" unique_id=1372599577]
 custom_minimum_size = Vector2(0, 40)
 layout_mode = 2
 theme_override_styles/panel = SubResource("StyleBoxFlat_jibt7")
 
-[node name="Label" type="Label" parent="Lobbies/VBoxContainer/Header"]
+[node name="Label" type="Label" parent="Lobbies/VBoxContainer/Header" unique_id=671565349]
 layout_mode = 1
 anchors_preset = 9
 anchor_bottom = 1.0
@@ -1340,7 +1331,7 @@ grow_vertical = 2
 text = "Online Lobbies"
 vertical_alignment = 1
 
-[node name="BtnClose" type="Button" parent="Lobbies/VBoxContainer/Header"]
+[node name="BtnClose" type="Button" parent="Lobbies/VBoxContainer/Header" unique_id=1641435138]
 layout_mode = 1
 anchors_preset = 11
 anchor_left = 1.0
@@ -1352,7 +1343,7 @@ grow_vertical = 2
 mouse_default_cursor_shape = 2
 theme_override_styles/normal = SubResource("StyleBoxFlat_h3gau")
 
-[node name="TextureRect" type="TextureRect" parent="Lobbies/VBoxContainer/Header/BtnClose"]
+[node name="TextureRect" type="TextureRect" parent="Lobbies/VBoxContainer/Header/BtnClose" unique_id=1605816900]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -1363,12 +1354,12 @@ texture = ExtResource("19_v2qg2")
 expand_mode = 1
 stretch_mode = 5
 
-[node name="Content" type="Panel" parent="Lobbies/VBoxContainer"]
+[node name="Content" type="Panel" parent="Lobbies/VBoxContainer" unique_id=598165636]
 layout_mode = 2
 size_flags_vertical = 3
 theme_override_styles/panel = SubResource("StyleBoxFlat_ufldb")
 
-[node name="LobbyContainer" type="Control" parent="Lobbies/VBoxContainer/Content"]
+[node name="LobbyContainer" type="Control" parent="Lobbies/VBoxContainer/Content" unique_id=484107957]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -1380,7 +1371,7 @@ offset_bottom = -11.0
 grow_horizontal = 2
 grow_vertical = 2
 
-[node name="BG" type="ColorRect" parent="Lobbies/VBoxContainer/Content/LobbyContainer"]
+[node name="BG" type="ColorRect" parent="Lobbies/VBoxContainer/Content/LobbyContainer" unique_id=583187096]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -1388,7 +1379,7 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 
-[node name="ScrollContainer" type="ScrollContainer" parent="Lobbies/VBoxContainer/Content/LobbyContainer"]
+[node name="ScrollContainer" type="ScrollContainer" parent="Lobbies/VBoxContainer/Content/LobbyContainer" unique_id=80530586]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -1401,16 +1392,16 @@ grow_horizontal = 2
 grow_vertical = 2
 horizontal_scroll_mode = 0
 
-[node name="LobbyContainer" type="VBoxContainer" parent="Lobbies/VBoxContainer/Content/LobbyContainer/ScrollContainer"]
+[node name="LobbyContainer" type="VBoxContainer" parent="Lobbies/VBoxContainer/Content/LobbyContainer/ScrollContainer" unique_id=445397070]
 layout_mode = 2
 size_flags_horizontal = 3
 
-[node name="Lobby" type="Button" parent="Lobbies/VBoxContainer/Content/LobbyContainer/ScrollContainer/LobbyContainer"]
+[node name="Lobby" type="Button" parent="Lobbies/VBoxContainer/Content/LobbyContainer/ScrollContainer/LobbyContainer" unique_id=1247508669]
 custom_minimum_size = Vector2(0, 40)
 layout_mode = 2
 mouse_default_cursor_shape = 2
 
-[node name="LobbyName" type="Label" parent="Lobbies/VBoxContainer/Content/LobbyContainer/ScrollContainer/LobbyContainer/Lobby"]
+[node name="LobbyName" type="Label" parent="Lobbies/VBoxContainer/Content/LobbyContainer/ScrollContainer/LobbyContainer/Lobby" unique_id=1008966384]
 layout_mode = 1
 anchors_preset = 9
 anchor_bottom = 1.0
@@ -1420,7 +1411,7 @@ grow_vertical = 2
 text = "LobbyName"
 vertical_alignment = 1
 
-[node name="Hint" type="Label" parent="Lobbies/VBoxContainer/Content/LobbyContainer/ScrollContainer/LobbyContainer/Lobby"]
+[node name="Hint" type="Label" parent="Lobbies/VBoxContainer/Content/LobbyContainer/ScrollContainer/LobbyContainer/Lobby" unique_id=1142803103]
 layout_mode = 1
 anchors_preset = 11
 anchor_left = 1.0
@@ -1435,7 +1426,7 @@ text = "Click to join"
 horizontal_alignment = 2
 vertical_alignment = 1
 
-[node name="AuthLabel" type="Label" parent="Lobbies/VBoxContainer/Content"]
+[node name="AuthLabel" type="Label" parent="Lobbies/VBoxContainer/Content" unique_id=1109577867]
 visible = false
 layout_mode = 1
 anchors_preset = 15
@@ -1449,7 +1440,7 @@ text = "Authenticating"
 horizontal_alignment = 1
 vertical_alignment = 1
 
-[node name="BtnNew" type="Button" parent="Lobbies/VBoxContainer/Content"]
+[node name="BtnNew" type="Button" parent="Lobbies/VBoxContainer/Content" unique_id=711356936]
 layout_mode = 0
 offset_left = 296.0
 offset_top = 6.0
@@ -1457,10 +1448,10 @@ offset_right = 360.0
 offset_bottom = 48.0
 tooltip_text = "Create new Lobby"
 mouse_default_cursor_shape = 2
-theme_override_styles/hover = SubResource("StyleBoxTexture_asgbo")
 theme_override_styles/normal = SubResource("StyleBoxTexture_v0s0a")
+theme_override_styles/hover = SubResource("StyleBoxTexture_asgbo")
 
-[node name="TextureRect" type="TextureRect" parent="Lobbies/VBoxContainer/Content/BtnNew"]
+[node name="TextureRect" type="TextureRect" parent="Lobbies/VBoxContainer/Content/BtnNew" unique_id=1952152650]
 visible = false
 layout_mode = 1
 anchors_preset = 15
@@ -1472,7 +1463,7 @@ texture = ExtResource("7_corte")
 expand_mode = 3
 stretch_mode = 5
 
-[node name="TextureRect2" type="TextureRect" parent="Lobbies/VBoxContainer/Content/BtnNew"]
+[node name="TextureRect2" type="TextureRect" parent="Lobbies/VBoxContainer/Content/BtnNew" unique_id=1314572866]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -1483,7 +1474,7 @@ texture = ExtResource("21_almb4")
 expand_mode = 3
 stretch_mode = 5
 
-[node name="LineEdit" type="LineEdit" parent="Lobbies/VBoxContainer/Content"]
+[node name="LineEdit" type="LineEdit" parent="Lobbies/VBoxContainer/Content" unique_id=1075526842]
 layout_mode = 0
 offset_left = 13.0
 offset_top = 6.0
@@ -1491,11 +1482,11 @@ offset_right = 289.0
 offset_bottom = 49.0
 placeholder_text = "Lobby Name..."
 
-[node name="Settings" parent="." instance=ExtResource("19_njj2a")]
+[node name="Settings" parent="." unique_id=1709131918 instance=ExtResource("19_njj2a")]
 visible = false
 layout_mode = 1
 
-[node name="Credits" type="Control" parent="."]
+[node name="Credits" type="Control" parent="." unique_id=1604337216]
 anchors_preset = 0
 offset_left = 89.0
 offset_top = 48.0
@@ -1503,7 +1494,7 @@ offset_right = 1191.0
 offset_bottom = 672.0
 script = ExtResource("23_ldmjq")
 
-[node name="VBoxContainer" type="VBoxContainer" parent="Credits"]
+[node name="VBoxContainer" type="VBoxContainer" parent="Credits" unique_id=1972225035]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -1512,12 +1503,12 @@ grow_horizontal = 2
 grow_vertical = 2
 theme_override_constants/separation = 0
 
-[node name="Header" type="Panel" parent="Credits/VBoxContainer"]
+[node name="Header" type="Panel" parent="Credits/VBoxContainer" unique_id=1168864463]
 custom_minimum_size = Vector2(0, 40)
 layout_mode = 2
 theme_override_styles/panel = SubResource("StyleBoxFlat_jibt7")
 
-[node name="Label" type="Label" parent="Credits/VBoxContainer/Header"]
+[node name="Label" type="Label" parent="Credits/VBoxContainer/Header" unique_id=1737717981]
 layout_mode = 1
 anchors_preset = 9
 anchor_bottom = 1.0
@@ -1527,7 +1518,7 @@ grow_vertical = 2
 text = "Credits"
 vertical_alignment = 1
 
-[node name="BtnClose" type="Button" parent="Credits/VBoxContainer/Header"]
+[node name="BtnClose" type="Button" parent="Credits/VBoxContainer/Header" unique_id=568462267]
 layout_mode = 1
 anchors_preset = 11
 anchor_left = 1.0
@@ -1539,7 +1530,7 @@ grow_vertical = 2
 mouse_default_cursor_shape = 2
 theme_override_styles/normal = SubResource("StyleBoxFlat_h3gau")
 
-[node name="TextureRect" type="TextureRect" parent="Credits/VBoxContainer/Header/BtnClose"]
+[node name="TextureRect" type="TextureRect" parent="Credits/VBoxContainer/Header/BtnClose" unique_id=417831024]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -1550,17 +1541,17 @@ texture = ExtResource("19_v2qg2")
 expand_mode = 1
 stretch_mode = 5
 
-[node name="ButtonHoverSfx" type="AudioStreamPlayer" parent="Credits/VBoxContainer/Header/BtnClose"]
+[node name="ButtonHoverSfx" type="AudioStreamPlayer" parent="Credits/VBoxContainer/Header/BtnClose" unique_id=2007365566]
 stream = ExtResource("9_moa28")
 bus = &"Sfx"
 script = ExtResource("10_tvdmg")
 
-[node name="Content" type="Panel" parent="Credits/VBoxContainer"]
+[node name="Content" type="Panel" parent="Credits/VBoxContainer" unique_id=1103993750]
 layout_mode = 2
 size_flags_vertical = 3
 theme_override_styles/panel = SubResource("StyleBoxFlat_ufldb")
 
-[node name="HBoxContainer" type="HBoxContainer" parent="Credits/VBoxContainer/Content"]
+[node name="HBoxContainer" type="HBoxContainer" parent="Credits/VBoxContainer/Content" unique_id=774887211]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -1573,18 +1564,18 @@ grow_horizontal = 2
 grow_vertical = 2
 theme_override_constants/separation = 12
 
-[node name="Captain" type="VBoxContainer" parent="Credits/VBoxContainer/Content/HBoxContainer"]
+[node name="Captain" type="VBoxContainer" parent="Credits/VBoxContainer/Content/HBoxContainer" unique_id=2020039854]
 layout_mode = 2
 size_flags_horizontal = 3
 theme_override_constants/separation = 0
 
-[node name="Button" type="Button" parent="Credits/VBoxContainer/Content/HBoxContainer/Captain"]
+[node name="Button" type="Button" parent="Credits/VBoxContainer/Content/HBoxContainer/Captain" unique_id=288991163]
 layout_mode = 2
 size_flags_vertical = 3
 mouse_default_cursor_shape = 2
 flat = true
 
-[node name="Clip" type="ColorRect" parent="Credits/VBoxContainer/Content/HBoxContainer/Captain/Button"]
+[node name="Clip" type="ColorRect" parent="Credits/VBoxContainer/Content/HBoxContainer/Captain/Button" unique_id=1946748145]
 clip_children = 1
 layout_mode = 1
 anchors_preset = 15
@@ -1594,23 +1585,20 @@ grow_horizontal = 2
 grow_vertical = 2
 mouse_filter = 2
 
-[node name="TextureRect" type="TextureRect" parent="Credits/VBoxContainer/Content/HBoxContainer/Captain/Button/Clip"]
+[node name="TextureRect" type="TextureRect" parent="Credits/VBoxContainer/Content/HBoxContainer/Captain/Button/Clip" unique_id=1286694663]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
-pivot_offset = Vector2(177, 142)
+pivot_offset_ratio = Vector2(0.5, 0.5)
 mouse_filter = 2
 texture = ExtResource("24_csrjl")
 expand_mode = 1
 stretch_mode = 6
 
-[node name="CenterPivot" type="Node" parent="Credits/VBoxContainer/Content/HBoxContainer/Captain/Button/Clip/TextureRect"]
-script = ExtResource("9_r72vk")
-
-[node name="Label" type="Label" parent="Credits/VBoxContainer/Content/HBoxContainer/Captain/Button"]
+[node name="Label" type="Label" parent="Credits/VBoxContainer/Content/HBoxContainer/Captain/Button" unique_id=2010627528]
 layout_mode = 1
 anchors_preset = 12
 anchor_top = 1.0
@@ -1624,21 +1612,21 @@ Click to view!"
 horizontal_alignment = 1
 vertical_alignment = 1
 
-[node name="ButtonHoverSfx" type="AudioStreamPlayer" parent="Credits/VBoxContainer/Content/HBoxContainer/Captain/Button"]
+[node name="ButtonHoverSfx" type="AudioStreamPlayer" parent="Credits/VBoxContainer/Content/HBoxContainer/Captain/Button" unique_id=2121581653]
 stream = ExtResource("9_moa28")
 bus = &"Sfx"
 script = ExtResource("10_tvdmg")
 
-[node name="ButtonHoverEnlarge" type="Node" parent="Credits/VBoxContainer/Content/HBoxContainer/Captain/Button" node_paths=PackedStringArray("target")]
+[node name="ButtonHoverEnlarge" type="Node" parent="Credits/VBoxContainer/Content/HBoxContainer/Captain/Button" unique_id=1394263126 node_paths=PackedStringArray("target")]
 script = ExtResource("25_h4vnb")
 target = NodePath("../Clip/TextureRect")
 
-[node name="Personals" type="Panel" parent="Credits/VBoxContainer/Content/HBoxContainer/Captain"]
+[node name="Personals" type="Panel" parent="Credits/VBoxContainer/Content/HBoxContainer/Captain" unique_id=1034933029]
 layout_mode = 2
 size_flags_vertical = 3
 theme_override_styles/panel = SubResource("StyleBoxFlat_olvp6")
 
-[node name="Header" type="Label" parent="Credits/VBoxContainer/Content/HBoxContainer/Captain/Personals"]
+[node name="Header" type="Label" parent="Credits/VBoxContainer/Content/HBoxContainer/Captain/Personals" unique_id=1830641335]
 layout_mode = 1
 anchors_preset = 10
 anchor_right = 1.0
@@ -1649,7 +1637,7 @@ theme_override_font_sizes/font_size = 28
 text = "Captainhoers"
 horizontal_alignment = 1
 
-[node name="TextureRect" type="TextureRect" parent="Credits/VBoxContainer/Content/HBoxContainer/Captain/Personals"]
+[node name="TextureRect" type="TextureRect" parent="Credits/VBoxContainer/Content/HBoxContainer/Captain/Personals" unique_id=103459856]
 layout_mode = 1
 anchors_preset = 8
 anchor_left = 0.5
@@ -1665,7 +1653,7 @@ grow_vertical = 2
 texture = ExtResource("26_5k4dl")
 expand_mode = 1
 
-[node name="Label" type="Label" parent="Credits/VBoxContainer/Content/HBoxContainer/Captain/Personals"]
+[node name="Label" type="Label" parent="Credits/VBoxContainer/Content/HBoxContainer/Captain/Personals" unique_id=817829629]
 layout_mode = 1
 anchors_preset = 8
 anchor_left = 0.5
@@ -1678,14 +1666,11 @@ offset_right = -105.0
 offset_bottom = -47.0
 grow_horizontal = 2
 grow_vertical = 2
-pivot_offset = Vector2(21, 9)
+pivot_offset_ratio = Vector2(0.5, 0.5)
 text = "Art!"
 script = ExtResource("31_rhxm5")
 
-[node name="CenterPivot" type="Node" parent="Credits/VBoxContainer/Content/HBoxContainer/Captain/Personals/Label"]
-script = ExtResource("9_r72vk")
-
-[node name="Label2" type="Label" parent="Credits/VBoxContainer/Content/HBoxContainer/Captain/Personals"]
+[node name="Label2" type="Label" parent="Credits/VBoxContainer/Content/HBoxContainer/Captain/Personals" unique_id=535800199]
 layout_mode = 1
 anchors_preset = 8
 anchor_left = 0.5
@@ -1698,14 +1683,11 @@ offset_right = 129.0
 offset_bottom = 103.0
 grow_horizontal = 2
 grow_vertical = 2
-pivot_offset = Vector2(103, 9)
+pivot_offset_ratio = Vector2(0.5, 0.5)
 text = "Board game design!"
 script = ExtResource("31_rhxm5")
 
-[node name="CenterPivot" type="Node" parent="Credits/VBoxContainer/Content/HBoxContainer/Captain/Personals/Label2"]
-script = ExtResource("9_r72vk")
-
-[node name="Button" type="Button" parent="Credits/VBoxContainer/Content/HBoxContainer/Captain/Personals"]
+[node name="Button" type="Button" parent="Credits/VBoxContainer/Content/HBoxContainer/Captain/Personals" unique_id=1368295802]
 layout_mode = 1
 anchors_preset = 8
 anchor_left = 0.5
@@ -1718,12 +1700,12 @@ offset_right = 111.0
 offset_bottom = 47.0
 grow_horizontal = 2
 grow_vertical = 2
-pivot_offset = Vector2(20, 20)
+pivot_offset_ratio = Vector2(0.5, 0.5)
 mouse_default_cursor_shape = 2
 flat = true
 script = ExtResource("31_rhxm5")
 
-[node name="TextureRect" type="TextureRect" parent="Credits/VBoxContainer/Content/HBoxContainer/Captain/Personals/Button"]
+[node name="TextureRect" type="TextureRect" parent="Credits/VBoxContainer/Content/HBoxContainer/Captain/Personals/Button" unique_id=1540416684]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -1734,15 +1716,12 @@ texture = ExtResource("27_dhe8n")
 expand_mode = 1
 stretch_mode = 5
 
-[node name="CenterPivot" type="Node" parent="Credits/VBoxContainer/Content/HBoxContainer/Captain/Personals/Button"]
-script = ExtResource("9_r72vk")
-
-[node name="ButtonHoverSfx" type="AudioStreamPlayer" parent="Credits/VBoxContainer/Content/HBoxContainer/Captain/Personals/Button"]
+[node name="ButtonHoverSfx" type="AudioStreamPlayer" parent="Credits/VBoxContainer/Content/HBoxContainer/Captain/Personals/Button" unique_id=95194118]
 stream = ExtResource("9_moa28")
 bus = &"Sfx"
 script = ExtResource("10_tvdmg")
 
-[node name="Button2" type="Button" parent="Credits/VBoxContainer/Content/HBoxContainer/Captain/Personals"]
+[node name="Button2" type="Button" parent="Credits/VBoxContainer/Content/HBoxContainer/Captain/Personals" unique_id=1130652876]
 layout_mode = 1
 anchors_preset = 8
 anchor_left = 0.5
@@ -1755,12 +1734,12 @@ offset_right = -105.0
 offset_bottom = 67.0
 grow_horizontal = 2
 grow_vertical = 2
-pivot_offset = Vector2(20, 20)
+pivot_offset_ratio = Vector2(0.5, 0.5)
 mouse_default_cursor_shape = 2
 flat = true
 script = ExtResource("31_rhxm5")
 
-[node name="TextureRect" type="TextureRect" parent="Credits/VBoxContainer/Content/HBoxContainer/Captain/Personals/Button2"]
+[node name="TextureRect" type="TextureRect" parent="Credits/VBoxContainer/Content/HBoxContainer/Captain/Personals/Button2" unique_id=254649737]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -1771,26 +1750,23 @@ texture = ExtResource("28_as5ni")
 expand_mode = 1
 stretch_mode = 5
 
-[node name="CenterPivot" type="Node" parent="Credits/VBoxContainer/Content/HBoxContainer/Captain/Personals/Button2"]
-script = ExtResource("9_r72vk")
-
-[node name="ButtonHoverSfx" type="AudioStreamPlayer" parent="Credits/VBoxContainer/Content/HBoxContainer/Captain/Personals/Button2"]
+[node name="ButtonHoverSfx" type="AudioStreamPlayer" parent="Credits/VBoxContainer/Content/HBoxContainer/Captain/Personals/Button2" unique_id=29025812]
 stream = ExtResource("9_moa28")
 bus = &"Sfx"
 script = ExtResource("10_tvdmg")
 
-[node name="Gab" type="VBoxContainer" parent="Credits/VBoxContainer/Content/HBoxContainer"]
+[node name="Gab" type="VBoxContainer" parent="Credits/VBoxContainer/Content/HBoxContainer" unique_id=1075321092]
 layout_mode = 2
 size_flags_horizontal = 3
 theme_override_constants/separation = 0
 
-[node name="Button" type="Button" parent="Credits/VBoxContainer/Content/HBoxContainer/Gab"]
+[node name="Button" type="Button" parent="Credits/VBoxContainer/Content/HBoxContainer/Gab" unique_id=1096271200]
 layout_mode = 2
 size_flags_vertical = 3
 mouse_default_cursor_shape = 2
 flat = true
 
-[node name="Clip" type="ColorRect" parent="Credits/VBoxContainer/Content/HBoxContainer/Gab/Button"]
+[node name="Clip" type="ColorRect" parent="Credits/VBoxContainer/Content/HBoxContainer/Gab/Button" unique_id=2066013927]
 clip_children = 1
 layout_mode = 1
 anchors_preset = 15
@@ -1800,22 +1776,19 @@ grow_horizontal = 2
 grow_vertical = 2
 mouse_filter = 2
 
-[node name="TextureRect" type="TextureRect" parent="Credits/VBoxContainer/Content/HBoxContainer/Gab/Button/Clip"]
+[node name="TextureRect" type="TextureRect" parent="Credits/VBoxContainer/Content/HBoxContainer/Gab/Button/Clip" unique_id=351423946]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
-pivot_offset = Vector2(177.5, 142)
+pivot_offset_ratio = Vector2(0.5, 0.5)
 mouse_filter = 2
 texture = ExtResource("26_300ma")
 expand_mode = 1
 
-[node name="CenterPivot" type="Node" parent="Credits/VBoxContainer/Content/HBoxContainer/Gab/Button/Clip/TextureRect"]
-script = ExtResource("9_r72vk")
-
-[node name="Label" type="Label" parent="Credits/VBoxContainer/Content/HBoxContainer/Gab/Button"]
+[node name="Label" type="Label" parent="Credits/VBoxContainer/Content/HBoxContainer/Gab/Button" unique_id=1750858085]
 layout_mode = 1
 anchors_preset = 12
 anchor_top = 1.0
@@ -1829,21 +1802,21 @@ Click to view!"
 horizontal_alignment = 1
 vertical_alignment = 1
 
-[node name="ButtonHoverSfx" type="AudioStreamPlayer" parent="Credits/VBoxContainer/Content/HBoxContainer/Gab/Button"]
+[node name="ButtonHoverSfx" type="AudioStreamPlayer" parent="Credits/VBoxContainer/Content/HBoxContainer/Gab/Button" unique_id=2074783248]
 stream = ExtResource("9_moa28")
 bus = &"Sfx"
 script = ExtResource("10_tvdmg")
 
-[node name="ButtonHoverEnlarge" type="Node" parent="Credits/VBoxContainer/Content/HBoxContainer/Gab/Button" node_paths=PackedStringArray("target")]
+[node name="ButtonHoverEnlarge" type="Node" parent="Credits/VBoxContainer/Content/HBoxContainer/Gab/Button" unique_id=1095269536 node_paths=PackedStringArray("target")]
 script = ExtResource("25_h4vnb")
 target = NodePath("../Clip/TextureRect")
 
-[node name="Personals" type="Panel" parent="Credits/VBoxContainer/Content/HBoxContainer/Gab"]
+[node name="Personals" type="Panel" parent="Credits/VBoxContainer/Content/HBoxContainer/Gab" unique_id=572508564]
 layout_mode = 2
 size_flags_vertical = 3
 theme_override_styles/panel = SubResource("StyleBoxFlat_olvp6")
 
-[node name="Header" type="Label" parent="Credits/VBoxContainer/Content/HBoxContainer/Gab/Personals"]
+[node name="Header" type="Label" parent="Credits/VBoxContainer/Content/HBoxContainer/Gab/Personals" unique_id=804748248]
 layout_mode = 1
 anchors_preset = 10
 anchor_right = 1.0
@@ -1854,7 +1827,7 @@ theme_override_font_sizes/font_size = 28
 text = "CoolGabrijel"
 horizontal_alignment = 1
 
-[node name="TextureRect" type="TextureRect" parent="Credits/VBoxContainer/Content/HBoxContainer/Gab/Personals"]
+[node name="TextureRect" type="TextureRect" parent="Credits/VBoxContainer/Content/HBoxContainer/Gab/Personals" unique_id=211415656]
 layout_mode = 1
 anchors_preset = 8
 anchor_left = 0.5
@@ -1870,7 +1843,7 @@ grow_vertical = 2
 texture = ExtResource("28_r0vc8")
 expand_mode = 1
 
-[node name="Label" type="Label" parent="Credits/VBoxContainer/Content/HBoxContainer/Gab/Personals"]
+[node name="Label" type="Label" parent="Credits/VBoxContainer/Content/HBoxContainer/Gab/Personals" unique_id=662816629]
 layout_mode = 1
 anchors_preset = 8
 anchor_left = 0.5
@@ -1883,14 +1856,11 @@ offset_right = 165.5
 offset_bottom = -63.0
 grow_horizontal = 2
 grow_vertical = 2
-pivot_offset = Vector2(73.5, 9)
+pivot_offset_ratio = Vector2(0.5, 0.5)
 text = "programming!"
 script = ExtResource("31_rhxm5")
 
-[node name="CenterPivot" type="Node" parent="Credits/VBoxContainer/Content/HBoxContainer/Gab/Personals/Label"]
-script = ExtResource("9_r72vk")
-
-[node name="Label2" type="Label" parent="Credits/VBoxContainer/Content/HBoxContainer/Gab/Personals"]
+[node name="Label2" type="Label" parent="Credits/VBoxContainer/Content/HBoxContainer/Gab/Personals" unique_id=42954952]
 layout_mode = 1
 anchors_preset = 8
 anchor_left = 0.5
@@ -1903,14 +1873,11 @@ offset_right = -78.5
 offset_bottom = 46.0
 grow_horizontal = 2
 grow_vertical = 2
-pivot_offset = Vector2(21.5, 9)
+pivot_offset_ratio = Vector2(0.5, 0.5)
 text = "GUI!"
 script = ExtResource("31_rhxm5")
 
-[node name="CenterPivot" type="Node" parent="Credits/VBoxContainer/Content/HBoxContainer/Gab/Personals/Label2"]
-script = ExtResource("9_r72vk")
-
-[node name="Button2" type="Button" parent="Credits/VBoxContainer/Content/HBoxContainer/Gab/Personals"]
+[node name="Button2" type="Button" parent="Credits/VBoxContainer/Content/HBoxContainer/Gab/Personals" unique_id=57312573]
 layout_mode = 1
 anchors_preset = 8
 anchor_left = 0.5
@@ -1923,12 +1890,12 @@ offset_right = -93.5
 offset_bottom = -29.0
 grow_horizontal = 2
 grow_vertical = 2
-pivot_offset = Vector2(20, 20)
+pivot_offset_ratio = Vector2(0.5, 0.5)
 mouse_default_cursor_shape = 2
 flat = true
 script = ExtResource("31_rhxm5")
 
-[node name="TextureRect" type="TextureRect" parent="Credits/VBoxContainer/Content/HBoxContainer/Gab/Personals/Button2"]
+[node name="TextureRect" type="TextureRect" parent="Credits/VBoxContainer/Content/HBoxContainer/Gab/Personals/Button2" unique_id=573928979]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -1939,15 +1906,12 @@ texture = ExtResource("28_as5ni")
 expand_mode = 1
 stretch_mode = 5
 
-[node name="CenterPivot" type="Node" parent="Credits/VBoxContainer/Content/HBoxContainer/Gab/Personals/Button2"]
-script = ExtResource("9_r72vk")
-
-[node name="ButtonHoverSfx" type="AudioStreamPlayer" parent="Credits/VBoxContainer/Content/HBoxContainer/Gab/Personals/Button2"]
+[node name="ButtonHoverSfx" type="AudioStreamPlayer" parent="Credits/VBoxContainer/Content/HBoxContainer/Gab/Personals/Button2" unique_id=858742326]
 stream = ExtResource("9_moa28")
 bus = &"Sfx"
 script = ExtResource("10_tvdmg")
 
-[node name="Button3" type="Button" parent="Credits/VBoxContainer/Content/HBoxContainer/Gab/Personals"]
+[node name="Button3" type="Button" parent="Credits/VBoxContainer/Content/HBoxContainer/Gab/Personals" unique_id=688297996]
 layout_mode = 1
 anchors_preset = 8
 anchor_left = 0.5
@@ -1960,17 +1924,17 @@ offset_right = 116.5
 offset_bottom = 79.0
 grow_horizontal = 2
 grow_vertical = 2
-pivot_offset = Vector2(20, 20)
+pivot_offset_ratio = Vector2(0.5, 0.5)
 mouse_default_cursor_shape = 2
 flat = true
 script = ExtResource("31_rhxm5")
 
-[node name="ColorRect" type="ColorRect" parent="Credits/VBoxContainer/Content/HBoxContainer/Gab/Personals/Button3"]
+[node name="ColorRect" type="ColorRect" parent="Credits/VBoxContainer/Content/HBoxContainer/Gab/Personals/Button3" unique_id=1568596504]
 layout_mode = 0
 offset_right = 40.0
 offset_bottom = 40.0
 
-[node name="TextureRect" type="TextureRect" parent="Credits/VBoxContainer/Content/HBoxContainer/Gab/Personals/Button3"]
+[node name="TextureRect" type="TextureRect" parent="Credits/VBoxContainer/Content/HBoxContainer/Gab/Personals/Button3" unique_id=1764004476]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -1981,56 +1945,53 @@ texture = ExtResource("31_themw")
 expand_mode = 1
 stretch_mode = 5
 
-[node name="CenterPivot" type="Node" parent="Credits/VBoxContainer/Content/HBoxContainer/Gab/Personals/Button3"]
-script = ExtResource("9_r72vk")
-
-[node name="ButtonHoverSfx" type="AudioStreamPlayer" parent="Credits/VBoxContainer/Content/HBoxContainer/Gab/Personals/Button3"]
+[node name="ButtonHoverSfx" type="AudioStreamPlayer" parent="Credits/VBoxContainer/Content/HBoxContainer/Gab/Personals/Button3" unique_id=1153685413]
 stream = ExtResource("9_moa28")
 bus = &"Sfx"
 script = ExtResource("10_tvdmg")
 
-[node name="Misc" type="VBoxContainer" parent="Credits/VBoxContainer/Content/HBoxContainer"]
+[node name="Misc" type="VBoxContainer" parent="Credits/VBoxContainer/Content/HBoxContainer" unique_id=593085165]
 layout_mode = 2
 size_flags_horizontal = 3
 
-[node name="Button" type="Button" parent="Credits/VBoxContainer/Content/HBoxContainer/Misc"]
+[node name="Button" type="Button" parent="Credits/VBoxContainer/Content/HBoxContainer/Misc" unique_id=579908477]
 layout_mode = 2
 mouse_default_cursor_shape = 2
 text = "Font - IconianFonts"
 
-[node name="ButtonHoverSfx" type="AudioStreamPlayer" parent="Credits/VBoxContainer/Content/HBoxContainer/Misc/Button"]
+[node name="ButtonHoverSfx" type="AudioStreamPlayer" parent="Credits/VBoxContainer/Content/HBoxContainer/Misc/Button" unique_id=332984083]
 stream = ExtResource("9_moa28")
 bus = &"Sfx"
 script = ExtResource("10_tvdmg")
 
-[node name="Button2" type="Button" parent="Credits/VBoxContainer/Content/HBoxContainer/Misc"]
+[node name="Button2" type="Button" parent="Credits/VBoxContainer/Content/HBoxContainer/Misc" unique_id=1030608455]
 layout_mode = 2
 mouse_default_cursor_shape = 2
 text = "Sfx - kenney"
 
-[node name="ButtonHoverSfx" type="AudioStreamPlayer" parent="Credits/VBoxContainer/Content/HBoxContainer/Misc/Button2"]
+[node name="ButtonHoverSfx" type="AudioStreamPlayer" parent="Credits/VBoxContainer/Content/HBoxContainer/Misc/Button2" unique_id=1548507496]
 stream = ExtResource("9_moa28")
 bus = &"Sfx"
 script = ExtResource("10_tvdmg")
 
-[node name="Button3" type="Button" parent="Credits/VBoxContainer/Content/HBoxContainer/Misc"]
+[node name="Button3" type="Button" parent="Credits/VBoxContainer/Content/HBoxContainer/Misc" unique_id=1356393549]
 layout_mode = 2
 mouse_default_cursor_shape = 2
 text = "Engine - Godot"
 
-[node name="ButtonHoverSfx" type="AudioStreamPlayer" parent="Credits/VBoxContainer/Content/HBoxContainer/Misc/Button3"]
+[node name="ButtonHoverSfx" type="AudioStreamPlayer" parent="Credits/VBoxContainer/Content/HBoxContainer/Misc/Button3" unique_id=822370997]
 stream = ExtResource("9_moa28")
 bus = &"Sfx"
 script = ExtResource("10_tvdmg")
 
-[node name="MusicController" type="Node" parent="." node_paths=PackedStringArray("player")]
+[node name="MusicController" type="Node" parent="." unique_id=1122416226 node_paths=PackedStringArray("player")]
 script = ExtResource("14_n5bsh")
 player = NodePath("AudioStreamPlayer")
 menuMusic = ExtResource("15_n2lqf")
 lobbyMusic = ExtResource("16_g5wr7")
 readyMusic = ExtResource("17_2wdfa")
 
-[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="MusicController"]
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="MusicController" unique_id=1602310130]
 bus = &"Music"
 
 [connection signal="pressed" from="MenuButtons2/Button" to="." method="SinglePlayerPressed"]
